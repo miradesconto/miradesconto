@@ -1,7 +1,12 @@
 {
-  "generatedAt": "2026-11-21T21:37:47+00:00",
-  "trendsCheckedAt": "2026-11-21T16:06:12+00:00",
+  "generatedAt": "2026-11-28T20:53:53+00:00",
+  "trendsCheckedAt": "2026-11-28T20:53:53+00:00",
   "trends": [
+    {
+      "keyword": "consola playstation 5 sony slim standard 1tb bueno",
+      "categoryId": null,
+      "group": "crescimento"
+    },
     {
       "keyword": "smartwatch",
       "categoryId": null,
@@ -9,11 +14,6 @@
     },
     {
       "keyword": "microfone",
-      "categoryId": null,
-      "group": "crescimento"
-    },
-    {
-      "keyword": "microfone lapela",
       "categoryId": null,
       "group": "crescimento"
     },
@@ -63,5 +63,5 @@
       "iphone 16"
     ]
   },
-  "cursor": 109
+  "cursor": 4
 }
