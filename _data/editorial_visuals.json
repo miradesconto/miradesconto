@@ -293,5 +293,10 @@
     "kicker": "Achadinhos de setup",
     "hook": "Pequenos upgrades úteis",
     "tone": "sage"
+  },
+  "acer-aspire-go-ou-lenovo-ideapad-slim-3": {
+    "kicker": "Comparativo de notebooks",
+    "hook": "Core i3 ou Core i5?",
+    "tone": "blue"
   }
 }

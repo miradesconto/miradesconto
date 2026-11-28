@@ -2,11 +2,15 @@
 title: "Acer Aspire Go ou Lenovo IdeaPad Slim 3: qual notebook faz mais sentido?"
 description: "Diferenças práticas entre os Acer Aspire Go com Core i3 e o Lenovo IdeaPad Slim 3 com Core i5. Veja o que conferir antes de comprar."
 resumo: "Três notebooks para estudar, trabalhar e resolver as tarefas do dia a dia, com pontos importantes para comparar."
-categoria: guias
-status: rascunho
-data: 2026-11-21
-atualizado: 2026-11-21
-cover: ""
+categoria: "guias"
+produtos: ["MLB5761444412"]
+status: "rascunho"
+published: false
+autor: "MiraDesconto"
+data: "2026-11-21"
+atualizado: "2026-11-21"
+ordem: 0
+destaque: false
 ---
 
 Escolher notebook apenas pelo nome do processador costuma dar errado. Memória, tela, armazenamento e possibilidade de expansão fazem diferença no uso diário. Aqui estão três opções para comparar, sem presumir que o anúncio mais caro seja o melhor.
