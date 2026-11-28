@@ -9,7 +9,7 @@ status: "publicado"
 published: true
 autor: "MiraDesconto"
 data: "2026-11-20"
-atualizado: "2026-11-21"
+atualizado: "2026-11-28"
 ordem: 0
 destaque: false
 ---
@@ -18,7 +18,7 @@ destaque: false
 
 Use este checklist antes de comprar. Compare o modelo completo, o valor final e o vendedor, sem presumir que a etiqueta promocional seja prova de menor preço.
 
-A Black Friday acontece em **27 de novembro de 2026**. Para comprar um notebook, vale mais comparar a configuração e o preço final do que confiar em uma porcentagem de desconto exibida no anúncio.
+A Black Friday 2026 aconteceu em **27 de novembro**. O checklist continua válido para compras de Natal e de fim de ano: para comprar um notebook, vale mais comparar a configuração e o preço final do que confiar em uma porcentagem de desconto exibida no anúncio.
 
 > **Nota editorial:** a capa apresenta uma arte editorial de notebook do catálogo MiraDesconto. Não representa todos os modelos ou uma promoção confirmada. O guia não é um teste físico.
 
