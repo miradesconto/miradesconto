@@ -7,10 +7,10 @@
     "apiSync": {
       "source": "Mercado Livre — páginas públicas de afiliados",
       "officialApiPrices": 0,
-      "updatedAt": "2026-11-29T18:52:25+00:00",
+      "updatedAt": "2026-11-29T19:12:43+00:00",
       "strategy": "exact-product-card-v1",
-      "linksChecked": 153,
-      "pricesConfirmed": 41
+      "linksChecked": 154,
+      "pricesConfirmed": 43
     },
     "rotationCursor": 445,
     "rotationCycle": 1,
@@ -165,7 +165,8 @@
     "MLB7730423844",
     "MLB4653048973",
     "MLB6662997914",
-    "MLB5233517843"
+    "MLB5233517843",
+    "MLB4655265057"
   ],
   "products": [
     {
@@ -1078,7 +1079,7 @@
         "itemId": "MLB4171634813",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 44.0,
         "oldPrice": 99.9
       }
@@ -2481,7 +2482,7 @@
         "itemId": "MLB6972453978",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 112.19,
         "oldPrice": 399.0
       }
@@ -2559,7 +2560,7 @@
         "itemId": "MLB6824618506",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 46.0,
         "oldPrice": 99.98
       }
@@ -3973,7 +3974,7 @@
         "itemId": "MLB5811879470",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 56.9,
         "oldPrice": 114.9
       }
@@ -5337,7 +5338,7 @@
         "itemId": "MLB4415801503",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 26.41,
         "oldPrice": 78.99
       }
@@ -6664,7 +6665,7 @@
         "itemId": "MLB4595951147",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 19.0,
         "oldPrice": 39.99
       }
@@ -9110,7 +9111,7 @@
         "itemId": "MLB4019563829",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 39.99,
         "oldPrice": 74.9
       }
@@ -9404,7 +9405,7 @@
         "itemId": "MLB5339791448",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 77.89,
         "oldPrice": 168.07
       }
@@ -10010,7 +10011,7 @@
         "itemId": "MLB6472092088",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 30.97,
         "oldPrice": 99.9
       }
@@ -14999,7 +15000,7 @@
         "itemId": "MLB5932934872",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 32.89,
         "oldPrice": 54.9
       }
@@ -15799,7 +15800,7 @@
         "itemId": "MLB5381954840",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 61.0,
         "oldPrice": 145.14
       }
@@ -17836,9 +17837,9 @@
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB5649300420",
-        "variationId": "190223671249",
+        "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 59.9,
         "oldPrice": 78.99
       }
@@ -18200,7 +18201,7 @@
         "itemId": "MLB6538401302",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 22.9,
         "oldPrice": 39.9
       }
@@ -18278,7 +18279,7 @@
         "itemId": "MLB4693835629",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 44.61,
         "oldPrice": 72.99
       }
@@ -18356,7 +18357,7 @@
         "itemId": "MLB6618891208",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 51.25,
         "oldPrice": 99.99
       }
@@ -22157,7 +22158,7 @@
         "itemId": "MLB4032151473",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 19.0,
         "oldPrice": 29.99
       }
@@ -23645,7 +23646,7 @@
         "itemId": "MLB4408547152",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 3609.0,
         "oldPrice": 7209.0
       }
@@ -24506,7 +24507,7 @@
         "itemId": "MLB5559182464",
         "variationId": "190916531897",
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 55.0,
         "oldPrice": 79.0
       }
@@ -25220,7 +25221,7 @@
         "itemId": "MLB4887696253",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 19.91,
         "oldPrice": 32.99
       }
@@ -25406,7 +25407,7 @@
         "itemId": "MLB3931271317",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 4749.0,
         "oldPrice": 7799.0
       }
@@ -26055,7 +26056,7 @@
         "itemId": "MLB5761444412",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 3399.0,
         "oldPrice": 5855.0
       },
@@ -26088,7 +26089,7 @@
         "itemId": "MLB4144557655",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T11:05:16+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 3199.0,
         "oldPrice": 4299.0
       },
@@ -26250,7 +26251,7 @@
         "itemId": "MLB5885831406",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 8867.0,
         "oldPrice": 11599.0
       },
@@ -26314,7 +26315,7 @@
         "itemId": "MLB6276754000",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 3434.0,
         "oldPrice": 4499.0
       },
@@ -26987,7 +26988,7 @@
         "itemId": "MLB3914161563",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 3127.0,
         "oldPrice": 4399.0
       },
@@ -27116,7 +27117,7 @@
         "itemId": "MLB5382062300",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 3467.0,
         "oldPrice": 3999.0
       },
@@ -27530,7 +27531,7 @@
         "itemId": "MLB5125866189",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 3945.0,
         "oldPrice": 4110.0
       },
@@ -27661,7 +27662,7 @@
         "itemId": "MLB4027229133",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 1709.0,
         "oldPrice": 3299.0
       },
@@ -27727,7 +27728,7 @@
         "itemId": "MLB6287289882",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 5309.0,
         "oldPrice": 9399.0
       },
@@ -27761,7 +27762,7 @@
         "itemId": "MLB5765125576",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 1079.0,
         "oldPrice": 1999.0
       },
@@ -27957,7 +27958,7 @@
         "itemId": "MLB5378454342",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 144.49,
         "oldPrice": 198.99
       },
@@ -28183,7 +28184,7 @@
         "itemId": "MLB5174506341",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 274.0,
         "oldPrice": null
       },
@@ -28215,7 +28216,7 @@
         "itemId": "MLB4355217835",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 133.0,
         "oldPrice": 140.0
       },
@@ -28247,7 +28248,7 @@
         "itemId": "MLB6684836504",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 139.69,
         "oldPrice": 229.0
       },
@@ -28279,7 +28280,7 @@
         "itemId": "MLB5205030643",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 920.53,
         "oldPrice": 949.0
       },
@@ -28535,7 +28536,7 @@
         "itemId": "MLB3845242735",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 2136.0,
         "oldPrice": 2299.0
       },
@@ -28759,7 +28760,7 @@
         "itemId": "MLB5446552831",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 152.0,
         "oldPrice": 188.0
       },
@@ -28855,7 +28856,7 @@
         "itemId": "MLB4508706691",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 457.58,
         "oldPrice": 785.0
       },
@@ -28919,7 +28920,7 @@
         "itemId": "MLB5209104787",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 256.0,
         "oldPrice": null
       },
@@ -28951,7 +28952,7 @@
         "itemId": "MLB7500956540",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 5652.0,
         "oldPrice": 5887.0
       },
@@ -29168,14 +29169,14 @@
       "available": null,
       "availabilityStatus": "unknown",
       "priceSource": "poly-card-v1",
-      "collectedAt": "19/11/2026",
+      "collectedAt": "29/11/2026",
       "priceCheck": {
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB6849298756",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-19T13:51:33+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 181.79,
         "oldPrice": null
       },
@@ -29463,9 +29464,41 @@
         "itemId": "MLB5233517843",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-11-29T18:52:25+00:00",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
         "price": 2999.0,
         "oldPrice": null
+      },
+      "source": "Mercado Livre — cartão público do produto",
+      "affiliateLinkSource": "official_existing"
+    },
+    {
+      "id": "MLB4655265057",
+      "itemId": "MLB4655265057",
+      "name": "Celular Samsung Galaxy S25 Fe 5g, 128gb, 8gb Ram, Câmera Tripla De 50+12+8, Tela Grande De 6.7 Azul Marinho",
+      "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_993303-MLA96666133268_112025-AB.webp",
+      "affiliateUrl": "https://meli.la/1pyBZm8",
+      "productUrl": "https://www.mercadolivre.com.br/celular-samsung-galaxy-s25-fe-5g-128gb-8gb-ram-camera-tripla-de-50128-tela-grande-de-67-azul-marinho/p/MLB61655019?matt_tracing_id=607b6e7d-373d-4205-a65f-f820b3eb23ce&matt_event_ts=1795979561272&matt_d2id=3b0ffdc9-abfd-4143-bdc8-8c9b46861741#polycard_client=social-profile-middleend&source=lists&type=product&tracking_id=1bc2b635-aa6b-4b8d-8779-d85271ed6965&wid=MLB4655265057&sid=storefronts",
+      "featured": false,
+      "category": "Smart Home",
+      "rank": 146,
+      "registrationSource": "affiliate-panel",
+      "price": 3149.0,
+      "oldPrice": 3699.0,
+      "discount": 14.8689,
+      "displayedDiscount": "15% OFF",
+      "available": null,
+      "availabilityStatus": "unknown",
+      "priceSource": "poly-card-v1",
+      "collectedAt": "29/11/2026",
+      "priceCheck": {
+        "status": "verified",
+        "method": "poly-card-v1",
+        "itemId": "MLB4655265057",
+        "variationId": null,
+        "currency": "BRL",
+        "checkedAt": "2026-11-29T19:12:43+00:00",
+        "price": 3149.0,
+        "oldPrice": 3699.0
       },
       "source": "Mercado Livre — cartão público do produto",
       "affiliateLinkSource": "official_existing"
