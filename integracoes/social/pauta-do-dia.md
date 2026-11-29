@@ -1,6 +1,6 @@
 # Fila de conteúdo — MiraDesconto → Pippit
 
-**Radar:** 2026-11-29T11:05:16+00:00
+**Radar:** 2026-11-29T18:52:25+00:00
 **Fila:** 14 vídeos · 2 por dia · 7 dias
 
 Prioridade: Radar real, histórico observado, variedade de categorias e artigo de destino. Não usa referência da loja como histórico.
@@ -12,8 +12,8 @@ Revise a fila de vídeos do MiraDesconto. Aponte apenas afirmações sem evidên
 ## Dia 1 · Vídeo 1 — Notebook Lenovo IdeaPad Slim 3 15IRH10 Intel Core i5-13420H 8GB…
 
 **Ângulo:** Menor preço observado: vale aproveitar?
-**Preço:** R$ 3.399,00 · média R$ 3.954,97 · mínimo R$ 3.399,00
-**Base:** 57 dias acompanhados · 230 observações
+**Preço:** R$ 3.399,00 · média R$ 3.952,57 · mínimo R$ 3.399,00
+**Base:** 58 dias acompanhados · 231 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/notebook-em-promocao-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_721945-MLA85788494302_062025-T.webp
 
@@ -23,15 +23,15 @@ Notebook Lenovo IdeaPad Slim 3 15IRH10 Intel Core i5-13420H 8GB… está no meno
 
 **Roteiro**
 
-Notebook Lenovo IdeaPad Slim 3 15IRH10 Intel Core i5-13420H 8GB… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 3.399,00. No Radar, a média foi R$ 3.954,97 e o menor valor observado foi R$ 3.399,00, em 57 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
+Notebook Lenovo IdeaPad Slim 3 15IRH10 Intel Core i5-13420H 8GB… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 3.399,00. No Radar, a média foi R$ 3.952,57 e o menor valor observado foi R$ 3.399,00, em 58 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Notebook Lenovo IdeaPad Slim 3 15IRH10 Intel Core i5-13420H 8GB…
 Hoje: R$ 3.399,00
-Média observada: R$ 3.954,97
+Média observada: R$ 3.952,57
 Menor observado: R$ 3.399,00
-Base: 57 dias acompanhados
+Base: 58 dias acompanhados
 
 O preço atual está no menor valor observado neste anúncio durante o período acompanhado.
 
@@ -40,15 +40,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook Lenovo IdeaPad Slim 3 15IRH10 Intel Core i5-13420H 8GB…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_721945-MLA85788494302_062025-T.webp. Hook 0-3s: Notebook Lenovo IdeaPad Slim 3 15IRH10 Intel Core i5-13420H 8GB… está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 3.399,00, média R$ 3.954,97 e menor observado R$ 3.399,00. Narração: Notebook Lenovo IdeaPad Slim 3 15IRH10 Intel Core i5-13420H 8GB… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 3.399,00. No Radar, a média foi R$ 3.954,97 e o menor valor observado foi R$ 3.399,00, em 57 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook Lenovo IdeaPad Slim 3 15IRH10 Intel Core i5-13420H 8GB…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_721945-MLA85788494302_062025-T.webp. Hook 0-3s: Notebook Lenovo IdeaPad Slim 3 15IRH10 Intel Core i5-13420H 8GB… está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 3.399,00, média R$ 3.952,57 e menor observado R$ 3.399,00. Narração: Notebook Lenovo IdeaPad Slim 3 15IRH10 Intel Core i5-13420H 8GB… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 3.399,00. No Radar, a média foi R$ 3.952,57 e o menor valor observado foi R$ 3.399,00, em 58 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 1 · Vídeo 2 — Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black
 
 **Ângulo:** Menor preço observado: vale aproveitar?
-**Preço:** R$ 3.127,00 · média R$ 3.463,08 · mínimo R$ 3.127,00
-**Base:** 55 dias acompanhados · 190 observações
+**Preço:** R$ 3.127,00 · média R$ 3.461,32 · mínimo R$ 3.127,00
+**Base:** 55 dias acompanhados · 191 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/notebook-para-trabalho-configuracoes/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_722728-MLA110061030541_042026-T.webp
 
@@ -58,13 +58,13 @@ Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black está no 
 
 **Roteiro**
 
-Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 3.127,00. No Radar, a média foi R$ 3.463,08 e o menor valor observado foi R$ 3.127,00, em 55 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
+Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 3.127,00. No Radar, a média foi R$ 3.461,32 e o menor valor observado foi R$ 3.127,00, em 55 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black
 Hoje: R$ 3.127,00
-Média observada: R$ 3.463,08
+Média observada: R$ 3.461,32
 Menor observado: R$ 3.127,00
 Base: 55 dias acompanhados
 
@@ -75,50 +75,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_722728-MLA110061030541_042026-T.webp. Hook 0-3s: Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 3.127,00, média R$ 3.463,08 e menor observado R$ 3.127,00. Narração: Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 3.127,00. No Radar, a média foi R$ 3.463,08 e o menor valor observado foi R$ 3.127,00, em 55 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_722728-MLA110061030541_042026-T.webp. Hook 0-3s: Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 3.127,00, média R$ 3.461,32 e menor observado R$ 3.127,00. Narração: Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 3.127,00. No Radar, a média foi R$ 3.461,32 e o menor valor observado foi R$ 3.127,00, em 55 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
-## Dia 2 · Vídeo 1 — Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…
+## Dia 2 · Vídeo 1 — Apple iPhone 15 (128 GB)
 
 **Ângulo:** Menor preço observado: vale aproveitar?
-**Preço:** R$ 5.309,00 · média R$ 5.793,39 · mínimo R$ 5.309,00
-**Base:** 54 dias acompanhados · 493 observações
-**Destino:** https://miradesconto.github.io/miradesconto/blog/qual-celular-comprar-2026/
-**Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_939755-MLA109096677198_042026-AB.webp
-
-**Hook**
-
-Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera… está no menor valor observado neste anúncio. Mas vale comprar agora?
-
-**Roteiro**
-
-Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 5.309,00. No Radar, a média foi R$ 5.793,39 e o menor valor observado foi R$ 5.309,00, em 54 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
-
-**Legenda**
-
-PREÇO NA MIRA — Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…
-Hoje: R$ 5.309,00
-Média observada: R$ 5.793,39
-Menor observado: R$ 5.309,00
-Base: 54 dias acompanhados
-
-O preço atual está no menor valor observado neste anúncio durante o período acompanhado.
-
-Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/qual-celular-comprar-2026/
-Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
-
-**Prompt Pippit**
-
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_939755-MLA109096677198_042026-AB.webp. Hook 0-3s: Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera… está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 5.309,00, média R$ 5.793,39 e menor observado R$ 5.309,00. Narração: Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 5.309,00. No Radar, a média foi R$ 5.793,39 e o menor valor observado foi R$ 5.309,00, em 54 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
-
----
-
-## Dia 2 · Vídeo 2 — Apple iPhone 15 (128 GB)
-
-**Ângulo:** Menor preço observado: vale aproveitar?
-**Preço:** R$ 3.693,00 · média R$ 3.989,34 · mínimo R$ 3.693,00
-**Base:** 70 dias acompanhados · 701 observações
+**Preço:** R$ 3.609,00 · média R$ 3.988,80 · mínimo R$ 3.609,00
+**Base:** 70 dias acompanhados · 702 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/iphone-15-vale-a-pena-em-oferta/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp
 
@@ -128,14 +93,14 @@ Apple iPhone 15 (128 GB) está no menor valor observado neste anúncio. Mas vale
 
 **Roteiro**
 
-Apple iPhone 15 (128 GB) está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 3.693,00. No Radar, a média foi R$ 3.989,34 e o menor valor observado foi R$ 3.693,00, em 70 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
+Apple iPhone 15 (128 GB) está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 3.609,00. No Radar, a média foi R$ 3.988,80 e o menor valor observado foi R$ 3.609,00, em 70 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Apple iPhone 15 (128 GB)
-Hoje: R$ 3.693,00
-Média observada: R$ 3.989,34
-Menor observado: R$ 3.693,00
+Hoje: R$ 3.609,00
+Média observada: R$ 3.988,80
+Menor observado: R$ 3.609,00
 Base: 70 dias acompanhados
 
 O preço atual está no menor valor observado neste anúncio durante o período acompanhado.
@@ -145,77 +110,112 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Apple iPhone 15 (128 GB). Imagem: https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp. Hook 0-3s: Apple iPhone 15 (128 GB) está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 3.693,00, média R$ 3.989,34 e menor observado R$ 3.693,00. Narração: Apple iPhone 15 (128 GB) está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 3.693,00. No Radar, a média foi R$ 3.989,34 e o menor valor observado foi R$ 3.693,00, em 70 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Apple iPhone 15 (128 GB). Imagem: https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp. Hook 0-3s: Apple iPhone 15 (128 GB) está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 3.609,00, média R$ 3.988,80 e menor observado R$ 3.609,00. Narração: Apple iPhone 15 (128 GB) está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 3.609,00. No Radar, a média foi R$ 3.988,80 e o menor valor observado foi R$ 3.609,00, em 70 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+
+---
+
+## Dia 2 · Vídeo 2 — Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…
+
+**Ângulo:** Menor preço observado: vale aproveitar?
+**Preço:** R$ 5.309,00 · média R$ 5.792,40 · mínimo R$ 5.309,00
+**Base:** 55 dias acompanhados · 494 observações
+**Destino:** https://miradesconto.github.io/miradesconto/blog/qual-celular-comprar-2026/
+**Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_939755-MLA109096677198_042026-AB.webp
+
+**Hook**
+
+Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera… está no menor valor observado neste anúncio. Mas vale comprar agora?
+
+**Roteiro**
+
+Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 5.309,00. No Radar, a média foi R$ 5.792,40 e o menor valor observado foi R$ 5.309,00, em 55 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
+
+**Legenda**
+
+PREÇO NA MIRA — Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…
+Hoje: R$ 5.309,00
+Média observada: R$ 5.792,40
+Menor observado: R$ 5.309,00
+Base: 55 dias acompanhados
+
+O preço atual está no menor valor observado neste anúncio durante o período acompanhado.
+
+Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/qual-celular-comprar-2026/
+Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
+
+**Prompt Pippit**
+
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_939755-MLA109096677198_042026-AB.webp. Hook 0-3s: Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera… está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 5.309,00, média R$ 5.792,40 e menor observado R$ 5.309,00. Narração: Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 5.309,00. No Radar, a média foi R$ 5.792,40 e o menor valor observado foi R$ 5.309,00, em 55 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 3 · Vídeo 1 — Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor…
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 29,34 · média R$ 32,61 · mínimo R$ 24,43
-**Base:** 70 dias acompanhados · 783 observações
+**Preço:** R$ 26,41 · média R$ 32,60 · mínimo R$ 24,43
+**Base:** 70 dias acompanhados · 784 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/smart-tag-android-rastreador-vale-a-pena/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_688002-MLA115581994404_092026-AB.webp
 
 **Hook**
 
-Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 10.0% abaixo da média observada. É um bom momento de compra?
+Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 19.0% abaixo da média observada. É um bom momento de compra?
 
 **Roteiro**
 
-Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 10.0% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 29,34. No Radar, a média foi R$ 32,61 e o menor valor observado foi R$ 24,43, em 70 dias acompanhados. O preço atual está 10,0% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 19.0% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 26,41. No Radar, a média foi R$ 32,60 e o menor valor observado foi R$ 24,43, em 70 dias acompanhados. O preço atual está 19,0% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor…
-Hoje: R$ 29,34
-Média observada: R$ 32,61
+Hoje: R$ 26,41
+Média observada: R$ 32,60
 Menor observado: R$ 24,43
 Base: 70 dias acompanhados
 
-O preço atual está 10,0% abaixo da média observada.
+O preço atual está 19,0% abaixo da média observada.
 
 Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/smart-tag-android-rastreador-vale-a-pena/
 Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_688002-MLA115581994404_092026-AB.webp. Hook 0-3s: Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 10.0% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 29,34, média R$ 32,61 e menor observado R$ 24,43. Narração: Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 10.0% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 29,34. No Radar, a média foi R$ 32,61 e o menor valor observado foi R$ 24,43, em 70 dias acompanhados. O preço atual está 10,0% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_688002-MLA115581994404_092026-AB.webp. Hook 0-3s: Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 19.0% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 26,41, média R$ 32,60 e menor observado R$ 24,43. Narração: Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 19.0% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 26,41. No Radar, a média foi R$ 32,60 e o menor valor observado foi R$ 24,43, em 70 dias acompanhados. O preço atual está 19,0% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 3 · Vídeo 2 — Caneta 3d Impressora Profissional + Refil Filamento + Usb
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 59,90 · média R$ 69,32 · mínimo R$ 56,90
-**Base:** 70 dias acompanhados · 384 observações
+**Preço:** R$ 59,90 · média R$ 71,26 · mínimo R$ 56,90
+**Base:** 70 dias acompanhados · 172 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/impressora-termica-caneta-3d-ou-filamento/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_816284-MLB111134362535_052026-AB-caneta-3d-impressora-profissional-refil-filamento-usb.webp
 
 **Hook**
 
-Caneta 3d Impressora Profissional + Refil Filamento + Usb está 13.6% abaixo da média observada. É um bom momento de compra?
+Caneta 3d Impressora Profissional + Refil Filamento + Usb está 15.9% abaixo da média observada. É um bom momento de compra?
 
 **Roteiro**
 
-Caneta 3d Impressora Profissional + Refil Filamento + Usb está 13.6% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 59,90. No Radar, a média foi R$ 69,32 e o menor valor observado foi R$ 56,90, em 70 dias acompanhados. O preço atual está 13,6% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Caneta 3d Impressora Profissional + Refil Filamento + Usb está 15.9% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 59,90. No Radar, a média foi R$ 71,26 e o menor valor observado foi R$ 56,90, em 70 dias acompanhados. O preço atual está 15,9% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Caneta 3d Impressora Profissional + Refil Filamento + Usb
 Hoje: R$ 59,90
-Média observada: R$ 69,32
+Média observada: R$ 71,26
 Menor observado: R$ 56,90
 Base: 70 dias acompanhados
 
-O preço atual está 13,6% abaixo da média observada.
+O preço atual está 15,9% abaixo da média observada.
 
 Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/impressora-termica-caneta-3d-ou-filamento/
 Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Caneta 3d Impressora Profissional + Refil Filamento + Usb. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_816284-MLB111134362535_052026-AB-caneta-3d-impressora-profissional-refil-filamento-usb.webp. Hook 0-3s: Caneta 3d Impressora Profissional + Refil Filamento + Usb está 13.6% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 59,90, média R$ 69,32 e menor observado R$ 56,90. Narração: Caneta 3d Impressora Profissional + Refil Filamento + Usb está 13.6% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 59,90. No Radar, a média foi R$ 69,32 e o menor valor observado foi R$ 56,90, em 70 dias acompanhados. O preço atual está 13,6% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Caneta 3d Impressora Profissional + Refil Filamento + Usb. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_816284-MLB111134362535_052026-AB-caneta-3d-impressora-profissional-refil-filamento-usb.webp. Hook 0-3s: Caneta 3d Impressora Profissional + Refil Filamento + Usb está 15.9% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 59,90, média R$ 71,26 e menor observado R$ 56,90. Narração: Caneta 3d Impressora Profissional + Refil Filamento + Usb está 15.9% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 59,90. No Radar, a média foi R$ 71,26 e o menor valor observado foi R$ 56,90, em 70 dias acompanhados. O preço atual está 15,9% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -223,7 +223,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 22,90 · média R$ 25,38 · mínimo R$ 20,99
-**Base:** 70 dias acompanhados · 788 observações
+**Base:** 70 dias acompanhados · 789 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/kit-para-gravar-videos-com-celular/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_736960-MLA108725614078_032026-AB.webp
 
@@ -257,8 +257,8 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 ## Dia 4 · Vídeo 2 — Soprador De Ar Portatil Sem Fio Limpeza Teclado Pc Turbo Preto 127/220v
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 44,61 · média R$ 47,91 · mínimo R$ 40,01
-**Base:** 70 dias acompanhados · 801 observações
+**Preço:** R$ 44,61 · média R$ 47,90 · mínimo R$ 40,01
+**Base:** 70 dias acompanhados · 802 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/mouse-teclado-acessorios-setup/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_922391-MLB111917338465_052026-AB.webp
 
@@ -268,13 +268,13 @@ Soprador De Ar Portatil Sem Fio Limpeza Teclado Pc Turbo Preto 127/220v está 6.
 
 **Roteiro**
 
-Soprador De Ar Portatil Sem Fio Limpeza Teclado Pc Turbo Preto 127/220v está 6.9% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 44,61. No Radar, a média foi R$ 47,91 e o menor valor observado foi R$ 40,01, em 70 dias acompanhados. O preço atual está 6,9% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Soprador De Ar Portatil Sem Fio Limpeza Teclado Pc Turbo Preto 127/220v está 6.9% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 44,61. No Radar, a média foi R$ 47,90 e o menor valor observado foi R$ 40,01, em 70 dias acompanhados. O preço atual está 6,9% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Soprador De Ar Portatil Sem Fio Limpeza Teclado Pc Turbo Preto 127/220v
 Hoje: R$ 44,61
-Média observada: R$ 47,91
+Média observada: R$ 47,90
 Menor observado: R$ 40,01
 Base: 70 dias acompanhados
 
@@ -285,15 +285,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Soprador De Ar Portatil Sem Fio Limpeza Teclado Pc Turbo Preto 127/220v. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_922391-MLB111917338465_052026-AB.webp. Hook 0-3s: Soprador De Ar Portatil Sem Fio Limpeza Teclado Pc Turbo Preto 127/220v está 6.9% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 44,61, média R$ 47,91 e menor observado R$ 40,01. Narração: Soprador De Ar Portatil Sem Fio Limpeza Teclado Pc Turbo Preto 127/220v está 6.9% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 44,61. No Radar, a média foi R$ 47,91 e o menor valor observado foi R$ 40,01, em 70 dias acompanhados. O preço atual está 6,9% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Soprador De Ar Portatil Sem Fio Limpeza Teclado Pc Turbo Preto 127/220v. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_922391-MLB111917338465_052026-AB.webp. Hook 0-3s: Soprador De Ar Portatil Sem Fio Limpeza Teclado Pc Turbo Preto 127/220v está 6.9% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 44,61, média R$ 47,90 e menor observado R$ 40,01. Narração: Soprador De Ar Portatil Sem Fio Limpeza Teclado Pc Turbo Preto 127/220v está 6.9% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 44,61. No Radar, a média foi R$ 47,90 e o menor valor observado foi R$ 40,01, em 70 dias acompanhados. O preço atual está 6,9% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 5 · Vídeo 1 — Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0…
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 144,49 · média R$ 154,62 · mínimo R$ 140,00
-**Base:** 54 dias acompanhados · 610 observações
+**Preço:** R$ 144,49 · média R$ 154,61 · mínimo R$ 140,00
+**Base:** 54 dias acompanhados · 611 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_681719-MLA99467991212_112025-AB.webp
 
@@ -303,32 +303,32 @@ Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 6.5%
 
 **Roteiro**
 
-Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 6.5% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 144,49. No Radar, a média foi R$ 154,62 e o menor valor observado foi R$ 140,00, em 54 dias acompanhados. O preço atual está 6,6% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 6.5% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 144,49. No Radar, a média foi R$ 154,61 e o menor valor observado foi R$ 140,00, em 54 dias acompanhados. O preço atual está 6,5% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0…
 Hoje: R$ 144,49
-Média observada: R$ 154,62
+Média observada: R$ 154,61
 Menor observado: R$ 140,00
 Base: 54 dias acompanhados
 
-O preço atual está 6,6% abaixo da média observada.
+O preço atual está 6,5% abaixo da média observada.
 
 Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/
 Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_681719-MLA99467991212_112025-AB.webp. Hook 0-3s: Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 6.5% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 144,49, média R$ 154,62 e menor observado R$ 140,00. Narração: Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 6.5% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 144,49. No Radar, a média foi R$ 154,62 e o menor valor observado foi R$ 140,00, em 54 dias acompanhados. O preço atual está 6,6% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_681719-MLA99467991212_112025-AB.webp. Hook 0-3s: Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 6.5% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 144,49, média R$ 154,61 e menor observado R$ 140,00. Narração: Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 6.5% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 144,49. No Radar, a média foi R$ 154,61 e o menor valor observado foi R$ 140,00, em 54 dias acompanhados. O preço atual está 6,5% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 5 · Vídeo 2 — Fone De Ouvido Bluetooth 5.3 Par Sem Fio Duplo Todos Celular
 
 **Ângulo:** Menor preço observado: vale aproveitar?
-**Preço:** R$ 55,00 · média R$ 57,21 · mínimo R$ 55,00
-**Base:** 69 dias acompanhados · 799 observações
+**Preço:** R$ 55,00 · média R$ 57,20 · mínimo R$ 55,00
+**Base:** 70 dias acompanhados · 800 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_760715-MLB109157249938_042026-AB-fone-de-ouvido-bluetooth-53-par-sem-fio-duplo-todos-celular.webp
 
@@ -338,15 +338,15 @@ Fone De Ouvido Bluetooth 5.3 Par Sem Fio Duplo Todos Celular está no menor valo
 
 **Roteiro**
 
-Fone De Ouvido Bluetooth 5.3 Par Sem Fio Duplo Todos Celular está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 55,00. No Radar, a média foi R$ 57,21 e o menor valor observado foi R$ 55,00, em 69 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
+Fone De Ouvido Bluetooth 5.3 Par Sem Fio Duplo Todos Celular está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 55,00. No Radar, a média foi R$ 57,20 e o menor valor observado foi R$ 55,00, em 70 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Fone De Ouvido Bluetooth 5.3 Par Sem Fio Duplo Todos Celular
 Hoje: R$ 55,00
-Média observada: R$ 57,21
+Média observada: R$ 57,20
 Menor observado: R$ 55,00
-Base: 69 dias acompanhados
+Base: 70 dias acompanhados
 
 O preço atual está no menor valor observado neste anúncio durante o período acompanhado.
 
@@ -355,7 +355,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Fone De Ouvido Bluetooth 5.3 Par Sem Fio Duplo Todos Celular. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_760715-MLB109157249938_042026-AB-fone-de-ouvido-bluetooth-53-par-sem-fio-duplo-todos-celular.webp. Hook 0-3s: Fone De Ouvido Bluetooth 5.3 Par Sem Fio Duplo Todos Celular está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 55,00, média R$ 57,21 e menor observado R$ 55,00. Narração: Fone De Ouvido Bluetooth 5.3 Par Sem Fio Duplo Todos Celular está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 55,00. No Radar, a média foi R$ 57,21 e o menor valor observado foi R$ 55,00, em 69 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Fone De Ouvido Bluetooth 5.3 Par Sem Fio Duplo Todos Celular. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_760715-MLB109157249938_042026-AB-fone-de-ouvido-bluetooth-53-par-sem-fio-duplo-todos-celular.webp. Hook 0-3s: Fone De Ouvido Bluetooth 5.3 Par Sem Fio Duplo Todos Celular está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 55,00, média R$ 57,20 e menor observado R$ 55,00. Narração: Fone De Ouvido Bluetooth 5.3 Par Sem Fio Duplo Todos Celular está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 55,00. No Radar, a média foi R$ 57,20 e o menor valor observado foi R$ 55,00, em 70 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -363,7 +363,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 30,97 · média R$ 31,46 · mínimo R$ 30,87
-**Base:** 70 dias acompanhados · 800 observações
+**Base:** 70 dias acompanhados · 801 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/carregador-usb-c-iphone-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_853083-MLB108107437166_032026-O-carregador-magnetico-fam-magsafe-usbc-15w-p-iphone-12-a-16.webp
 
@@ -398,7 +398,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 19,00 · média R$ 19,61 · mínimo R$ 18,81
-**Base:** 70 dias acompanhados · 801 observações
+**Base:** 70 dias acompanhados · 802 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/acessorios-ps4-ps5-switch-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_641341-MLB109378980820_042026-O-kit-4-botao-capa-analogico-protetora-compativel-controle-ps5.webp
 
@@ -429,63 +429,28 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 ---
 
-## Dia 7 · Vídeo 1 — Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD,…
+## Dia 7 · Vídeo 1 — Suporte Base Carregador Controles Compatível com Playstation PS4…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 2.611,00 · média R$ 2.609,59 · mínimo R$ 2.449,00
-**Base:** 57 dias acompanhados · 606 observações
-**Destino:** https://miradesconto.github.io/miradesconto/blog/notebook-de-entrada-como-escolher/
-**Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_972674-MLA113064679728_072026-T.webp
-
-**Hook**
-
-Antes de comprar Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD,…, olha o que o histórico mostra.
-
-**Roteiro**
-
-Antes de comprar Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD,…, olha o que o histórico mostra. Hoje ele aparece por R$ 2.611,00. No Radar, a média foi R$ 2.609,59 e o menor valor observado foi R$ 2.449,00, em 57 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
-
-**Legenda**
-
-PREÇO NA MIRA — Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD,…
-Hoje: R$ 2.611,00
-Média observada: R$ 2.609,59
-Menor observado: R$ 2.449,00
-Base: 57 dias acompanhados
-
-O preço atual está próximo da média observada.
-
-Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/notebook-de-entrada-como-escolher/
-Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
-
-**Prompt Pippit**
-
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD,…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_972674-MLA113064679728_072026-T.webp. Hook 0-3s: Antes de comprar Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD,…, olha o que o histórico mostra. Mostre preço atual R$ 2.611,00, média R$ 2.609,59 e menor observado R$ 2.449,00. Narração: Antes de comprar Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD,…, olha o que o histórico mostra. Hoje ele aparece por R$ 2.611,00. No Radar, a média foi R$ 2.609,59 e o menor valor observado foi R$ 2.449,00, em 57 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
-
----
-
-## Dia 7 · Vídeo 2 — Kit 8 Grip Protetor Analógico Compatível Ps3 Ps4 Ps5 Xbox Diversos
-
-**Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 19,00 · média R$ 18,90 · mínimo R$ 17,48
-**Base:** 70 dias acompanhados · 801 observações
+**Preço:** R$ 39,99 · média R$ 39,85 · mínimo R$ 38,70
+**Base:** 70 dias acompanhados · 790 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/acessorios-ps4-ps5-switch-como-escolher/
-**Imagem:** https://http2.mlstatic.com/D_NQ_NP_890540-MLB92255675680_092025-O-kit-8-grip-protetor-analogico-compativel-ps3-ps4-ps5-xbox.webp
+**Imagem:** https://http2.mlstatic.com/D_NQ_NP_903454-MLA116376701107_082026-O.webp
 
 **Hook**
 
-Antes de comprar Kit 8 Grip Protetor Analógico Compatível Ps3 Ps4 Ps5 Xbox Diversos, olha o que o histórico mostra.
+Antes de comprar Suporte Base Carregador Controles Compatível com Playstation PS4…, olha o que o histórico mostra.
 
 **Roteiro**
 
-Antes de comprar Kit 8 Grip Protetor Analógico Compatível Ps3 Ps4 Ps5 Xbox Diversos, olha o que o histórico mostra. Hoje ele aparece por R$ 19,00. No Radar, a média foi R$ 18,90 e o menor valor observado foi R$ 17,48, em 70 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Suporte Base Carregador Controles Compatível com Playstation PS4…, olha o que o histórico mostra. Hoje ele aparece por R$ 39,99. No Radar, a média foi R$ 39,85 e o menor valor observado foi R$ 38,70, em 70 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
-PREÇO NA MIRA — Kit 8 Grip Protetor Analógico Compatível Ps3 Ps4 Ps5 Xbox Diversos
-Hoje: R$ 19,00
-Média observada: R$ 18,90
-Menor observado: R$ 17,48
+PREÇO NA MIRA — Suporte Base Carregador Controles Compatível com Playstation PS4…
+Hoje: R$ 39,99
+Média observada: R$ 39,85
+Menor observado: R$ 38,70
 Base: 70 dias acompanhados
 
 O preço atual está próximo da média observada.
@@ -495,6 +460,41 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Kit 8 Grip Protetor Analógico Compatível Ps3 Ps4 Ps5 Xbox Diversos. Imagem: https://http2.mlstatic.com/D_NQ_NP_890540-MLB92255675680_092025-O-kit-8-grip-protetor-analogico-compativel-ps3-ps4-ps5-xbox.webp. Hook 0-3s: Antes de comprar Kit 8 Grip Protetor Analógico Compatível Ps3 Ps4 Ps5 Xbox Diversos, olha o que o histórico mostra. Mostre preço atual R$ 19,00, média R$ 18,90 e menor observado R$ 17,48. Narração: Antes de comprar Kit 8 Grip Protetor Analógico Compatível Ps3 Ps4 Ps5 Xbox Diversos, olha o que o histórico mostra. Hoje ele aparece por R$ 19,00. No Radar, a média foi R$ 18,90 e o menor valor observado foi R$ 17,48, em 70 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Suporte Base Carregador Controles Compatível com Playstation PS4…. Imagem: https://http2.mlstatic.com/D_NQ_NP_903454-MLA116376701107_082026-O.webp. Hook 0-3s: Antes de comprar Suporte Base Carregador Controles Compatível com Playstation PS4…, olha o que o histórico mostra. Mostre preço atual R$ 39,99, média R$ 39,85 e menor observado R$ 38,70. Narração: Antes de comprar Suporte Base Carregador Controles Compatível com Playstation PS4…, olha o que o histórico mostra. Hoje ele aparece por R$ 39,99. No Radar, a média foi R$ 39,85 e o menor valor observado foi R$ 38,70, em 70 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+
+---
+
+## Dia 7 · Vídeo 2 — Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…
+
+**Ângulo:** Preço na Mira: vale comprar agora?
+**Preço:** R$ 8.867,00 · média R$ 8.277,19 · mínimo R$ 7.199,00
+**Base:** 57 dias acompanhados · 656 observações
+**Destino:** https://miradesconto.github.io/miradesconto/blog/notebook-para-trabalho-configuracoes/
+**Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_727317-MLA101294168698_122025-T.webp
+
+**Hook**
+
+Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra.
+
+**Roteiro**
+
+Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Hoje ele aparece por R$ 8.867,00. No Radar, a média foi R$ 8.277,19 e o menor valor observado foi R$ 7.199,00, em 57 dias acompanhados. O preço atual está 7,1% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
+
+**Legenda**
+
+PREÇO NA MIRA — Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…
+Hoje: R$ 8.867,00
+Média observada: R$ 8.277,19
+Menor observado: R$ 7.199,00
+Base: 57 dias acompanhados
+
+O preço atual está 7,1% acima da média observada.
+
+Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/notebook-para-trabalho-configuracoes/
+Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
+
+**Prompt Pippit**
+
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_727317-MLA101294168698_122025-T.webp. Hook 0-3s: Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Mostre preço atual R$ 8.867,00, média R$ 8.277,19 e menor observado R$ 7.199,00. Narração: Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Hoje ele aparece por R$ 8.867,00. No Radar, a média foi R$ 8.277,19 e o menor valor observado foi R$ 7.199,00, em 57 dias acompanhados. O preço atual está 7,1% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
