@@ -45,7 +45,8 @@ Vídeos, Instagram, TikTok, YouTube, Telegram e mudanças no site.
 - **Publicação:** reaproveita `integracoes/pinterest/api.py` e as travas de `fila_afiliados.py` (estado "uncertain" antes do POST, conferência de link e pasta, sem duplicatas). Link = `affiliate_url` original.
 - **Ritmo:** 1 pin por execução, 5 execuções por dia em horários espaçados; nunca repete produto (`item_id`).
 - **Armazenamento:** a imagem não é commitada; fica como artefato da execução (30 dias). O estado guarda item, hash, pin e resultado da revisão.
-- **Rotulagem:** decoração e miniaturas recebem "Decoração de setup"; o filtro `is_tech` deixa de aceitar "para monitor/notebook" como prova de tecnologia.
+- **Rotulagem nos pins:** decoração e miniaturas recebem a pílula "Decoração de setup". O filtro `is_tech` do site **não** é alterado nesta etapa, porque isso tiraria miniaturas do site; a etiqueta correta no site fica para a etapa 3.
+- **Trava de ativação:** variável do repositório `MIRA_PINTEREST_ESCALA_ENABLED` (começa `false`). Só vira `true` depois que o Caio aprovar 3 amostras e confirmar que o Pinterest está cadastrado como canal no painel de afiliados da Shopee.
 
 ## Fica com o construtor
 Fontes (livres, OFL) próximas às dos pins atuais, desenho das ondas verdes em SVG/CSS, horários exatos das execuções, prompt do Gemini.
