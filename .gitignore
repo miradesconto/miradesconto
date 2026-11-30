@@ -12,3 +12,4 @@ gha-creds-*.json
 .env
 .env.*
 !.env.example
+saida/

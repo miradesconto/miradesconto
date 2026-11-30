@@ -197,5 +197,130 @@ class ArteTests(unittest.TestCase):
         self.assertEqual(Image.open(p).size, (1000, 1500))
 
 
+class RevisaoTests(unittest.TestCase):
+    def test_sem_chave_ou_erro_reprova(self):
+        from escala.gemini import revisar
+        self.assertFalse(revisar(None, b"x", "t")["aprovado"])
+        self.assertFalse(revisar("k", b"x", "t", http=fake_http_error())["aprovado"])
+        self.assertFalse(revisar("k", b"x", "t", http=fake_http({"aprovado": "sim"}))["aprovado"])
+
+    def test_aprova_so_com_true_explicito(self):
+        from escala.gemini import revisar
+        r = revisar("k", b"x", "t", http=fake_http({"aprovado": True, "motivos": []}))
+        self.assertEqual(r, {"aprovado": True, "motivos": []})
+        r = revisar("k", b"x", "t", http=fake_http({"aprovado": False, "motivos": ["foto borrada"]}))
+        self.assertEqual(r, {"aprovado": False, "motivos": ["foto borrada"]})
+
+
+class ApiFalsa:
+    def __init__(self, existentes=None):
+        self.posts, self.existentes = [], existentes or {}
+
+    def existing_pins(self, token):
+        return dict(self.existentes)
+
+    def find_board(self, token, nome):
+        return "B1"
+
+    def request(self, token, path, payload=None):
+        if path == "/pins" and payload is not None:
+            self.posts.append(payload)
+            return {"id": "111"}
+        if path == "/pins/111":
+            return {"id": "111", "link": self.posts[-1]["link"], "board_id": "B1"}
+        raise AssertionError(path)
+
+
+@unittest.skipUnless(TEM_ARTE, "Pillow/Playwright ausentes")
+class PublicadorTests(unittest.TestCase):
+    AGORA = __import__("datetime").datetime(2026, 11, 30, 12, tzinfo=__import__("datetime").timezone.utc)
+
+    def setUp(self):
+        import tempfile
+        from escala import publicar
+        self.publicar = publicar
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.rows = [linha("1", 9272), linha("2", 3000, url="https://s.shopee.com.br/def", title="Hub USB 4 Portas", keyword="hub usb")]
+        self.saves, self.api = [], ApiFalsa()
+
+    def _run(self, estado=None, **kw):
+        import copy
+        base = dict(publish=True, save=lambda s: self.saves.append(copy.deepcopy(s)), baixar=lambda url: _img_bytes(1024, 1024, "JPEG"),
+                    render_fn=lambda item, foto, saida: (Path(saida).write_bytes(b"PNG-" + item["item_id"].encode()), Path(saida))[1],
+                    revisar_fn=lambda key, png, titulo: {"aprovado": True, "motivos": []}, agora=self.AGORA,
+                    api=self.api, saida_dir=Path(self.tmp.name))
+        base.update(kw)
+        return self.publicar.run(self.rows, estado or {"schemaVersion": 1, "posts": {}}, "tok", None, **base)
+
+    def test_publica_o_mais_vendido_com_link_original(self):
+        r = self._run()
+        self.assertEqual(r["publicado"], "1")
+        self.assertEqual(self.saves[0]["posts"]["1"]["status"], "uncertain")
+        self.assertEqual(self.saves[-1]["posts"]["1"]["status"], "published")
+        self.assertEqual(self.saves[-1]["posts"]["1"]["pinId"], "111")
+        post = self.api.posts[0]
+        self.assertEqual(post["link"], "https://s.shopee.com.br/abc")
+        self.assertEqual(post["board_id"], "B1")
+        self.assertLessEqual(len(post["title"]), 100)
+        self.assertNotRegex(post["description"], r"R\$|%|desconto")
+        self.assertIn("afiliado", post["description"])
+        self.assertEqual(len(self.api.posts), 1)
+
+    def test_envio_incerto_bloqueia(self):
+        estado = {"schemaVersion": 1, "posts": {"9": {"status": "uncertain", "link": "x"}}}
+        with self.assertRaises(RuntimeError):
+            self._run(estado)
+        self.assertEqual(self.api.posts, [])
+
+    def test_limite_diario(self):
+        hoje = self.AGORA.isoformat()
+        estado = {"schemaVersion": 1, "posts": {str(i): {"status": "published", "at": hoje} for i in range(10, 15)}}
+        r = self._run(estado)
+        self.assertIsNone(r["publicado"])
+        self.assertIn("limite", r["motivo"])
+        self.assertEqual(self.api.posts, [])
+
+    def test_publicados_ha_mais_de_24h_nao_contam(self):
+        velho = (self.AGORA - __import__("datetime").timedelta(hours=25)).isoformat()
+        estado = {"schemaVersion": 1, "posts": {str(i): {"status": "published", "at": velho} for i in range(10, 15)}}
+        self.assertEqual(self._run(estado)["publicado"], "1")
+
+    def test_reprovado_nao_publica_e_segue_para_o_proximo(self):
+        r = self._run(revisar_fn=lambda k, png, t: {"aprovado": png.endswith(b"2"), "motivos": ["foto borrada"]})
+        self.assertEqual(r["publicado"], "2")
+        estados = self.saves[-1]["posts"]
+        self.assertEqual(estados["1"]["status"], "reprovado")
+        self.assertEqual(estados["1"]["motivos"], ["foto borrada"])
+        self.assertEqual([p["link"] for p in self.api.posts], ["https://s.shopee.com.br/def"])
+
+    def test_imagem_ruim_pula(self):
+        self.rows[1]["image_url"] = "https://cf.shopee.com.br/file/y"
+        r = self._run(baixar=lambda url: _img_bytes(300, 300, "JPEG") if url.endswith("x") else _img_bytes(1024, 1024, "JPEG"))
+        self.assertEqual(self.saves[0]["posts"]["1"]["status"], "imagem_ruim")
+        self.assertEqual(r["publicado"], "2")
+
+    def test_link_ja_no_pinterest_nao_duplica(self):
+        self.api.existentes = {"https://s.shopee.com.br/abc": "999"}
+        r = self._run()
+        self.assertEqual(r["publicado"], "2")
+        self.assertEqual(self.saves[0]["posts"]["1"], {"status": "existing", "pinId": "999", "link": "https://s.shopee.com.br/abc", "at": self.AGORA.isoformat()})
+
+    def test_previa_nao_publica_nem_salva(self):
+        r = self._run(publish=False)
+        self.assertEqual(r["previa"], "1")
+        self.assertEqual(self.api.posts, [])
+        self.assertEqual(self.saves, [])
+        self.assertTrue((Path(self.tmp.name) / "pin-1.png").exists())
+
+    def test_publish_exige_main_e_variavel_ligada(self):
+        import os
+        from unittest.mock import patch
+        env = {"GITHUB_ACTIONS": "true", "GITHUB_REF": "refs/heads/main", "MIRA_PINTEREST_ESCALA_ENABLED": "false"}
+        with patch.dict(os.environ, env, clear=False), patch.object(sys, "argv", ["publicar.py", "--publish"]):
+            with self.assertRaises(RuntimeError):
+                self.publicar.main()
+
+
 if __name__ == "__main__":
     unittest.main()

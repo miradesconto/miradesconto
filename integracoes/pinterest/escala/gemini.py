@@ -56,3 +56,23 @@ def titulo_curto(titulo, api_key, http=urlopen):
     if dentro and all(palavras_validas(x, titulo) for x in (l1, l2, sub)):
         return l1, l2, sub
     return titulo_regra(titulo)
+
+
+PROMPT_REVISAO = """Você revisa a arte de um pin do Pinterest antes da publicação automática.
+Título original do anúncio na Shopee: {titulo}
+Reprove (aprovado=false) se QUALQUER item ocorrer: foto do produto borrada, pixelada ou cortada;
+texto cortado, sobreposto ou ilegível; produto da foto incompatível com o título original;
+qualquer preço, desconto, porcentagem ou promessa de frete escrita na arte; logo distorcido.
+Responda só JSON: {{"aprovado": true|false, "motivos": ["..."]}}."""
+
+
+def revisar(api_key, png, titulo_original, http=urlopen):
+    if not api_key:
+        return {"aprovado": False, "motivos": ["revisão indisponível"]}
+    try:
+        r = gemini_json(api_key, PROMPT_REVISAO.format(titulo=titulo_original), imagem_png=png, http=http)
+        motivos = r.get("motivos", []) if isinstance(r, dict) else []
+        motivos = [str(m)[:200] for m in motivos][:5] if isinstance(motivos, list) else []
+        return {"aprovado": isinstance(r, dict) and r.get("aprovado") is True, "motivos": motivos}
+    except RuntimeError:
+        return {"aprovado": False, "motivos": ["revisão indisponível"]}
