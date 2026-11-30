@@ -1,12 +1,14 @@
-"""Publica 1 pin por execução (máx. 5 em 24 h) com os achados mais vendidos da Shopee.
+"""Publica 1 pin por execução (máx. 5 por dia de Brasília) com os achados mais vendidos da Shopee.
 
-Prévia (padrão): gera a arte do primeiro candidato aprovado em saida/, sem publicar nem salvar estado.
+Prévia (padrão): gera até 3 artes aprovadas em saida/, sem publicar nem salvar estado.
 Publicação (--publish): só no workflow da main com MIRA_PINTEREST_ESCALA_ENABLED=true.
 """
 import argparse
+import base64
 import hashlib
 import json
 import os
+import subprocess
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -15,13 +17,11 @@ from urllib.request import Request, urlopen
 if __name__ == "__main__":  # execução direta: torna integracoes/pinterest importável
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-import base64  # noqa: E402
-
 from api import pinterest_request  # noqa: E402
 from escala.arte import imagem_ok, render  # noqa: E402
-from escala.candidatos import candidatos, vendas_txt  # noqa: E402
+from escala.candidatos import candidatos, tem_termo_comercial, vendas_txt  # noqa: E402
 from escala.gemini import revisar, titulo_curto  # noqa: E402
-from fila_automatica import checkpoint, existing_pins, normalize  # noqa: E402
+from fila_automatica import existing_pins, normalize  # noqa: E402
 from link_rules import affiliate_description  # noqa: E402
 from publicar_lote import find_board  # noqa: E402
 
@@ -32,7 +32,9 @@ SAIDA = ROOT / "saida"
 PASTA = "Ofertas de Tecnologia e Achadinhos | MiraDesconto"
 LIMITE_DIA = 5
 TENTATIVAS_POR_EXECUCAO = 4
+PREVIAS = 3
 MAX_FOTO = 8 * 1024 * 1024
+BRASILIA = timezone(timedelta(hours=-3))  # sem horário de verão desde 2019
 
 
 class ApiPinterest:
@@ -50,11 +52,40 @@ def baixar_foto(url):
     return dados
 
 
-def _quando(texto):
+def _git(*args, raiz=ROOT):
+    r = subprocess.run(["git", *args], cwd=raiz, capture_output=True, text=True)
+    if r.returncode != 0:
+        raise RuntimeError(f"git {args[0]} falhou.")
+    return r.stdout.strip()
+
+
+def salvar_estado(state, path=STATE, git=None, raiz=ROOT, tentativas=3):
+    """Grava, commita e envia o estado. Se a main andou, refaz sobre ela só se ninguém mexeu neste arquivo."""
+    git = git or (lambda *a: _git(*a, raiz=raiz))
+    path.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    rel = path.relative_to(raiz).as_posix()
+    git("add", "--", rel)
+    git("commit", "-m", "Pinterest escala: registra estado da publicação", "--", rel)
+    for _ in range(tentativas):
+        try:
+            git("push", "origin", "HEAD:main")
+            return
+        except RuntimeError:
+            git("fetch", "origin", "main")
+            if git("rev-parse", f"origin/main:{rel}") != git("rev-parse", f"HEAD~1:{rel}"):
+                raise RuntimeError("Outro processo alterou o estado do Pinterest; automação pausada.")
+            git("rebase", "origin/main")
+    raise RuntimeError("Não foi possível enviar o estado do Pinterest.")
+
+
+def _dia(texto):
     try:
-        return datetime.fromisoformat(texto)
+        quando = datetime.fromisoformat(texto)
     except (TypeError, ValueError):
         return None
+    if quando.tzinfo is None:
+        quando = quando.replace(tzinfo=timezone.utc)
+    return quando.astimezone(BRASILIA).date()
 
 
 def _textos(item):
@@ -69,16 +100,29 @@ def run(rows, state, token, gemini_key, publish=False, save=None, baixar=baixar_
         raise ValueError("Estado inválido.")
     posts = state["posts"]
     if any(p.get("status") == "uncertain" for p in posts.values()):
-        raise RuntimeError("Envio incerto pendente: conferir o Pinterest antes de continuar.")
+        raise RuntimeError("Envio incerto pendente: conferir o Pinterest antes de continuar (ver README).")
     agora = agora or datetime.now(timezone.utc)
-    recentes = [p for p in posts.values() if p.get("status") == "published"
-                and (_quando(p.get("at")) or agora - timedelta(days=2)) > agora - timedelta(hours=24)]
-    if publish and len(recentes) >= limite_dia:
-        return {"publicado": None, "motivo": f"limite de {limite_dia} pins em 24 h atingido"}
+    hoje = agora.astimezone(BRASILIA).date()
+    publicados_hoje = sum(1 for p in posts.values() if p.get("status") == "published" and _dia(p.get("at")) == hoje)
+    if publish and publicados_hoje >= limite_dia:
+        return {"publicado": None, "motivo": f"limite de {limite_dia} pins hoje atingido"}
 
-    marcar = (lambda k, v: (posts.__setitem__(k, {**v, "at": agora.isoformat()}), save(state))) if publish else (lambda k, v: None)
+    alterado = False
+
+    def marcar(chave, valor, gravar=False):
+        # Registros ficam em memória e vão juntos na próxima gravação (menos pushes disputando a main).
+        nonlocal alterado
+        if publish:
+            posts[chave] = {**valor, "at": agora.isoformat()}
+            alterado = True
+            if gravar:
+                save(state)
+                alterado = False
+
+    previas = []
     existentes = api.existing_pins(token) if publish else {}
-    for item in candidatos(rows, usados=set(posts))[:TENTATIVAS_POR_EXECUCAO]:
+    limite = TENTATIVAS_POR_EXECUCAO if publish else TENTATIVAS_POR_EXECUCAO + PREVIAS
+    for item in candidatos(rows, usados=set(posts))[:limite]:
         chave, link = item["item_id"], item["affiliate_url"]
         if normalize(link) in existentes:
             marcar(chave, {"status": "existing", "pinId": existentes[normalize(link)], "link": link})
@@ -92,24 +136,31 @@ def run(rows, state, token, gemini_key, publish=False, save=None, baixar=baixar_
             continue
         item["linha1"], item["linha2"], item["subtitulo"] = titulo_curto(item["title"], gemini_key)
         try:
+            titulo, descricao = _textos(item)
+            if any(tem_termo_comercial(x) for x in (item["linha1"], item["linha2"], item["subtitulo"], titulo)):
+                raise ValueError("Termo comercial no título.")
             arquivo = render_fn(item, foto, Path(saida_dir) / f"pin-{chave}.png")
-        except RuntimeError as erro:  # título que não cabe, tamanho errado: não publica esta arte
-            marcar(chave, {"status": "reprovado", "link": link, "motivos": [str(erro)]})
+            png = Path(arquivo).read_bytes()
+        except Exception as erro:  # qualquer falha da arte reprova este item e segue (não trava a fila)
+            marcar(chave, {"status": "reprovado", "link": link, "motivos": [f"{type(erro).__name__}: {erro}"[:200]]})
             print(f"REPROVADO {chave}: {erro}")
             continue
-        png = Path(arquivo).read_bytes()
         revisao = revisar_fn(gemini_key, png, item["title"])
+        if revisao.get("indisponivel"):
+            raise RuntimeError("Revisão do Gemini indisponível (chave, cota ou rede); nada foi registrado.")
         if revisao.get("aprovado") is not True:
             marcar(chave, {"status": "reprovado", "link": link, "motivos": revisao.get("motivos", [])})
             print(f"REPROVADO {chave}: {'; '.join(revisao.get('motivos', []))}")
             continue
         if not publish:
+            previas.append(chave)
             print(f"PRÉVIA {chave}: {arquivo}")
-            return {"publicado": None, "motivo": "prévia", "previa": chave}
-        titulo, descricao = _textos(item)
+            if len(previas) >= PREVIAS:
+                break
+            continue
         board = api.find_board(token, PASTA)
         sha = hashlib.sha256(png).hexdigest()
-        marcar(chave, {"status": "uncertain", "link": link, "sha256": sha})  # persistir antes do POST
+        marcar(chave, {"status": "uncertain", "link": link, "sha256": sha}, gravar=True)  # antes do POST
         criado = api.request(token, "/pins", {
             "board_id": board, "title": titulo, "description": descricao, "link": link,
             "alt_text": f"{titulo} — divulgação de afiliado MiraDesconto",
@@ -121,9 +172,13 @@ def run(rows, state, token, gemini_key, publish=False, save=None, baixar=baixar_
         conferido = api.request(token, "/pins/" + pin_id)
         if normalize(conferido.get("link", "")) != normalize(link) or str(conferido.get("board_id")) != str(board):
             raise RuntimeError("Pin criado, mas destino não confirmado; automação pausada.")
-        marcar(chave, {"status": "published", "pinId": pin_id, "link": link, "sha256": sha})
+        marcar(chave, {"status": "published", "pinId": pin_id, "link": link, "sha256": sha}, gravar=True)
         print(f"PUBLICADO {chave}: https://www.pinterest.com/pin/{pin_id}/")
         return {"publicado": chave, "motivo": "ok"}
+    if publish and alterado:
+        save(state)
+    if not publish:
+        return {"publicado": None, "motivo": "prévia", "previas": previas}
     return {"publicado": None, "motivo": "nenhum candidato aprovado nesta execução"}
 
 
@@ -136,7 +191,7 @@ def main():
         raise RuntimeError("Publicação restrita ao workflow na main com MIRA_PINTEREST_ESCALA_ENABLED=true.")
     resultado = run(json.loads(DADOS.read_text(encoding="utf-8")), json.loads(STATE.read_text(encoding="utf-8")),
                     os.getenv("PINTEREST_ACCESS_TOKEN", "").strip(), os.getenv("GEMINI_API_KEY", "").strip() or None,
-                    publish=args.publish, save=lambda s: checkpoint(s, path=STATE, persist_git=True))
+                    publish=args.publish, save=salvar_estado)
     print(json.dumps(resultado, ensure_ascii=False))
 
 

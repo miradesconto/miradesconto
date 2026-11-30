@@ -5,7 +5,7 @@ import re
 import unicodedata
 from urllib.request import Request, urlopen
 
-from escala.candidatos import MAX_L1, MAX_L2, MAX_SUB, titulo_regra
+from escala.candidatos import MAX_L1, MAX_L2, MAX_SUB, tem_termo_comercial, titulo_regra
 
 MODELO = "gemini-3.5-flash-lite"
 URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODELO}:generateContent"
@@ -53,7 +53,7 @@ def titulo_curto(titulo, api_key, http=urlopen):
     except (RuntimeError, AttributeError):
         return titulo_regra(titulo)
     dentro = l1 and len(l1) <= MAX_L1 and len(l2) <= MAX_L2 and len(sub) <= MAX_SUB
-    if dentro and all(palavras_validas(x, titulo) for x in (l1, l2, sub)):
+    if dentro and all(palavras_validas(x, titulo) and not tem_termo_comercial(x) for x in (l1, l2, sub)):
         return l1, l2, sub
     return titulo_regra(titulo)
 
@@ -67,12 +67,16 @@ Responda só JSON: {{"aprovado": true|false, "motivos": ["..."]}}."""
 
 
 def revisar(api_key, png, titulo_original, http=urlopen):
+    # "indisponivel" separa falha de infraestrutura (sem chave, cota, rede) de uma reprovação de verdade.
+    indisponivel = {"aprovado": False, "motivos": ["revisão indisponível"], "indisponivel": True}
     if not api_key:
-        return {"aprovado": False, "motivos": ["revisão indisponível"]}
+        return indisponivel
     try:
         r = gemini_json(api_key, PROMPT_REVISAO.format(titulo=titulo_original), imagem_png=png, http=http)
-        motivos = r.get("motivos", []) if isinstance(r, dict) else []
-        motivos = [str(m)[:200] for m in motivos][:5] if isinstance(motivos, list) else []
-        return {"aprovado": isinstance(r, dict) and r.get("aprovado") is True, "motivos": motivos}
     except RuntimeError:
-        return {"aprovado": False, "motivos": ["revisão indisponível"]}
+        return indisponivel
+    if not isinstance(r, dict) or not isinstance(r.get("aprovado"), bool):
+        return indisponivel  # resposta fora do formato não é uma reprovação da arte
+    motivos = r.get("motivos", [])
+    motivos = [str(m)[:200] for m in motivos][:5] if isinstance(motivos, list) else []
+    return {"aprovado": r["aprovado"] is True, "motivos": motivos, "indisponivel": False}

@@ -58,3 +58,12 @@ Documentação: https://developers.pinterest.com/docs/getting-started/set-up-aut
 
 ## Escala automática (desde 29/11/2026)
 `escala/publicar.py` publica 1 pin por execução (máx. 5 em 24 h) dos achados da Shopee mais vendidos (`_data/shopee_gamer_publicados.json`). Sem `--publish` gera só a prévia em `saida/`. Estado em `estado_escala.json`; trava `MIRA_PINTEREST_ESCALA_ENABLED`. Testes: `python -m unittest tests.test_pinterest_escala` (local com Edge: `PIN_BROWSER_CHANNEL=msedge`).
+
+### Envio incerto (`"status": "uncertain"` em `estado_escala.json`)
+Significa que a execução gravou a intenção de publicar e parou antes de confirmar o pin. Todas as execuções seguintes param de propósito, para não repostar.
+1. Abrir a pasta "Ofertas de Tecnologia e Achadinhos | MiraDesconto" no Pinterest e procurar um pin com o link (`link`) do registro.
+2. Se o pin existir: trocar o registro para `"status": "published"` e preencher `"pinId"` com o ID do pin.
+3. Se não existir: apagar o registro.
+4. Fazer commit na `main`. A automação volta na próxima execução.
+
+Se a execução falhar com "Revisão do Gemini indisponível", nada foi registrado. Conferir o secret `GEMINI_API_KEY` e a cota.

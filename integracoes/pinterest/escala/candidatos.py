@@ -17,8 +17,14 @@ ROTULOS = {
                     "power bank usb c"),
     "Games": ("controle dualsense", "controle xbox series", "console playstation 5", "console xbox series"),
 }
-PROMO = re.compile(r"\b(?:promo[cç][aã]o|atualizar|oferta|frete gr[aá]tis|envio imediato|pronta entrega|"
-                   r"original|lan[cç]amento)\b\s*!*", re.I)
+# Termos comerciais nunca vão para a arte nem para o título do pin (preço muda; o pin dura meses).
+_TERMOS = (r"promo[cç][aã]o|promo[cç][oõ]es|atualizar|ofertas?|frete|gr[aá]tis|envio imediato|pronta entrega|original|"
+           r"lan[cç]amento|descontos?|off|cupom|cupons|estoque|black\s*friday|liquida[cç][aã]o|queima|baratos?|"
+           r"menor\s+pre[cç]o|[uú]ltimas(?:\s+unidades)?|imperd[ií]vel|pre[cç]o")
+COMERCIAL = re.compile(r"r\$|\$\s*\d|\d\s*%|%|\b(?:" + _TERMOS + r")\b", re.I)
+PROMO = re.compile(r"r\$\s*[\d.,]*|\$\s*[\d.,]+|-?\d+(?:[.,]\d+)?\s*%|\b(?:" + _TERMOS + r")\b\s*!*", re.I)
+MARCAS = {"jbl", "amd", "aoc", "hp", "lg", "tcl", "qcy", "msi", "xxl", "xl", "dji", "asus", "acer", "nvidia"}
+UNIDADES = {"cm", "mm", "m", "kg", "g", "ml", "l", "mah", "w", "v", "pol"}
 SIGLAS = {"usb", "led", "rgb", "hd", "ssd", "tws", "hdmi", "nvme", "pc", "tv", "lcd", "argb", "anc", "ram",
           "cpu", "gpu", "rtx", "gtx", "abs", "mdf", "ps4", "ps5", "4k", "8k", "fhd", "uhd", "vga", "usb-c"}
 MINUSCULAS = {"de", "da", "do", "das", "dos", "e", "para", "com", "em", "a", "o", "no", "na", "sem", "por"}
@@ -40,9 +46,18 @@ def rotulo(keyword):
     return "Achado Shopee"
 
 
+def tem_termo_comercial(texto):
+    return bool(COMERCIAL.search(str(texto or "")))
+
+
 def _caixa(palavra, primeira):
-    if palavra.lower() in SIGLAS or re.fullmatch(r"\d+[a-z]", palavra, re.I):  # 3D, 4K
+    baixa = palavra.lower()
+    if baixa in SIGLAS or baixa in MARCAS or re.fullmatch(r"\d+[a-z]", palavra, re.I):  # 3D, 4K, JBL
         return palavra.upper()
+    numero = re.fullmatch(r"(\d+)([a-z]+)", baixa)
+    if numero:  # 4cm continua 4cm; 520bt vira 520BT; 144hz vira 144Hz
+        sufixo = numero.group(2)
+        return numero.group(1) + (sufixo if sufixo in UNIDADES else "Hz" if sufixo == "hz" else sufixo.upper())
     if any(c.isupper() for c in palavra[1:]) and palavra != palavra.upper():
         return palavra  # caixa mista da própria marca (iPhone, PlayStation)
     if not primeira and palavra.lower() in MINUSCULAS:

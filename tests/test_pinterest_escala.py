@@ -95,6 +95,30 @@ class TextosTests(unittest.TestCase):
         self.assertIn("USB", " ".join(titulo_regra("HUB USB 4 PORTAS")))
 
 
+class TermosComerciaisTests(unittest.TestCase):
+    def test_detecta_preco_desconto_e_promocao(self):
+        from escala.candidatos import tem_termo_comercial
+        for t in ["R$ 9,90 -50%", "50% OFF", "Desconto", "Cupom R$10", "Frete Grátis", "Últimas Unidades",
+                  "Queima de Estoque", "Black Friday", "Liquidação", "Menor Preço", "Barato", "$ 20"]:
+            self.assertTrue(tem_termo_comercial(t), t)
+        for t in ["Mouse Gamer Sem Fio", "Hub USB 4 Portas", "Monitor 24 Polegadas", "Mini Jesus Sentado 4cm"]:
+            self.assertFalse(tem_termo_comercial(t), t)
+
+    def test_regra_remove_termos_comerciais(self):
+        from escala.candidatos import tem_termo_comercial
+        for t in ["Fone Bluetooth TWS 50% OFF Desconto Queima de Estoque", "BLACK FRIDAY Mouse Gamer Cupom R$10",
+                  "Suporte Articulado ÚLTIMAS UNIDADES Monitor"]:
+            self.assertFalse(tem_termo_comercial(" ".join(titulo_regra(t))), titulo_regra(t))
+
+    def test_gemini_com_preco_cai_na_regra(self):
+        r = fake_http({"linha1": "Mouse Gamer", "linha2": "R$ 9,90 -50%", "subtitulo": ""})
+        self.assertEqual(titulo_curto("Mouse Gamer Sem Fio", "k", http=r), titulo_regra("Mouse Gamer Sem Fio"))
+
+    def test_siglas_em_caixa_alta_mantidas(self):
+        self.assertIn("JBL", " ".join(titulo_regra("Fone JBL Tune 520BT")))
+        self.assertIn("AMD", " ".join(titulo_regra("PROCESSADOR AMD RYZEN")))
+
+
 class CandidatosTests(unittest.TestCase):
     def test_filtra_vendas_link_e_ordena(self):
         rows = [linha("1", 9272),
@@ -213,12 +237,18 @@ class RevisaoTests(unittest.TestCase):
         self.assertFalse(revisar("k", b"x", "t", http=fake_http_error())["aprovado"])
         self.assertFalse(revisar("k", b"x", "t", http=fake_http({"aprovado": "sim"}))["aprovado"])
 
+    def test_indisponivel_e_sinalizado(self):
+        from escala.gemini import revisar
+        self.assertTrue(revisar(None, b"x", "t")["indisponivel"])
+        self.assertTrue(revisar("k", b"x", "t", http=fake_http_error())["indisponivel"])
+        self.assertFalse(revisar("k", b"x", "t", http=fake_http({"aprovado": False, "motivos": ["x"]})).get("indisponivel", False))
+
     def test_aprova_so_com_true_explicito(self):
         from escala.gemini import revisar
         r = revisar("k", b"x", "t", http=fake_http({"aprovado": True, "motivos": []}))
-        self.assertEqual(r, {"aprovado": True, "motivos": []})
+        self.assertEqual((r["aprovado"], r["motivos"]), (True, []))
         r = revisar("k", b"x", "t", http=fake_http({"aprovado": False, "motivos": ["foto borrada"]}))
-        self.assertEqual(r, {"aprovado": False, "motivos": ["foto borrada"]})
+        self.assertEqual((r["aprovado"], r["motivos"]), (False, ["foto borrada"]))
 
 
 class ApiFalsa:
@@ -313,6 +343,114 @@ class PublicadorTests(unittest.TestCase):
         self.assertEqual(r["publicado"], "2")
         self.assertEqual(self.saves[0]["posts"]["1"]["status"], "reprovado")
 
+    def test_gemini_indisponivel_para_sem_marcar_nada(self):
+        with self.assertRaises(RuntimeError):
+            self._run(revisar_fn=lambda k, png, t: {"aprovado": False, "motivos": ["revisão indisponível"], "indisponivel": True})
+        self.assertEqual(self.saves, [])
+        self.assertEqual(self.api.posts, [])
+
+    def test_titulo_com_termo_comercial_e_reprovado(self):
+        import escala.publicar as pub
+        from unittest.mock import patch
+        with patch.object(pub, "titulo_curto", lambda t, k: ("Mouse 50% OFF", "", "")):
+            r = self._run()
+        self.assertIsNone(r["publicado"])
+        self.assertEqual(self.api.posts, [])
+        self.assertEqual(self.saves[-1]["posts"]["1"]["status"], "reprovado")
+
+    def test_erro_qualquer_na_arte_nao_trava_a_fila(self):
+        def render_falha(item, foto, saida):
+            if item["item_id"] == "1":
+                raise ValueError("Foto do produto inválida.")
+            Path(saida).write_bytes(b"PNG")
+            return Path(saida)
+        self.assertEqual(self._run(render_fn=render_falha)["publicado"], "2")
+
+    def test_foto_fora_do_ar_vira_imagem_ruim(self):
+        def baixar(url):
+            if url.endswith("x"):
+                raise OSError("offline")
+            return _img_bytes(1024, 1024, "JPEG")
+        self.rows[1]["image_url"] = "https://cf.shopee.com.br/file/y"
+        self.assertEqual(self._run(baixar=baixar)["publicado"], "2")
+        self.assertEqual(self.saves[0]["posts"]["1"]["status"], "imagem_ruim")
+
+    def test_registros_vao_junto_com_o_uncertain(self):
+        self.rows[1]["image_url"] = "https://cf.shopee.com.br/file/y"
+        self._run(baixar=lambda url: _img_bytes(300, 300, "JPEG") if url.endswith("x") else _img_bytes(1024, 1024, "JPEG"))
+        self.assertEqual(len(self.saves), 2)  # 1 gravação com imagem_ruim + uncertain, 1 com published
+        self.assertEqual(self.saves[0]["posts"]["1"]["status"], "imagem_ruim")
+        self.assertEqual(self.saves[0]["posts"]["2"]["status"], "uncertain")
+
+    def test_sem_publicacao_grava_uma_vez_no_fim(self):
+        self._run(revisar_fn=lambda k, png, t: {"aprovado": False, "motivos": ["x"]})
+        self.assertEqual(len(self.saves), 1)
+        self.assertEqual({p["status"] for p in self.saves[0]["posts"].values()}, {"reprovado"})
+
+    def test_post_que_falha_deixa_uncertain(self):
+        def explode(token, path, payload=None):
+            raise RuntimeError("Pinterest respondeu HTTP 500.")
+        self.api.request = explode
+        with self.assertRaises(RuntimeError):
+            self._run()
+        self.assertEqual(self.saves[-1]["posts"]["1"]["status"], "uncertain")
+
+    def test_conferencia_falha_deixa_uncertain(self):
+        original = self.api.request
+
+        def outro_destino(token, path, payload=None):
+            r = original(token, path, payload)
+            return {**r, "link": "https://s.shopee.com.br/outro"} if path == "/pins/111" else r
+        self.api.request = outro_destino
+        with self.assertRaises(RuntimeError):
+            self._run()
+        self.assertEqual(self.saves[-1]["posts"]["1"]["status"], "uncertain")
+
+    def test_limite_por_dia_de_brasilia(self):
+        from datetime import datetime, timedelta, timezone
+        brt = timezone(timedelta(hours=-3))
+        ontem_21h10 = datetime(2026, 11, 29, 21, 10, tzinfo=brt)
+        hoje_20h50 = datetime(2026, 11, 30, 20, 50, tzinfo=brt)
+        estado = {"schemaVersion": 1, "posts": {f"p{i}": {"status": "published", "at": (ontem_21h10 - timedelta(hours=3 * i)).isoformat()} for i in range(5)}}
+        self.assertEqual(self._run(estado, agora=hoje_20h50)["publicado"], "1")
+        hoje_cedo = datetime(2026, 11, 30, 9, 5, tzinfo=brt)
+        estado = {"schemaVersion": 1, "posts": {f"p{i}": {"status": "published", "at": (hoje_cedo + timedelta(minutes=i)).isoformat()} for i in range(5)}}
+        self.assertIsNone(self._run(estado, agora=hoje_20h50)["publicado"])
+
+    def test_salvar_estado_tenta_de_novo_se_main_andou_sem_mexer_no_estado(self):
+        chamadas = []
+
+        def git(*args):
+            chamadas.append(args)
+            if args[0] == "push" and sum(1 for c in chamadas if c[0] == "push") == 1:
+                raise RuntimeError("non-fast-forward")
+            if args[0] == "rev-parse":
+                return "blob-igual"
+            return ""
+        caminho = Path(self.tmp.name) / "estado.json"
+        self.publicar.salvar_estado({"schemaVersion": 1, "posts": {}}, path=caminho, git=git, raiz=Path(self.tmp.name))
+        nomes = [c[0] for c in chamadas]
+        self.assertEqual(nomes.count("push"), 2)
+        self.assertIn("rebase", nomes)
+
+    def test_salvar_estado_desiste_se_outro_mexeu_no_estado(self):
+        blobs = iter(["blob-novo", "blob-antigo"])
+
+        def git(*args):
+            if args[0] == "push":
+                raise RuntimeError("non-fast-forward")
+            if args[0] == "rev-parse":
+                return next(blobs)
+            return ""
+        with self.assertRaises(RuntimeError):
+            self.publicar.salvar_estado({"schemaVersion": 1, "posts": {}}, path=Path(self.tmp.name) / "e.json", git=git, raiz=Path(self.tmp.name))
+
+    def test_previa_gera_tres_artes(self):
+        self.rows.append(linha("6", 2000, url="https://s.shopee.com.br/ghi", title="Mousepad Gamer", keyword="mousepad gamer"))
+        r = self._run(publish=False)
+        self.assertEqual(r["previas"], ["1", "2", "6"])
+        self.assertEqual(sorted(p.name for p in Path(self.tmp.name).glob("pin-*.png")), ["pin-1.png", "pin-2.png", "pin-6.png"])
+
     def test_imagem_ruim_pula(self):
         self.rows[1]["image_url"] = "https://cf.shopee.com.br/file/y"
         r = self._run(baixar=lambda url: _img_bytes(300, 300, "JPEG") if url.endswith("x") else _img_bytes(1024, 1024, "JPEG"))
@@ -327,7 +465,7 @@ class PublicadorTests(unittest.TestCase):
 
     def test_previa_nao_publica_nem_salva(self):
         r = self._run(publish=False)
-        self.assertEqual(r["previa"], "1")
+        self.assertEqual(r["previas"][0], "1")
         self.assertEqual(self.api.posts, [])
         self.assertEqual(self.saves, [])
         self.assertTrue((Path(self.tmp.name) / "pin-1.png").exists())
