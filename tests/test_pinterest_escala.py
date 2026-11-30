@@ -4,6 +4,38 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "integracoes/pinterest"))
 from escala.candidatos import candidatos, rotulo, titulo_regra, vendas_txt
+from escala.gemini import gemini_json, palavras_validas, titulo_curto
+import io
+import json as _json
+from urllib.error import URLError
+
+
+class _Resp(io.BytesIO):
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *a):
+        return False
+
+
+def fake_http_raw(texto, chamadas=None):
+    corpo = _json.dumps({"candidates": [{"content": {"parts": [{"text": texto}]}}]}).encode()
+
+    def http(req, timeout=None):
+        if chamadas is not None:
+            chamadas.append(req)
+        return _Resp(corpo)
+    return http
+
+
+def fake_http(obj, chamadas=None):
+    return fake_http_raw(_json.dumps(obj), chamadas)
+
+
+def fake_http_error():
+    def http(req, timeout=None):
+        raise URLError("fora do ar")
+    return http
 
 
 def linha(item_id, sales, url="https://s.shopee.com.br/abc", img="https://cf.shopee.com.br/file/x",
@@ -80,6 +112,44 @@ class CandidatosTests(unittest.TestCase):
 
     def test_vendas_invalidas_sao_ignoradas(self):
         self.assertEqual(candidatos([linha("1", "9272"), linha("2", None), linha("3", True)], usados=set()), [])
+
+
+class GeminiTests(unittest.TestCase):
+    ORIGINAL = "Mini Jesus Sentado Decorativo Para Mesa Monitor"
+
+    def test_aceita_titulo_com_palavras_do_original(self):
+        ok = fake_http({"linha1": "Mini Jesus", "linha2": "Decorativo", "subtitulo": "Para mesa e monitor"})
+        self.assertEqual(titulo_curto(self.ORIGINAL, "k", http=ok), ("Mini Jesus", "Decorativo", "Para mesa e monitor"))
+
+    def test_rejeita_palavra_inventada(self):
+        inventado = fake_http({"linha1": "Mini Jesus", "linha2": "Promoção Imperdível", "subtitulo": ""})
+        self.assertEqual(titulo_curto(self.ORIGINAL, "k", http=inventado), titulo_regra(self.ORIGINAL))
+
+    def test_rejeita_linha_longa(self):
+        longo = fake_http({"linha1": "Mini Jesus Sentado Decorativo", "linha2": "", "subtitulo": ""})
+        self.assertEqual(titulo_curto(self.ORIGINAL, "k", http=longo), titulo_regra(self.ORIGINAL))
+
+    def test_erro_sem_chave_ou_json_ruim_usa_regra(self):
+        self.assertEqual(titulo_curto("Mouse Gamer", "k", http=fake_http_error()), titulo_regra("Mouse Gamer"))
+        self.assertEqual(titulo_curto("Mouse Gamer", None), titulo_regra("Mouse Gamer"))
+        self.assertEqual(titulo_curto("Mouse Gamer", "k", http=fake_http_raw("não é json")), titulo_regra("Mouse Gamer"))
+        self.assertEqual(titulo_curto("Mouse Gamer", "k", http=fake_http(["lista"])), titulo_regra("Mouse Gamer"))
+
+    def test_palavras_validas_ignora_acento_e_caixa(self):
+        self.assertTrue(palavras_validas("Suporte Dobrável", "SUPORTE DOBRAVEL para celular"))
+        self.assertFalse(palavras_validas("Suporte Premium", "Suporte dobrável"))
+        self.assertTrue(palavras_validas("Mesa de PC", "mesa pc"))  # palavras com menos de 3 letras não contam
+        self.assertFalse(palavras_validas("Para mesa", "mesa"))  # "para" tem 4 letras: precisa existir
+
+    def test_requisicao_usa_cabecalho_e_imagem(self):
+        chamadas = []
+        gemini_json("chave-secreta", "oi", imagem_png=b"PNG", http=fake_http({"a": 1}, chamadas))
+        req = chamadas[0]
+        self.assertEqual(req.get_header("X-goog-api-key"), "chave-secreta")
+        self.assertNotIn("chave-secreta", req.full_url)
+        corpo = _json.loads(req.data)
+        self.assertEqual(corpo["contents"][0]["parts"][1]["inline_data"]["mime_type"], "image/png")
+        self.assertIn("gemini-3.5-flash-lite", req.full_url)
 
 
 if __name__ == "__main__":
