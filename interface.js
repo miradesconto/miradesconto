@@ -124,7 +124,7 @@ function makeCard(p) {
     content.append(element('div','old-price',discount ? money(p.oldPrice) : ''));
     const recent = currentPrice(p) !== null;
     content.append(element('div','price',recent ? ((p.platform === 'shopee' && p.priceMax > p.price ? 'A partir de ' : '') + money(p.price)) : 'Consultar preço na loja'));
-    const vendidos = p.platform === 'shopee' ? MiraRodizio.vendasTxt(p.sales) : '';
+    const vendidos = p.platform === 'shopee' && window.MiraRodizio ? window.MiraRodizio.vendasTxt(p.sales) : '';
     if (vendidos) content.append(element('span','sales-badge',vendidos + ' na Shopee'));
     if (recent) {
         const checked = new Date(p.platform === 'shopee' ? p.checkedAt : p.priceCheck.checkedAt).toLocaleString('pt-BR', {timeZone:'America/Sao_Paulo'});
@@ -190,7 +190,10 @@ function pricedFirst(items) {
 }
 // Achados acessíveis em rodízio por hora, com os mais vendidos na frente e categorias misturadas.
 function affordableShopee(items) {
-    const sorted = MiraRodizio.porVendas(items.filter(p => currentPrice(p) !== null && p.priceMax <= 300), Date.now());
+    const baratos = items.filter(p => currentPrice(p) !== null && p.priceMax <= 300);
+    // Sem o módulo de rodízio (falha de rede/bloqueador), mantém a ordem antiga em vez de quebrar a lista.
+    const sorted = window.MiraRodizio ? window.MiraRodizio.porVendas(baratos, Date.now())
+        : baratos.sort((a,b) => a.price-b.price || String(a.id).localeCompare(String(b.id)));
     const groups = new Set(), first = [], rest = [];
     for (const p of sorted) {
         const group = p.offerGroup || p.category;

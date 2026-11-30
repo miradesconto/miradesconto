@@ -53,8 +53,14 @@
   }).filter(Boolean);
   const uniqueFeed = [...new Map(feedOffers.map(offer => [offer.affiliateUrl, offer])).values()];
   // Gira por hora entre os candidatos da loja (antes eram sempre os mesmos 2 de maior pontuação).
-  const best = store => MiraRodizio.girar(uniqueFeed.filter(offer => offer.loja === store)
-    .sort((a, b) => b.rank - a.rank), Date.now()).slice(0, 2);
+  // Itens penalizados pelo sourceRank (rank < 0: cabo HDMI, miniatura, suporte de monitor) não vão ao topo.
+  const Rod = window.MiraRodizio;
+  const best = store => {
+    const daLoja = uniqueFeed.filter(offer => offer.loja === store).sort((a, b) => b.rank - a.rank);
+    const bons = daLoja.filter(offer => offer.rank >= 0);
+    const lista = bons.length >= 2 ? bons : daLoja;
+    return (Rod ? Rod.girar(lista, Date.now()) : lista).slice(0, 2);
+  };
   const [firstShopee, secondShopee] = best('Shopee');
   const [firstML, secondML] = best('Mercado Livre');
   const fallbackSlides = [firstShopee, firstML, secondShopee, secondML].filter(Boolean);
@@ -64,15 +70,12 @@
       !fallbackSlides.some(item => item.affiliateUrl === offer.affiliateUrl))
   ].slice(0, 6);
   let slides = chooseSlides();
-  // Cada visita começa num achado da Shopee sorteado (regra do projeto: o 1º destaque é um anúncio real da Shopee).
-  const inicios = slides.map((s, i) => (s.loja === 'Shopee' ? i : -1)).filter(i => i >= 0);
-  const sorteio = inicios.length ? inicios : slides.map((_, i) => i);
-  let start = sorteio.length ? sorteio[Math.floor(Math.random() * sorteio.length)] : 0;
-  try {
-    const previousId = sessionStorage.getItem('mira:lastShowcase');
-    if (slides.length > 1 && slides[start]?.id === previousId) start = (start + 1) % slides.length;
-    if (slides[start]) sessionStorage.setItem('mira:lastShowcase', slides[start].id);
-  } catch {}
+  // Cada visita começa num achado da Shopee sorteado (regra do projeto: o 1º destaque é um anúncio real da Shopee),
+  // sem repetir o último mostrado na mesma visita.
+  let previousId = null;
+  try { previousId = sessionStorage.getItem('mira:lastShowcase'); } catch {}
+  let start = Rod ? Rod.escolherInicio(slides, previousId) : 0;
+  try { if (slides[start]) sessionStorage.setItem('mira:lastShowcase', slides[start].id); } catch {}
   const shell = element('div','hero-stage');
   const copy = element('div','hero-copy');
   const eyebrow = element('div','hero-eyebrow');
