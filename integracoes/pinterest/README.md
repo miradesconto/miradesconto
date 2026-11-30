@@ -55,3 +55,6 @@ Depois de aprovar uma publicação, confira-a visualmente no Pinterest. Se a API
 
 Desabilite os workflows na aba Actions, revogue o aplicativo no Pinterest e remova os três Secrets Pinterest no GitHub. Isso não apaga Pins já publicados.
 Documentação: https://developers.pinterest.com/docs/getting-started/set-up-authentication-and-authorization/
+
+## Escala automática (desde 29/11/2026)
+`escala/publicar.py` publica 1 pin por execução (máx. 5 em 24 h) dos achados da Shopee mais vendidos (`_data/shopee_gamer_publicados.json`). Sem `--publish` gera só a prévia em `saida/`. Estado em `estado_escala.json`; trava `MIRA_PINTEREST_ESCALA_ENABLED`. Testes: `python -m unittest tests.test_pinterest_escala` (local com Edge: `PIN_BROWSER_CHANNEL=msedge`).
