@@ -124,6 +124,8 @@ function makeCard(p) {
     content.append(element('div','old-price',discount ? money(p.oldPrice) : ''));
     const recent = currentPrice(p) !== null;
     content.append(element('div','price',recent ? ((p.platform === 'shopee' && p.priceMax > p.price ? 'A partir de ' : '') + money(p.price)) : 'Consultar preço na loja'));
+    const vendidos = p.platform === 'shopee' ? MiraRodizio.vendasTxt(p.sales) : '';
+    if (vendidos) content.append(element('span','sales-badge',vendidos + ' na Shopee'));
     if (recent) {
         const checked = new Date(p.platform === 'shopee' ? p.checkedAt : p.priceCheck.checkedAt).toLocaleString('pt-BR', {timeZone:'America/Sao_Paulo'});
         content.append(element('p','store','Conferido em ' + checked + ' (Brasília)'));
@@ -186,10 +188,9 @@ function pricedFirst(items) {
     for (const p of items) (currentPrice(p) !== null ? priced : toConfirm).push(p);
     return priced.concat(toConfirm);
 }
-// Prioriza preço de entrada, com diversidade de uso; não compara modelos como equivalentes.
+// Achados acessíveis em rodízio por hora, com os mais vendidos na frente e categorias misturadas.
 function affordableShopee(items) {
-    const sorted = items.filter(p => currentPrice(p) !== null && p.priceMax <= 300)
-        .sort((a,b) => a.price-b.price || a.priceMax-b.priceMax || String(a.id).localeCompare(String(b.id)));
+    const sorted = MiraRodizio.porVendas(items.filter(p => currentPrice(p) !== null && p.priceMax <= 300), Date.now());
     const groups = new Set(), first = [], rest = [];
     for (const p of sorted) {
         const group = p.offerGroup || p.category;

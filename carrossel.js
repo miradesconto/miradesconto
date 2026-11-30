@@ -52,8 +52,9 @@
     };
   }).filter(Boolean);
   const uniqueFeed = [...new Map(feedOffers.map(offer => [offer.affiliateUrl, offer])).values()];
-  const best = store => uniqueFeed.filter(offer => offer.loja === store)
-    .sort((a, b) => b.rank - a.rank).slice(0, 2);
+  // Gira por hora entre os candidatos da loja (antes eram sempre os mesmos 2 de maior pontuação).
+  const best = store => MiraRodizio.girar(uniqueFeed.filter(offer => offer.loja === store)
+    .sort((a, b) => b.rank - a.rank), Date.now()).slice(0, 2);
   const [firstShopee, secondShopee] = best('Shopee');
   const [firstML, secondML] = best('Mercado Livre');
   const fallbackSlides = [firstShopee, firstML, secondShopee, secondML].filter(Boolean);
@@ -63,7 +64,10 @@
       !fallbackSlides.some(item => item.affiliateUrl === offer.affiliateUrl))
   ].slice(0, 6);
   let slides = chooseSlides();
-  let start = fallbackSlides.length ? 0 : Math.floor(Math.random() * Math.max(1, slides.length));
+  // Cada visita começa num achado da Shopee sorteado (regra do projeto: o 1º destaque é um anúncio real da Shopee).
+  const inicios = slides.map((s, i) => (s.loja === 'Shopee' ? i : -1)).filter(i => i >= 0);
+  const sorteio = inicios.length ? inicios : slides.map((_, i) => i);
+  let start = sorteio.length ? sorteio[Math.floor(Math.random() * sorteio.length)] : 0;
   try {
     const previousId = sessionStorage.getItem('mira:lastShowcase');
     if (slides.length > 1 && slides[start]?.id === previousId) start = (start + 1) % slides.length;

@@ -46,4 +46,20 @@ assert.equal(R.vendasTxt(1000), '+1 mil vendidos');
 assert.equal(R.vendasTxt(640), '+600 vendidos');
 for (const v of [80, '9272', -5, null, undefined, 12.5, NaN]) assert.equal(R.vendasTxt(v), '', String(v));
 
+// Integração com a página (verificações estáticas)
+const html = fs.readFileSync('index.html', 'utf8');
+const carrossel = fs.readFileSync('carrossel.js', 'utf8');
+const ui = fs.readFileSync('interface.js', 'utf8');
+assert.ok(html.includes('"sales":{{ item.sales | jsonify }}'), 'feed da Shopee leva as vendas');
+const pos = nome => html.search(new RegExp('<script src="' + nome.replace('.', '\\.')));
+assert.ok(pos('vitrine-rodizio.js') > 0, 'script do rodízio carregado');
+assert.ok(pos('vitrine-rodizio.js') < pos('interface.js') && pos('vitrine-rodizio.js') < pos('carrossel.js'), 'rodízio antes de quem usa');
+assert.ok(!carrossel.includes('fallbackSlides.length ? 0 :'), 'topo não começa sempre no 1º slide');
+assert.ok(carrossel.includes('MiraRodizio.girar'), 'topo gira os candidatos');
+const affordable = ui.slice(ui.indexOf('function affordableShopee'), ui.indexOf('function filteredProducts'));
+assert.ok(affordable.includes('MiraRodizio.porVendas'), 'ofertas da hora por vendas + rodízio');
+assert.ok(!/\.sort\(\(a,b\) => a\.price-b\.price/.test(affordable), 'não ordena mais pelo mais barato');
+const card = ui.slice(ui.indexOf('function makeCard'), ui.indexOf('function rotateOffers'));
+assert.ok(card.includes('MiraRodizio.vendasTxt') && card.includes('sales-badge'), 'selo de vendas no cartão');
+
 console.log('vitrine-rodizio: ok');

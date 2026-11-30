@@ -57,3 +57,6 @@ details.radar-legend{display:block;padding:12px 0 18px}
 @media(max-width:1100px){.header-container{gap:10px 12px}.header-container .search{max-width:none}}
 @media(max-width:760px){.header-container .mira-mode-bar{order:2;margin-left:auto}.header-container .search{order:4;flex-basis:100%;max-width:none}.header-container .mira-global-nav{order:3;flex-basis:100%;width:100%;justify-content:flex-start}.header-container .mira-languages{order:1}.mira-global-nav a{padding:8px 10px}.catalog-discovery-actions{width:100%;flex-direction:column}.catalog-discovery-actions a{text-align:center}}
 @media(max-width:420px){.header-container .logo{font-size:21px}.header-container .mira-mode-option{font-size:11px;padding:7px}.header-container .mira-languages a{padding:5px 7px}}
+
+/* Selo de vendas real da Shopee (rodízio da vitrine, 30/11/2026) */
+.sales-badge{display:inline-block;margin:4px 0 2px;padding:2px 8px;border-radius:999px;background:#e8f7ee;color:#0f7a37;font-weight:700;font-size:12px;line-height:1.5}
