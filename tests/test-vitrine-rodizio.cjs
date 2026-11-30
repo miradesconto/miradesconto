@@ -62,4 +62,12 @@ assert.ok(!/\.sort\(\(a,b\) => a\.price-b\.price/.test(affordable), 'não ordena
 const card = ui.slice(ui.indexOf('function makeCard'), ui.indexOf('function rotateOffers'));
 assert.ok(card.includes('MiraRodizio.vendasTxt') && card.includes('sales-badge'), 'selo de vendas no cartão');
 
+// "Fim de ano": rodízio diário em vez de 4 IDs fixos
+const bloco = html.slice(html.indexOf('<div class="bf-home-products">'), html.indexOf('<p class="bf-home-note">'));
+assert.ok(bloco.length > 100, 'bloco encontrado');
+assert.ok(!html.includes('MLB5879140276,MLB4027229133'), 'sem lista fixa');
+assert.ok(bloco.includes('site.data.ofertas_automaticas'), 'usa as ofertas mineradas');
+assert.ok(bloco.includes('site.time | date: "%j"') && bloco.includes('modulo'), 'muda por dia');
+assert.ok(bloco.includes("https://meli.la/") && bloco.includes('/assets/ofertas/'), 'só link de afiliado e foto local');
+
 console.log('vitrine-rodizio: ok');
