@@ -152,5 +152,50 @@ class GeminiTests(unittest.TestCase):
         self.assertIn("gemini-3.5-flash-lite", req.full_url)
 
 
+try:
+    from PIL import Image
+    from escala.arte import imagem_ok, render
+    import playwright  # noqa: F401
+    TEM_ARTE = True
+except ImportError:
+    TEM_ARTE = False
+
+
+def _img_bytes(w, h, fmt):
+    buf = io.BytesIO()
+    Image.new("RGB", (w, h), (200, 60, 60)).save(buf, fmt)
+    return buf.getvalue()
+
+
+ITEM_FIXTURE = {"linha1": "Mini Jesus Sentado", "linha2": "Decorativo Oratório", "subtitulo": "Para Monitor Mesa e Nicho",
+                "pilulas": ["+9 mil vendidos", "Bem avaliado na Shopee", "Decoração de setup"]}
+
+
+@unittest.skipUnless(TEM_ARTE, "Pillow/Playwright ausentes")
+class ArteTests(unittest.TestCase):
+    def setUp(self):
+        import tempfile
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.dir = Path(self.tmp.name)
+
+    def test_imagem_ok_exige_700px_e_formato_de_imagem(self):
+        self.assertFalse(imagem_ok(_img_bytes(300, 300, "PNG")))
+        self.assertFalse(imagem_ok(_img_bytes(1024, 600, "JPEG")))
+        self.assertTrue(imagem_ok(_img_bytes(1024, 1024, "JPEG")))
+        self.assertFalse(imagem_ok(b"<html>nao e imagem</html>"))
+        self.assertFalse(imagem_ok(_img_bytes(1024, 1024, "GIF")))
+
+    def test_render_gera_png_1000x1500(self):
+        p = render(ITEM_FIXTURE, _img_bytes(1024, 1024, "JPEG"), self.dir / "a.png")
+        self.assertEqual(Image.open(p).size, (1000, 1500))
+        self.assertEqual(Image.open(p).format, "PNG")
+
+    def test_render_escapa_html_nos_textos(self):
+        item = {**ITEM_FIXTURE, "linha1": "<script>x</script>", "pilulas": ["<b>oi</b>"]}
+        p = render(item, _img_bytes(1024, 1024, "JPEG"), self.dir / "b.png")
+        self.assertEqual(Image.open(p).size, (1000, 1500))
+
+
 if __name__ == "__main__":
     unittest.main()
