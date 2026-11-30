@@ -71,6 +71,7 @@ const MiraQuality={
 const sandbox={
   document:fakeDocument,window,products:[],
   MiraQuality,
+  MiraRodizio:require('../vitrine-rodizio.js'),
   safeUrl(){return false;},
   directAffiliate(){return false;},
   rotateOffers(x){return x;},

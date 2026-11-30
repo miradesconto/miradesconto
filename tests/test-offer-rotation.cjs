@@ -3,7 +3,7 @@ const fs = require('node:fs');
 const vm = require('node:vm');
 const assert = require('node:assert/strict');
 const source = fs.readFileSync('interface.js', 'utf8');
-const context = {window:{MIRA_DATA:{products:[]},location:{search:''}},URLSearchParams,document:{getElementById:id=>({value:id==='sortSelect'?'default':''})},MiraQuality:require('../qualidade.js')};
+const context = {window:{MIRA_DATA:{products:[]},location:{search:''}},URLSearchParams,document:{getElementById:id=>({value:id==='sortSelect'?'default':''})},MiraQuality:require('../qualidade.js'),MiraRodizio:require('../vitrine-rodizio.js')};
 vm.createContext(context);
 vm.runInContext(source.slice(0,source.indexOf('const categoryContainer')),context);
 const ids = items => Array.from(items,p=>p.id);
