@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:P;font-weight:500;src:url({{FONTE_500}}) format("truetype")}
+@font-face{font-family:P;font-weight:700;src:url({{FONTE_700}}) format("truetype")}
+@font-face{font-family:P;font-weight:800;src:url({{FONTE_800}}) format("truetype")}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1000px;height:1500px;overflow:hidden}
+body{font-family:P,sans-serif;color:#0b0f14;position:relative;
+  background:radial-gradient(ellipse 70% 45% at 85% 55%,#e3f6e8 0,transparent 70%),linear-gradient(180deg,#fbfcfb,#f1f5f2)}
+.ondas{position:absolute;inset:0;z-index:0}
+.folha{position:absolute;z-index:1;filter:blur(7px);opacity:.55}
+.logo{position:absolute;left:55px;top:62px;height:84px;z-index:3}
+.canto{position:absolute;right:62px;top:66px;z-index:3;font-weight:500;font-size:17px;letter-spacing:.38em;line-height:1.75;color:#3a4048;text-transform:uppercase}
+.canto i{display:block;width:38px;height:4px;border-radius:2px;background:#1fb24c;margin-top:12px}
+.titulo{position:absolute;left:55px;top:205px;width:900px;z-index:3}
+.titulo h1{font-weight:800;line-height:.98;letter-spacing:-.035em;white-space:nowrap}
+.l1{color:#0b0f14}.l2{color:#0f8a2e}
+.sub{margin-top:18px;font-weight:500;font-size:44px;line-height:1.15;color:#1d232b;letter-spacing:-.01em;max-width:600px}
+.pilulas{position:absolute;left:55px;top:610px;z-index:4;display:flex;flex-direction:column;gap:26px}
+.pilula{display:flex;align-items:center;gap:20px;height:96px;width:350px;padding:0 26px 0 12px;border-radius:48px;
+  background:rgba(255,255,255,.92);box-shadow:0 10px 28px rgba(15,40,25,.10)}
+.pilula b{flex:0 0 74px;height:74px;border-radius:50%;background:#0f8a2e;display:grid;place-items:center}
+.pilula b svg{width:40px;height:40px}
+.pilula span{font-weight:700;font-size:28px;line-height:1.1;color:#101418}
+.foto{position:absolute;left:405px;top:560px;width:560px;height:580px;z-index:3;border-radius:38px;background:#fff;
+  box-shadow:0 30px 60px rgba(15,40,25,.18),0 4px 14px rgba(15,40,25,.08);display:grid;place-items:center;overflow:hidden}
+.foto img{width:94%;height:94%;object-fit:contain}
+.botao{position:absolute;left:50%;transform:translateX(-50%);top:1218px;z-index:5;width:560px;height:112px;border-radius:56px;
+  background:linear-gradient(180deg,#4be27c,#2fd062);display:flex;align-items:center;justify-content:center;gap:0;
+  box-shadow:0 14px 30px rgba(31,178,76,.30)}
+.botao span{font-weight:800;font-size:52px;letter-spacing:-.02em;color:#0b0f14;margin-right:96px;margin-left:10px}
+.botao i{position:absolute;right:14px;top:14px;width:84px;height:84px;border-radius:50%;background:#0b0f14;display:grid;place-items:center}
+.rodape{position:absolute;left:0;right:0;top:1372px;z-index:5;text-align:center}
+.rodape .site{display:flex;align-items:center;justify-content:center;gap:26px;font-weight:700;font-size:32px;color:#1d232b}
+.rodape .site:before,.rodape .site:after{content:"";height:2px;width:220px;background:#d5dbd7}
+.rodape small{display:block;margin-top:8px;font-weight:500;font-size:25px;color:#6b7280}
+</style></head><body>
+<svg class="ondas" viewBox="0 0 1000 1500" preserveAspectRatio="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7be495" stop-opacity=".55"/><stop offset="1" stop-color="#0f8a2e" stop-opacity=".75"/></linearGradient>
+    <linearGradient id="g2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8a2e" stop-opacity=".85"/><stop offset="1" stop-color="#4bd37a" stop-opacity=".25"/></linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8f0bd" stop-opacity=".0"/><stop offset=".5" stop-color="#7be495" stop-opacity=".45"/><stop offset="1" stop-color="#e8f8ec" stop-opacity="0"/></linearGradient>
+  </defs>
+  <path d="M1000 210 C 900 230 820 300 800 380 L 800 1500 L 1000 1500 Z" fill="url(#g2)" opacity=".9"/>
+  <path d="M1000 470 C 860 430 760 520 690 640 C 620 760 560 830 430 860 L 1000 1000 Z" fill="url(#g1)"/>
+  <path d="M1000 380 C 850 420 780 560 700 700 C 640 800 560 880 470 900 L 1000 980 Z" fill="url(#g3)"/>
+  <path d="M610 92 C 680 96 720 140 760 220" stroke="#1fb24c" stroke-opacity=".5" stroke-width="2" fill="none"/>
+  <g fill="#1f6b3a" opacity=".35"><circle cx="905" cy="930" r="3"/><circle cx="935" cy="930" r="3"/><circle cx="965" cy="930" r="3"/><circle cx="905" cy="960" r="3"/><circle cx="935" cy="960" r="3"/><circle cx="965" cy="960" r="3"/><circle cx="905" cy="990" r="3"/><circle cx="935" cy="990" r="3"/><circle cx="965" cy="990" r="3"/></g>
+</svg>
+<svg class="folha" style="left:-70px;top:560px;width:230px" viewBox="0 0 100 160"><path d="M50 0 C 95 40 95 110 50 160 C 5 110 5 40 50 0Z" fill="#2f8f3e"/></svg>
+<svg class="folha" style="left:-90px;top:1080px;width:260px;transform:rotate(-35deg)" viewBox="0 0 100 160"><path d="M50 0 C 95 40 95 110 50 160 C 5 110 5 40 50 0Z" fill="#3a9a46"/></svg>
+<svg class="folha" style="right:-80px;top:1180px;width:240px;transform:rotate(30deg)" viewBox="0 0 100 160"><path d="M50 0 C 95 40 95 110 50 160 C 5 110 5 40 50 0Z" fill="#2f8f3e"/></svg>
+
+<img class="logo" src="{{LOGO}}" alt="MiraDesconto">
+<div class="canto">Tecnologia<br>para o seu<br>dia a dia<i></i></div>
+<div class="titulo"><h1 class="l1" data-fit>{{LINHA1}}</h1><h1 class="l2" data-fit>{{LINHA2}}</h1><p class="sub">{{SUBTITULO}}</p></div>
+<div class="pilulas">{{PILULAS}}</div>
+<div class="foto"><img src="{{FOTO}}" alt=""></div>
+<div class="botao"><span>VER OFERTA</span><i><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></div>
+<div class="rodape"><div class="site">miradesconto.com.br</div><small>Publicidade • Link de afiliado</small></div>
+<script>
+// Título: começa em 104 px e reduz até caber em 900 px (mínimo 64 px); as duas linhas usam o mesmo tamanho.
+// Chamado pelo arte.py DEPOIS de document.fonts.ready: medir com a fonte reserva deixava o título cortado.
+window.ajustar=()=>{
+  const hs=[...document.querySelectorAll('[data-fit]')];let t=104;
+  const maior=()=>Math.max(...hs.map(h=>h.scrollWidth));
+  hs.forEach(h=>h.style.fontSize=t+'px');
+  while(maior()>900&&t>64){t-=2;hs.forEach(h=>h.style.fontSize=t+'px');}
+  hs.forEach(h=>{if(!h.textContent.trim())h.style.display='none'});
+  document.body.dataset.pronto='1';
+  return maior();
+};
+</script>
+</body></html>

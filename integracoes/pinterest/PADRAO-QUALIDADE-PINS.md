@@ -53,3 +53,10 @@ Pins com aparência profissional de e-commerce: nítidos, legíveis, padronizado
 **Este arquivo é a referência permanente de qualidade para o MiraDesconto.** Não trocar o padrão visual por roxo/ciano gamer, não priorizar quantidade sobre qualidade e não rebaixar resolução para acelerar postagens. Se não houver imagem boa e link validado, deixar o pin pendente.
 
 A automação no GitHub agenda a execução da fila; **ela não cria artes nem valida estética visual automaticamente**. Novos candidatos devem passar por revisão antes de receber aprovação.
+
+## Pins automáticos (aprovado pelo Caio em 29/11/2026)
+- A automação `integracoes/pinterest/escala/` (workflow `pinterest-escala.yml`) cria as artes sozinha, **no mesmo padrão visual** deste documento: logo original recortado de um pin aprovado, Poppins, título preto/verde, até 3 pílulas, foto real do produto, botão "VER OFERTA" e rodapé de publicidade.
+- Para esses pins, a **revisão visual humana pin a pin é substituída** pela revisão automática do Gemini. Ele reprova foto borrada, texto cortado, produto incompatível, logo distorcido e qualquer preço ou desconto escrito. Somam-se as travas do código: link de afiliado original, sem duplicatas, envio incerto bloqueia, máximo de 5 por dia e falha fechada.
+- Pílulas só com fatos da API da Shopee: "+N mil vendidos" (arredondado para baixo), "Bem avaliado na Shopee" (a mineração só aceita nota ≥ 4,5) e a categoria. **Sem preço na arte**: o pin dura meses e o preço muda.
+- O Claude confere amostras das artes publicadas nas sessões de trabalho. A ativação depende da variável `MIRA_PINTEREST_ESCALA_ENABLED=true`.
+- Todo o resto deste padrão continua valendo.

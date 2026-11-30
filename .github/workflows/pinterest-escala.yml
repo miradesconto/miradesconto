@@ -1,0 +1,73 @@
+name: Pinterest — escala automática (mais vendidos Shopee)
+on:
+  schedule:
+    - cron: '0 0,12,15,18,21 * * *'   # 21h, 9h, 12h, 15h e 18h em Brasília
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'integracoes/pinterest/escala/**'
+      - 'assets/pinterest/marca/**'
+      - 'tests/test_pinterest_escala.py'
+      - '.github/workflows/pinterest-escala.yml'
+permissions:
+  contents: read
+concurrency:
+  group: pinterest-escala
+  cancel-in-progress: false
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'pillow>=10,<12' 'playwright>=1.45,<2'
+      - run: python -m playwright install --with-deps chromium
+      - run: python -m unittest discover -s tests -p 'test_pinterest*.py' -v
+      - name: Prévia (gera a arte do próximo pin, sem publicar)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python integracoes/pinterest/escala/publicar.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: previa-pinterest-escala-${{ github.run_id }}
+          path: saida/*.png
+          retention-days: 30
+          if-no-files-found: warn
+  publicar:
+    needs: validar
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.MIRA_PINTEREST_ESCALA_ENABLED == 'true'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'pillow>=10,<12' 'playwright>=1.45,<2'
+      - run: python -m playwright install --with-deps chromium
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+      - name: Publicar 1 pin (máx. 5 em 24 h)
+        env:
+          PINTEREST_ACCESS_TOKEN: ${{ secrets.PINTEREST_ACCESS_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MIRA_PINTEREST_ESCALA_ENABLED: ${{ vars.MIRA_PINTEREST_ESCALA_ENABLED }}
+        run: python integracoes/pinterest/escala/publicar.py --publish
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pin-publicado-${{ github.run_id }}
+          path: |
+            saida/*.png
+            integracoes/pinterest/estado_escala.json
+          retention-days: 30
+          if-no-files-found: warn
