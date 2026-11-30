@@ -68,24 +68,47 @@ def montar_html(item, foto):
     return texto
 
 
-def render(item, foto, saida, canal=None):
+LARGURA_TITULO = 900
+
+
+def _abrir(item, foto, canal, acao):
     from playwright.sync_api import sync_playwright
 
     canal = canal if canal is not None else (os.getenv("PIN_BROWSER_CHANNEL") or None)
-    saida = Path(saida)
-    saida.parent.mkdir(parents=True, exist_ok=True)
     pagina_html = montar_html(item, foto)
     with sync_playwright() as p:
         navegador = p.chromium.launch(channel=canal) if canal else p.chromium.launch()
         try:
-            pagina = navegador.new_page(viewport={"width": LARGURA, "height": ALTURA}, device_scale_factor=1,
-                                        java_script_enabled=True)
+            pagina = navegador.new_page(viewport={"width": LARGURA, "height": ALTURA}, device_scale_factor=1)
             pagina.set_content(pagina_html, wait_until="load")
-            pagina.evaluate("document.fonts.ready.then(() => true)")
-            pagina.wait_for_selector("body[data-pronto='1']", timeout=10000)
-            pagina.screenshot(path=str(saida), type="png")
+            # Ajusta o título só depois que a Poppins carregou (senão mede com a fonte reserva e corta).
+            largura = pagina.evaluate("document.fonts.ready.then(() => window.ajustar())")
+            return acao(pagina, largura)
         finally:
             navegador.close()
+
+
+def medir_titulo(item, foto=None, canal=None):
+    foto = foto or _foto_vazia()
+    return _abrir(item, foto, canal, lambda pagina, largura: largura)
+
+
+def _foto_vazia():
+    buf = io.BytesIO()
+    Image.new("RGB", (MIN_LADO, MIN_LADO), "white").save(buf, "PNG")
+    return buf.getvalue()
+
+
+def render(item, foto, saida, canal=None):
+    saida = Path(saida)
+    saida.parent.mkdir(parents=True, exist_ok=True)
+
+    def fotografar(pagina, largura):
+        if largura > LARGURA_TITULO:
+            raise RuntimeError("Título não coube na arte.")
+        pagina.screenshot(path=str(saida), type="png")
+
+    _abrir(item, foto, canal, fotografar)
     with Image.open(saida) as im:
         if im.size != (LARGURA, ALTURA):
             raise RuntimeError("Arte com tamanho inesperado.")

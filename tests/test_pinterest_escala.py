@@ -191,6 +191,15 @@ class ArteTests(unittest.TestCase):
         self.assertEqual(Image.open(p).size, (1000, 1500))
         self.assertEqual(Image.open(p).format, "PNG")
 
+    def test_render_recusa_titulo_que_nao_cabe(self):
+        item = {**ITEM_FIXTURE, "linha1": "W" * 22}
+        with self.assertRaises(RuntimeError):
+            render(item, _img_bytes(1024, 1024, "JPEG"), self.dir / "c.png")
+
+    def test_titulo_ajustado_depois_da_fonte_carregar(self):
+        from escala.arte import medir_titulo
+        self.assertLessEqual(medir_titulo({**ITEM_FIXTURE, "linha1": "Suporte Para Monitor", "linha2": "Articulado 13 a 32"}), 900)
+
     def test_render_escapa_html_nos_textos(self):
         item = {**ITEM_FIXTURE, "linha1": "<script>x</script>", "pilulas": ["<b>oi</b>"]}
         p = render(item, _img_bytes(1024, 1024, "JPEG"), self.dir / "b.png")
@@ -293,6 +302,16 @@ class PublicadorTests(unittest.TestCase):
         self.assertEqual(estados["1"]["status"], "reprovado")
         self.assertEqual(estados["1"]["motivos"], ["foto borrada"])
         self.assertEqual([p["link"] for p in self.api.posts], ["https://s.shopee.com.br/def"])
+
+    def test_arte_que_falha_pula_para_o_proximo(self):
+        def render_falha(item, foto, saida):
+            if item["item_id"] == "1":
+                raise RuntimeError("Título não coube na arte.")
+            Path(saida).write_bytes(b"PNG")
+            return Path(saida)
+        r = self._run(render_fn=render_falha)
+        self.assertEqual(r["publicado"], "2")
+        self.assertEqual(self.saves[0]["posts"]["1"]["status"], "reprovado")
 
     def test_imagem_ruim_pula(self):
         self.rows[1]["image_url"] = "https://cf.shopee.com.br/file/y"

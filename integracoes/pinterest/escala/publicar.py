@@ -91,7 +91,12 @@ def run(rows, state, token, gemini_key, publish=False, save=None, baixar=baixar_
             marcar(chave, {"status": "imagem_ruim", "link": link})
             continue
         item["linha1"], item["linha2"], item["subtitulo"] = titulo_curto(item["title"], gemini_key)
-        arquivo = render_fn(item, foto, Path(saida_dir) / f"pin-{chave}.png")
+        try:
+            arquivo = render_fn(item, foto, Path(saida_dir) / f"pin-{chave}.png")
+        except RuntimeError as erro:  # título que não cabe, tamanho errado: não publica esta arte
+            marcar(chave, {"status": "reprovado", "link": link, "motivos": [str(erro)]})
+            print(f"REPROVADO {chave}: {erro}")
+            continue
         png = Path(arquivo).read_bytes()
         revisao = revisar_fn(gemini_key, png, item["title"])
         if revisao.get("aprovado") is not True:

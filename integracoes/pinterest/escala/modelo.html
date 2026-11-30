@@ -61,11 +61,15 @@ body{font-family:P,sans-serif;color:#0b0f14;position:relative;
 <div class="rodape"><div class="site">miradesconto.com.br</div><small>Publicidade • Link de afiliado</small></div>
 <script>
 // Título: começa em 104 px e reduz até caber em 900 px (mínimo 64 px); as duas linhas usam o mesmo tamanho.
-const hs=[...document.querySelectorAll('[data-fit]')];let t=104;
-const cabe=()=>hs.every(h=>h.scrollWidth<=900);
-hs.forEach(h=>h.style.fontSize=t+'px');
-while(!cabe()&&t>64){t-=2;hs.forEach(h=>h.style.fontSize=t+'px');}
-hs.forEach(h=>{if(!h.textContent.trim())h.style.display='none'});
-document.body.dataset.pronto='1';
+// Chamado pelo arte.py DEPOIS de document.fonts.ready: medir com a fonte reserva deixava o título cortado.
+window.ajustar=()=>{
+  const hs=[...document.querySelectorAll('[data-fit]')];let t=104;
+  const maior=()=>Math.max(...hs.map(h=>h.scrollWidth));
+  hs.forEach(h=>h.style.fontSize=t+'px');
+  while(maior()>900&&t>64){t-=2;hs.forEach(h=>h.style.fontSize=t+'px');}
+  hs.forEach(h=>{if(!h.textContent.trim())h.style.display='none'});
+  document.body.dataset.pronto='1';
+  return maior();
+};
 </script>
 </body></html>
