@@ -7,6 +7,17 @@
       "link": "https://s.shopee.com.br/BVgkglVYN",
       "sha256": "1da7960f0e835456d7e946beaacdd7acbcc7fc7a73c94fbc872bbb432b2d054f",
       "at": "2026-11-30T00:40:48.041920+00:00"
+    },
+    "58270408904": {
+      "status": "imagem_ruim",
+      "link": "https://s.shopee.com.br/7AfXiylMp5",
+      "at": "2026-12-01T01:24:55.987904+00:00"
+    },
+    "18999727561": {
+      "status": "uncertain",
+      "link": "https://s.shopee.com.br/30pylKjMco",
+      "sha256": "b7a869bcab569636a83887978b0ec3b55622897cc43059ad8327d4886e47c4f5",
+      "at": "2026-12-01T01:24:55.987904+00:00"
     }
   }
 }
