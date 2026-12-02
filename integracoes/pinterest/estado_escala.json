@@ -21,7 +21,8 @@
       "at": "2026-12-01T01:24:55.987904+00:00"
     },
     "42684318723": {
-      "status": "uncertain",
+      "status": "published",
+      "pinId": "1104718983640441824",
       "link": "https://s.shopee.com.br/3g5fYXygvT",
       "sha256": "e1cad0eca4bd55cbb89045e393a1a4504daf4a63fbff307db337b8362bed0308",
       "at": "2026-12-02T10:24:08.827030+00:00"
