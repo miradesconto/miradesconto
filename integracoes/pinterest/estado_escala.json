@@ -26,6 +26,12 @@
       "link": "https://s.shopee.com.br/3g5fYXygvT",
       "sha256": "e1cad0eca4bd55cbb89045e393a1a4504daf4a63fbff307db337b8362bed0308",
       "at": "2026-12-02T10:24:08.827030+00:00"
+    },
+    "23792990266": {
+      "status": "uncertain",
+      "link": "https://s.shopee.com.br/BVrTMREHt",
+      "sha256": "0446d624a3c2e88554e2ba30c440079f67425c0530badc7a9ed8bcf9cd61afc4",
+      "at": "2026-12-03T14:44:16.760687+00:00"
     }
   }
 }
