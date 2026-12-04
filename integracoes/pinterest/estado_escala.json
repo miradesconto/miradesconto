@@ -45,6 +45,22 @@
       "link": "https://s.shopee.com.br/4fyGphusXn",
       "sha256": "861650c039404c3ca84675370bc32a027330e1e09eac53848eaad9406fa7d90d",
       "at": "2026-12-04T08:44:53.681822+00:00"
+    },
+    "22194189573": {
+      "status": "imagem_ruim",
+      "link": "https://s.shopee.com.br/20xVejKFZI",
+      "at": "2026-12-04T20:30:18.827172+00:00"
+    },
+    "22292594641": {
+      "status": "imagem_ruim",
+      "link": "https://s.shopee.com.br/4VeqdKfWuV",
+      "at": "2026-12-04T20:30:18.827172+00:00"
+    },
+    "48455645740": {
+      "status": "uncertain",
+      "link": "https://s.shopee.com.br/4B20EignaP",
+      "sha256": "49ae3ef72d32dc43b9ca9b789aa5efcce5a632cbd52ff56dee936c7ed3b5eaac",
+      "at": "2026-12-04T20:30:18.827172+00:00"
     }
   }
 }
