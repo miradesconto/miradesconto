@@ -1,6 +1,6 @@
 # Fila de conteúdo — MiraDesconto → Pippit
 
-**Radar:** 2026-12-05T16:34:46+00:00
+**Radar:** 2026-12-05T22:49:51+00:00
 **Fila:** 14 vídeos · 2 por dia · 7 dias
 
 Prioridade: Radar real, histórico observado, variedade de categorias e artigo de destino. Não usa referência da loja como histórico.
@@ -12,8 +12,8 @@ Revise a fila de vídeos do MiraDesconto. Aponte apenas afirmações sem evidên
 ## Dia 1 · Vídeo 1 — Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…
 
 **Ângulo:** Menor preço observado: vale aproveitar?
-**Preço:** R$ 5.309,00 · média R$ 5.776,32 · mínimo R$ 5.309,00
-**Base:** 60 dias acompanhados · 511 observações
+**Preço:** R$ 5.309,00 · média R$ 5.775,41 · mínimo R$ 5.309,00
+**Base:** 61 dias acompanhados · 512 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/qual-celular-comprar-2026/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_939755-MLA109096677198_042026-AB.webp
 
@@ -23,15 +23,15 @@ Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera… está no m
 
 **Roteiro**
 
-Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 5.309,00. No Radar, a média foi R$ 5.776,32 e o menor valor observado foi R$ 5.309,00, em 60 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
+Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 5.309,00. No Radar, a média foi R$ 5.775,41 e o menor valor observado foi R$ 5.309,00, em 61 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…
 Hoje: R$ 5.309,00
-Média observada: R$ 5.776,32
+Média observada: R$ 5.775,41
 Menor observado: R$ 5.309,00
-Base: 60 dias acompanhados
+Base: 61 dias acompanhados
 
 O preço atual está no menor valor observado neste anúncio durante o período acompanhado.
 
@@ -40,15 +40,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_939755-MLA109096677198_042026-AB.webp. Hook 0-3s: Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera… está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 5.309,00, média R$ 5.776,32 e menor observado R$ 5.309,00. Narração: Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 5.309,00. No Radar, a média foi R$ 5.776,32 e o menor valor observado foi R$ 5.309,00, em 60 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_939755-MLA109096677198_042026-AB.webp. Hook 0-3s: Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera… está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 5.309,00, média R$ 5.775,41 e menor observado R$ 5.309,00. Narração: Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 5.309,00. No Radar, a média foi R$ 5.775,41 e o menor valor observado foi R$ 5.309,00, em 61 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 1 · Vídeo 2 — Apple iPhone 15 (128 GB)
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 3.615,00 · média R$ 3.983,64 · mínimo R$ 3.499,00
-**Base:** 76 dias acompanhados · 711 observações
+**Preço:** R$ 3.615,00 · média R$ 3.983,12 · mínimo R$ 3.499,00
+**Base:** 76 dias acompanhados · 712 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/iphone-15-vale-a-pena-em-oferta/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp
 
@@ -58,32 +58,32 @@ Apple iPhone 15 (128 GB) está 9.2% abaixo da média observada. É um bom moment
 
 **Roteiro**
 
-Apple iPhone 15 (128 GB) está 9.2% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.615,00. No Radar, a média foi R$ 3.983,64 e o menor valor observado foi R$ 3.499,00, em 76 dias acompanhados. O preço atual está 9,3% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Apple iPhone 15 (128 GB) está 9.2% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.615,00. No Radar, a média foi R$ 3.983,12 e o menor valor observado foi R$ 3.499,00, em 76 dias acompanhados. O preço atual está 9,2% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Apple iPhone 15 (128 GB)
 Hoje: R$ 3.615,00
-Média observada: R$ 3.983,64
+Média observada: R$ 3.983,12
 Menor observado: R$ 3.499,00
 Base: 76 dias acompanhados
 
-O preço atual está 9,3% abaixo da média observada.
+O preço atual está 9,2% abaixo da média observada.
 
 Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/iphone-15-vale-a-pena-em-oferta/
 Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Apple iPhone 15 (128 GB). Imagem: https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp. Hook 0-3s: Apple iPhone 15 (128 GB) está 9.2% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 3.615,00, média R$ 3.983,64 e menor observado R$ 3.499,00. Narração: Apple iPhone 15 (128 GB) está 9.2% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.615,00. No Radar, a média foi R$ 3.983,64 e o menor valor observado foi R$ 3.499,00, em 76 dias acompanhados. O preço atual está 9,3% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Apple iPhone 15 (128 GB). Imagem: https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp. Hook 0-3s: Apple iPhone 15 (128 GB) está 9.2% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 3.615,00, média R$ 3.983,12 e menor observado R$ 3.499,00. Narração: Apple iPhone 15 (128 GB) está 9.2% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.615,00. No Radar, a média foi R$ 3.983,12 e o menor valor observado foi R$ 3.499,00, em 76 dias acompanhados. O preço atual está 9,2% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 2 · Vídeo 1 — Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 1.709,00 · média R$ 1.800,75 · mínimo R$ 1.658,00
-**Base:** 60 dias acompanhados · 614 observações
+**Preço:** R$ 1.709,00 · média R$ 1.800,60 · mínimo R$ 1.658,00
+**Base:** 61 dias acompanhados · 615 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/qual-celular-comprar-2026/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_631624-MLA99926713059_112025-AB.webp
 
@@ -93,15 +93,15 @@ Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram… está 5.1% abai
 
 **Roteiro**
 
-Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram… está 5.1% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 1.709,00. No Radar, a média foi R$ 1.800,75 e o menor valor observado foi R$ 1.658,00, em 60 dias acompanhados. O preço atual está 5,1% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram… está 5.1% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 1.709,00. No Radar, a média foi R$ 1.800,60 e o menor valor observado foi R$ 1.658,00, em 61 dias acompanhados. O preço atual está 5,1% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…
 Hoje: R$ 1.709,00
-Média observada: R$ 1.800,75
+Média observada: R$ 1.800,60
 Menor observado: R$ 1.658,00
-Base: 60 dias acompanhados
+Base: 61 dias acompanhados
 
 O preço atual está 5,1% abaixo da média observada.
 
@@ -110,7 +110,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_631624-MLA99926713059_112025-AB.webp. Hook 0-3s: Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram… está 5.1% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 1.709,00, média R$ 1.800,75 e menor observado R$ 1.658,00. Narração: Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram… está 5.1% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 1.709,00. No Radar, a média foi R$ 1.800,75 e o menor valor observado foi R$ 1.658,00, em 60 dias acompanhados. O preço atual está 5,1% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_631624-MLA99926713059_112025-AB.webp. Hook 0-3s: Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram… está 5.1% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 1.709,00, média R$ 1.800,60 e menor observado R$ 1.658,00. Narração: Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram… está 5.1% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 1.709,00. No Radar, a média foi R$ 1.800,60 e o menor valor observado foi R$ 1.658,00, em 61 dias acompanhados. O preço atual está 5,1% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -118,7 +118,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 22,90 · média R$ 25,32 · mínimo R$ 20,99
-**Base:** 76 dias acompanhados · 806 observações
+**Base:** 76 dias acompanhados · 807 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/kit-para-gravar-videos-com-celular/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_736960-MLA108725614078_032026-AB.webp
 
@@ -153,7 +153,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 30,97 · média R$ 31,45 · mínimo R$ 30,87
-**Base:** 76 dias acompanhados · 818 observações
+**Base:** 76 dias acompanhados · 819 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/carregador-usb-c-iphone-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_853083-MLB108107437166_032026-O-carregador-magnetico-fam-magsafe-usbc-15w-p-iphone-12-a-16.webp
 
@@ -188,7 +188,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 61,00 · média R$ 63,93 · mínimo R$ 58,37
-**Base:** 76 dias acompanhados · 819 observações
+**Base:** 76 dias acompanhados · 820 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_888868-MLB117019480199_092026-AB.webp
 
@@ -222,8 +222,8 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 ## Dia 4 · Vídeo 1 — Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 8.399,00 · média R$ 8.286,73 · mínimo R$ 7.199,00
-**Base:** 63 dias acompanhados · 673 observações
+**Preço:** R$ 8.399,00 · média R$ 8.286,90 · mínimo R$ 7.199,00
+**Base:** 63 dias acompanhados · 674 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/notebook-para-trabalho-configuracoes/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_727317-MLA101294168698_122025-T.webp
 
@@ -233,13 +233,13 @@ Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM,
 
 **Roteiro**
 
-Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Hoje ele aparece por R$ 8.399,00. No Radar, a média foi R$ 8.286,73 e o menor valor observado foi R$ 7.199,00, em 63 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Hoje ele aparece por R$ 8.399,00. No Radar, a média foi R$ 8.286,90 e o menor valor observado foi R$ 7.199,00, em 63 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…
 Hoje: R$ 8.399,00
-Média observada: R$ 8.286,73
+Média observada: R$ 8.286,90
 Menor observado: R$ 7.199,00
 Base: 63 dias acompanhados
 
@@ -250,7 +250,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_727317-MLA101294168698_122025-T.webp. Hook 0-3s: Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Mostre preço atual R$ 8.399,00, média R$ 8.286,73 e menor observado R$ 7.199,00. Narração: Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Hoje ele aparece por R$ 8.399,00. No Radar, a média foi R$ 8.286,73 e o menor valor observado foi R$ 7.199,00, em 63 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_727317-MLA101294168698_122025-T.webp. Hook 0-3s: Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Mostre preço atual R$ 8.399,00, média R$ 8.286,90 e menor observado R$ 7.199,00. Narração: Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Hoje ele aparece por R$ 8.399,00. No Radar, a média foi R$ 8.286,90 e o menor valor observado foi R$ 7.199,00, em 63 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -258,7 +258,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 33,80 · média R$ 33,61 · mínimo R$ 28,40
-**Base:** 76 dias acompanhados · 811 observações
+**Base:** 76 dias acompanhados · 812 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/mouse-teclado-acessorios-setup/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_751055-MLA112428593866_062026-AB.webp
 
@@ -293,7 +293,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 19,99 · média R$ 19,61 · mínimo R$ 18,81
-**Base:** 76 dias acompanhados · 819 observações
+**Base:** 76 dias acompanhados · 820 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/acessorios-ps4-ps5-switch-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_641341-MLB109378980820_042026-O-kit-4-botao-capa-analogico-protetora-compativel-controle-ps5.webp
 
@@ -328,7 +328,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 39,99 · média R$ 39,85 · mínimo R$ 38,70
-**Base:** 76 dias acompanhados · 807 observações
+**Base:** 76 dias acompanhados · 808 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/acessorios-ps4-ps5-switch-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_903454-MLA116376701107_082026-O.webp
 
@@ -362,8 +362,8 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 ## Dia 6 · Vídeo 1 — Vitrola Anos 80 Maleta Grava Reproduz Lp Cor Preto 110v/220v Preto…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 399,97 · média R$ 389,97 · mínimo R$ 352,00
-**Base:** 76 dias acompanhados · 777 observações
+**Preço:** R$ 399,97 · média R$ 389,99 · mínimo R$ 352,00
+**Base:** 76 dias acompanhados · 778 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_848327-MLB93711830286_102025-AB.webp
 
@@ -373,13 +373,13 @@ Antes de comprar Vitrola Anos 80 Maleta Grava Reproduz Lp Cor Preto 110v/220v Pr
 
 **Roteiro**
 
-Antes de comprar Vitrola Anos 80 Maleta Grava Reproduz Lp Cor Preto 110v/220v Preto…, olha o que o histórico mostra. Hoje ele aparece por R$ 399,97. No Radar, a média foi R$ 389,97 e o menor valor observado foi R$ 352,00, em 76 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Vitrola Anos 80 Maleta Grava Reproduz Lp Cor Preto 110v/220v Preto…, olha o que o histórico mostra. Hoje ele aparece por R$ 399,97. No Radar, a média foi R$ 389,99 e o menor valor observado foi R$ 352,00, em 76 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Vitrola Anos 80 Maleta Grava Reproduz Lp Cor Preto 110v/220v Preto…
 Hoje: R$ 399,97
-Média observada: R$ 389,97
+Média observada: R$ 389,99
 Menor observado: R$ 352,00
 Base: 76 dias acompanhados
 
@@ -390,50 +390,50 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Vitrola Anos 80 Maleta Grava Reproduz Lp Cor Preto 110v/220v Preto…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_848327-MLB93711830286_102025-AB.webp. Hook 0-3s: Antes de comprar Vitrola Anos 80 Maleta Grava Reproduz Lp Cor Preto 110v/220v Preto…, olha o que o histórico mostra. Mostre preço atual R$ 399,97, média R$ 389,97 e menor observado R$ 352,00. Narração: Antes de comprar Vitrola Anos 80 Maleta Grava Reproduz Lp Cor Preto 110v/220v Preto…, olha o que o histórico mostra. Hoje ele aparece por R$ 399,97. No Radar, a média foi R$ 389,97 e o menor valor observado foi R$ 352,00, em 76 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Vitrola Anos 80 Maleta Grava Reproduz Lp Cor Preto 110v/220v Preto…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_848327-MLB93711830286_102025-AB.webp. Hook 0-3s: Antes de comprar Vitrola Anos 80 Maleta Grava Reproduz Lp Cor Preto 110v/220v Preto…, olha o que o histórico mostra. Mostre preço atual R$ 399,97, média R$ 389,99 e menor observado R$ 352,00. Narração: Antes de comprar Vitrola Anos 80 Maleta Grava Reproduz Lp Cor Preto 110v/220v Preto…, olha o que o histórico mostra. Hoje ele aparece por R$ 399,97. No Radar, a média foi R$ 389,99 e o menor valor observado foi R$ 352,00, em 76 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
-## Dia 6 · Vídeo 2 — Notebook Acer Aspire 5 A515-45-R043 - AMD Ryzen 5 5500U • 16 GB…
+## Dia 6 · Vídeo 2 — Notebook ASUS VivoBook Go 15, AMD Ryzen 5 7520U, 8GB RAM, 512GB…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 4.941,00 · média R$ 4.442,86 · mínimo R$ 3.695,00
-**Base:** 63 dias acompanhados · 637 observações
-**Destino:** https://miradesconto.github.io/miradesconto/blog/notebook-em-promocao-como-escolher/
-**Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_872069-MLA96255973058_102025-T.webp
+**Preço:** R$ 3.311,00 · média R$ 3.101,30 · mínimo R$ 2.611,00
+**Base:** 64 dias acompanhados · 429 observações
+**Destino:** https://miradesconto.github.io/miradesconto/blog/notebook-para-trabalho-configuracoes/
+**Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_737034-MLU75570682760_042024-T.webp
 
 **Hook**
 
-Antes de comprar Notebook Acer Aspire 5 A515-45-R043 - AMD Ryzen 5 5500U • 16 GB…, olha o que o histórico mostra.
+Antes de comprar Notebook ASUS VivoBook Go 15, AMD Ryzen 5 7520U, 8GB RAM, 512GB…, olha o que o histórico mostra.
 
 **Roteiro**
 
-Antes de comprar Notebook Acer Aspire 5 A515-45-R043 - AMD Ryzen 5 5500U • 16 GB…, olha o que o histórico mostra. Hoje ele aparece por R$ 4.941,00. No Radar, a média foi R$ 4.442,86 e o menor valor observado foi R$ 3.695,00, em 63 dias acompanhados. O preço atual está 11,2% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Notebook ASUS VivoBook Go 15, AMD Ryzen 5 7520U, 8GB RAM, 512GB…, olha o que o histórico mostra. Hoje ele aparece por R$ 3.311,00. No Radar, a média foi R$ 3.101,30 e o menor valor observado foi R$ 2.611,00, em 64 dias acompanhados. O preço atual está 6,8% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
-PREÇO NA MIRA — Notebook Acer Aspire 5 A515-45-R043 - AMD Ryzen 5 5500U • 16 GB…
-Hoje: R$ 4.941,00
-Média observada: R$ 4.442,86
-Menor observado: R$ 3.695,00
-Base: 63 dias acompanhados
+PREÇO NA MIRA — Notebook ASUS VivoBook Go 15, AMD Ryzen 5 7520U, 8GB RAM, 512GB…
+Hoje: R$ 3.311,00
+Média observada: R$ 3.101,30
+Menor observado: R$ 2.611,00
+Base: 64 dias acompanhados
 
-O preço atual está 11,2% acima da média observada.
+O preço atual está 6,8% acima da média observada.
 
-Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/notebook-em-promocao-como-escolher/
+Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/notebook-para-trabalho-configuracoes/
 Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook Acer Aspire 5 A515-45-R043 - AMD Ryzen 5 5500U • 16 GB…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_872069-MLA96255973058_102025-T.webp. Hook 0-3s: Antes de comprar Notebook Acer Aspire 5 A515-45-R043 - AMD Ryzen 5 5500U • 16 GB…, olha o que o histórico mostra. Mostre preço atual R$ 4.941,00, média R$ 4.442,86 e menor observado R$ 3.695,00. Narração: Antes de comprar Notebook Acer Aspire 5 A515-45-R043 - AMD Ryzen 5 5500U • 16 GB…, olha o que o histórico mostra. Hoje ele aparece por R$ 4.941,00. No Radar, a média foi R$ 4.442,86 e o menor valor observado foi R$ 3.695,00, em 63 dias acompanhados. O preço atual está 11,2% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook ASUS VivoBook Go 15, AMD Ryzen 5 7520U, 8GB RAM, 512GB…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_737034-MLU75570682760_042024-T.webp. Hook 0-3s: Antes de comprar Notebook ASUS VivoBook Go 15, AMD Ryzen 5 7520U, 8GB RAM, 512GB…, olha o que o histórico mostra. Mostre preço atual R$ 3.311,00, média R$ 3.101,30 e menor observado R$ 2.611,00. Narração: Antes de comprar Notebook ASUS VivoBook Go 15, AMD Ryzen 5 7520U, 8GB RAM, 512GB…, olha o que o histórico mostra. Hoje ele aparece por R$ 3.311,00. No Radar, a média foi R$ 3.101,30 e o menor valor observado foi R$ 2.611,00, em 64 dias acompanhados. O preço atual está 6,8% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 7 · Vídeo 1 — Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 3.752,00 · média R$ 3.469,12 · mínimo R$ 3.127,00
-**Base:** 61 dias acompanhados · 205 observações
+**Preço:** R$ 3.752,00 · média R$ 3.470,49 · mínimo R$ 3.127,00
+**Base:** 61 dias acompanhados · 206 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/notebook-para-trabalho-configuracoes/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_722728-MLA110061030541_042026-T.webp
 
@@ -443,32 +443,32 @@ Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixe
 
 **Roteiro**
 
-Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black, olha o que o histórico mostra. Hoje ele aparece por R$ 3.752,00. No Radar, a média foi R$ 3.469,12 e o menor valor observado foi R$ 3.127,00, em 61 dias acompanhados. O preço atual está 8,2% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black, olha o que o histórico mostra. Hoje ele aparece por R$ 3.752,00. No Radar, a média foi R$ 3.470,49 e o menor valor observado foi R$ 3.127,00, em 61 dias acompanhados. O preço atual está 8,1% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black
 Hoje: R$ 3.752,00
-Média observada: R$ 3.469,12
+Média observada: R$ 3.470,49
 Menor observado: R$ 3.127,00
 Base: 61 dias acompanhados
 
-O preço atual está 8,2% acima da média observada.
+O preço atual está 8,1% acima da média observada.
 
 Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/notebook-para-trabalho-configuracoes/
 Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_722728-MLA110061030541_042026-T.webp. Hook 0-3s: Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black, olha o que o histórico mostra. Mostre preço atual R$ 3.752,00, média R$ 3.469,12 e menor observado R$ 3.127,00. Narração: Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black, olha o que o histórico mostra. Hoje ele aparece por R$ 3.752,00. No Radar, a média foi R$ 3.469,12 e o menor valor observado foi R$ 3.127,00, em 61 dias acompanhados. O preço atual está 8,2% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_722728-MLA110061030541_042026-T.webp. Hook 0-3s: Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black, olha o que o histórico mostra. Mostre preço atual R$ 3.752,00, média R$ 3.470,49 e menor observado R$ 3.127,00. Narração: Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black, olha o que o histórico mostra. Hoje ele aparece por R$ 3.752,00. No Radar, a média foi R$ 3.470,49 e o menor valor observado foi R$ 3.127,00, em 61 dias acompanhados. O preço atual está 8,1% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 7 · Vídeo 2 — Caneta 3d Impressora Profissional + Refil Filamento + Usb
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 74,90 · média R$ 69,29 · mínimo R$ 56,90
-**Base:** 76 dias acompanhados · 393 observações
+**Preço:** R$ 74,90 · média R$ 69,30 · mínimo R$ 56,90
+**Base:** 76 dias acompanhados · 394 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/impressora-termica-caneta-3d-ou-filamento/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_816284-MLB111134362535_052026-AB-caneta-3d-impressora-profissional-refil-filamento-usb.webp
 
@@ -478,13 +478,13 @@ Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha
 
 **Roteiro**
 
-Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra. Hoje ele aparece por R$ 74,90. No Radar, a média foi R$ 69,29 e o menor valor observado foi R$ 56,90, em 76 dias acompanhados. O preço atual está 8,1% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra. Hoje ele aparece por R$ 74,90. No Radar, a média foi R$ 69,30 e o menor valor observado foi R$ 56,90, em 76 dias acompanhados. O preço atual está 8,1% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Caneta 3d Impressora Profissional + Refil Filamento + Usb
 Hoje: R$ 74,90
-Média observada: R$ 69,29
+Média observada: R$ 69,30
 Menor observado: R$ 56,90
 Base: 76 dias acompanhados
 
@@ -495,6 +495,6 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Caneta 3d Impressora Profissional + Refil Filamento + Usb. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_816284-MLB111134362535_052026-AB-caneta-3d-impressora-profissional-refil-filamento-usb.webp. Hook 0-3s: Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra. Mostre preço atual R$ 74,90, média R$ 69,29 e menor observado R$ 56,90. Narração: Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra. Hoje ele aparece por R$ 74,90. No Radar, a média foi R$ 69,29 e o menor valor observado foi R$ 56,90, em 76 dias acompanhados. O preço atual está 8,1% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Caneta 3d Impressora Profissional + Refil Filamento + Usb. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_816284-MLB111134362535_052026-AB-caneta-3d-impressora-profissional-refil-filamento-usb.webp. Hook 0-3s: Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra. Mostre preço atual R$ 74,90, média R$ 69,30 e menor observado R$ 56,90. Narração: Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra. Hoje ele aparece por R$ 74,90. No Radar, a média foi R$ 69,30 e o menor valor observado foi R$ 56,90, em 76 dias acompanhados. O preço atual está 8,1% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
