@@ -69,6 +69,12 @@
       "link": "https://s.shopee.com.br/3B9T2rl9Cf",
       "sha256": "96a0f6a34e95ce9ffff31ee784d0c8e14f44b2e9980d2d7db2d17aef41abe0bf",
       "at": "2026-12-06T02:09:47.264604+00:00"
+    },
+    "58218940171": {
+      "status": "uncertain",
+      "link": "https://s.shopee.com.br/LpHffQaww",
+      "sha256": "b99da841832c2f926bf0945d9210efdf8afd6c29748241be8ad775e203e5fa92",
+      "at": "2026-12-06T20:01:31.961205+00:00"
     }
   }
 }
