@@ -62,6 +62,12 @@
       "link": "https://s.shopee.com.br/4B20EignaP",
       "sha256": "49ae3ef72d32dc43b9ca9b789aa5efcce5a632cbd52ff56dee936c7ed3b5eaac",
       "at": "2026-12-04T20:30:18.827172+00:00"
+    },
+    "22393975400": {
+      "status": "uncertain",
+      "link": "https://s.shopee.com.br/3B9T2rl9Cf",
+      "sha256": "96a0f6a34e95ce9ffff31ee784d0c8e14f44b2e9980d2d7db2d17aef41abe0bf",
+      "at": "2026-12-06T02:09:47.264604+00:00"
     }
   }
 }
