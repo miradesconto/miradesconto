@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T12:36:46+00:00",
+  "generatedAt": "2026-12-06T20:55:44+00:00",
   "source": "api.mercadolibre.com",
   "capabilities": {
     "items": {
@@ -22,5 +22,5 @@
   "status": "atenção",
   "trendsFound": 7,
   "catalogTrendMatches": 10,
-  "calls": 2
+  "calls": 1
 }
