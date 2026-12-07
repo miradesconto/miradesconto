@@ -1,6 +1,6 @@
 # Fila de conteúdo — MiraDesconto → Pippit
 
-**Radar:** 2026-12-07T12:03:51+00:00
+**Radar:** 2026-12-07T13:11:54+00:00
 **Fila:** 14 vídeos · 2 por dia · 7 dias
 
 Prioridade: Radar real, histórico observado, variedade de categorias e artigo de destino. Não usa referência da loja como histórico.
@@ -12,8 +12,8 @@ Revise a fila de vídeos do MiraDesconto. Aponte apenas afirmações sem evidên
 ## Dia 1 · Vídeo 1 — Apple iPhone 15 (128 GB)
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 3.615,00 · média R$ 3.980,04 · mínimo R$ 3.499,00
-**Base:** 78 dias acompanhados · 718 observações
+**Preço:** R$ 3.615,00 · média R$ 3.979,54 · mínimo R$ 3.499,00
+**Base:** 78 dias acompanhados · 719 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/iphone-15-vale-a-pena-em-oferta/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp
 
@@ -23,13 +23,13 @@ Apple iPhone 15 (128 GB) está 9.2% abaixo da média observada. É um bom moment
 
 **Roteiro**
 
-Apple iPhone 15 (128 GB) está 9.2% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.615,00. No Radar, a média foi R$ 3.980,04 e o menor valor observado foi R$ 3.499,00, em 78 dias acompanhados. O preço atual está 9,2% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Apple iPhone 15 (128 GB) está 9.2% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.615,00. No Radar, a média foi R$ 3.979,54 e o menor valor observado foi R$ 3.499,00, em 78 dias acompanhados. O preço atual está 9,2% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Apple iPhone 15 (128 GB)
 Hoje: R$ 3.615,00
-Média observada: R$ 3.980,04
+Média observada: R$ 3.979,54
 Menor observado: R$ 3.499,00
 Base: 78 dias acompanhados
 
@@ -40,15 +40,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Apple iPhone 15 (128 GB). Imagem: https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp. Hook 0-3s: Apple iPhone 15 (128 GB) está 9.2% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 3.615,00, média R$ 3.980,04 e menor observado R$ 3.499,00. Narração: Apple iPhone 15 (128 GB) está 9.2% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.615,00. No Radar, a média foi R$ 3.980,04 e o menor valor observado foi R$ 3.499,00, em 78 dias acompanhados. O preço atual está 9,2% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Apple iPhone 15 (128 GB). Imagem: https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp. Hook 0-3s: Apple iPhone 15 (128 GB) está 9.2% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 3.615,00, média R$ 3.979,54 e menor observado R$ 3.499,00. Narração: Apple iPhone 15 (128 GB) está 9.2% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.615,00. No Radar, a média foi R$ 3.979,54 e o menor valor observado foi R$ 3.499,00, em 78 dias acompanhados. O preço atual está 9,2% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 1 · Vídeo 2 — Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 1.709,00 · média R$ 1.799,72 · mínimo R$ 1.658,00
-**Base:** 62 dias acompanhados · 621 observações
+**Preço:** R$ 1.709,00 · média R$ 1.799,57 · mínimo R$ 1.658,00
+**Base:** 62 dias acompanhados · 622 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/qual-celular-comprar-2026/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_631624-MLA99926713059_112025-AB.webp
 
@@ -58,13 +58,13 @@ Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram… está 5.0% abai
 
 **Roteiro**
 
-Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram… está 5.0% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 1.709,00. No Radar, a média foi R$ 1.799,72 e o menor valor observado foi R$ 1.658,00, em 62 dias acompanhados. O preço atual está 5,0% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram… está 5.0% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 1.709,00. No Radar, a média foi R$ 1.799,57 e o menor valor observado foi R$ 1.658,00, em 62 dias acompanhados. O preço atual está 5,0% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…
 Hoje: R$ 1.709,00
-Média observada: R$ 1.799,72
+Média observada: R$ 1.799,57
 Menor observado: R$ 1.658,00
 Base: 62 dias acompanhados
 
@@ -75,7 +75,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_631624-MLA99926713059_112025-AB.webp. Hook 0-3s: Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram… está 5.0% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 1.709,00, média R$ 1.799,72 e menor observado R$ 1.658,00. Narração: Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram… está 5.0% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 1.709,00. No Radar, a média foi R$ 1.799,72 e o menor valor observado foi R$ 1.658,00, em 62 dias acompanhados. O preço atual está 5,0% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_631624-MLA99926713059_112025-AB.webp. Hook 0-3s: Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram… está 5.0% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 1.709,00, média R$ 1.799,57 e menor observado R$ 1.658,00. Narração: Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram… está 5.0% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 1.709,00. No Radar, a média foi R$ 1.799,57 e o menor valor observado foi R$ 1.658,00, em 62 dias acompanhados. O preço atual está 5,0% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -83,7 +83,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 22,90 · média R$ 25,30 · mínimo R$ 20,99
-**Base:** 78 dias acompanhados · 813 observações
+**Base:** 78 dias acompanhados · 814 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/kit-para-gravar-videos-com-celular/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_736960-MLA108725614078_032026-AB.webp
 
@@ -118,7 +118,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 30,97 · média R$ 31,44 · mínimo R$ 30,87
-**Base:** 78 dias acompanhados · 825 observações
+**Base:** 78 dias acompanhados · 826 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/carregador-usb-c-iphone-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_853083-MLB108107437166_032026-O-carregador-magnetico-fam-magsafe-usbc-15w-p-iphone-12-a-16.webp
 
@@ -153,7 +153,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 49,50 · média R$ 50,56 · mínimo R$ 47,84
-**Base:** 78 dias acompanhados · 816 observações
+**Base:** 78 dias acompanhados · 817 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/acessorios-ps4-ps5-switch-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_762912-MLA105696431793_012026-AB.webp
 
@@ -187,8 +187,8 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 ## Dia 3 · Vídeo 2 — Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 61,00 · média R$ 63,91 · mínimo R$ 58,37
-**Base:** 78 dias acompanhados · 826 observações
+**Preço:** R$ 61,00 · média R$ 63,90 · mínimo R$ 58,37
+**Base:** 78 dias acompanhados · 827 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_888868-MLB117019480199_092026-AB.webp
 
@@ -198,13 +198,13 @@ Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.5% a
 
 **Roteiro**
 
-Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.5% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 61,00. No Radar, a média foi R$ 63,91 e o menor valor observado foi R$ 58,37, em 78 dias acompanhados. O preço atual está 4,5% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.5% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 61,00. No Radar, a média foi R$ 63,90 e o menor valor observado foi R$ 58,37, em 78 dias acompanhados. O preço atual está 4,5% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto
 Hoje: R$ 61,00
-Média observada: R$ 63,91
+Média observada: R$ 63,90
 Menor observado: R$ 58,37
 Base: 78 dias acompanhados
 
@@ -215,15 +215,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_888868-MLB117019480199_092026-AB.webp. Hook 0-3s: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.5% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 61,00, média R$ 63,91 e menor observado R$ 58,37. Narração: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.5% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 61,00. No Radar, a média foi R$ 63,91 e o menor valor observado foi R$ 58,37, em 78 dias acompanhados. O preço atual está 4,5% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_888868-MLB117019480199_092026-AB.webp. Hook 0-3s: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.5% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 61,00, média R$ 63,90 e menor observado R$ 58,37. Narração: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.5% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 61,00. No Radar, a média foi R$ 63,90 e o menor valor observado foi R$ 58,37, em 78 dias acompanhados. O preço atual está 4,5% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 4 · Vídeo 1 — Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 8.399,00 · média R$ 8.287,89 · mínimo R$ 7.199,00
-**Base:** 65 dias acompanhados · 680 observações
+**Preço:** R$ 8.399,00 · média R$ 8.288,05 · mínimo R$ 7.199,00
+**Base:** 65 dias acompanhados · 681 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/notebook-para-trabalho-configuracoes/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_727317-MLA101294168698_122025-T.webp
 
@@ -233,13 +233,13 @@ Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM,
 
 **Roteiro**
 
-Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Hoje ele aparece por R$ 8.399,00. No Radar, a média foi R$ 8.287,89 e o menor valor observado foi R$ 7.199,00, em 65 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Hoje ele aparece por R$ 8.399,00. No Radar, a média foi R$ 8.288,05 e o menor valor observado foi R$ 7.199,00, em 65 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…
 Hoje: R$ 8.399,00
-Média observada: R$ 8.287,89
+Média observada: R$ 8.288,05
 Menor observado: R$ 7.199,00
 Base: 65 dias acompanhados
 
@@ -250,7 +250,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_727317-MLA101294168698_122025-T.webp. Hook 0-3s: Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Mostre preço atual R$ 8.399,00, média R$ 8.287,89 e menor observado R$ 7.199,00. Narração: Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Hoje ele aparece por R$ 8.399,00. No Radar, a média foi R$ 8.287,89 e o menor valor observado foi R$ 7.199,00, em 65 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_727317-MLA101294168698_122025-T.webp. Hook 0-3s: Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Mostre preço atual R$ 8.399,00, média R$ 8.288,05 e menor observado R$ 7.199,00. Narração: Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Hoje ele aparece por R$ 8.399,00. No Radar, a média foi R$ 8.288,05 e o menor valor observado foi R$ 7.199,00, em 65 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -258,7 +258,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 33,80 · média R$ 33,62 · mínimo R$ 28,40
-**Base:** 78 dias acompanhados · 818 observações
+**Base:** 78 dias acompanhados · 819 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/mouse-teclado-acessorios-setup/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_751055-MLA112428593866_062026-AB.webp
 
@@ -293,7 +293,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 19,99 · média R$ 19,61 · mínimo R$ 18,81
-**Base:** 78 dias acompanhados · 826 observações
+**Base:** 78 dias acompanhados · 827 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/acessorios-ps4-ps5-switch-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_641341-MLB109378980820_042026-O-kit-4-botao-capa-analogico-protetora-compativel-controle-ps5.webp
 
@@ -328,7 +328,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 72,27 · média R$ 72,27 · mínimo R$ 66,92
-**Base:** 78 dias acompanhados · 826 observações
+**Base:** 78 dias acompanhados · 827 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/modem-4g-ou-conversor-fibra/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_668420-MLB116950397541_082026-AB.webp
 
@@ -362,8 +362,8 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 ## Dia 6 · Vídeo 1 — Vitrola Anos 80 Maleta Grava Reproduz Lp Cor Preto 110v/220v Preto…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 399,97 · média R$ 390,06 · mínimo R$ 352,00
-**Base:** 78 dias acompanhados · 784 observações
+**Preço:** R$ 399,97 · média R$ 390,08 · mínimo R$ 352,00
+**Base:** 78 dias acompanhados · 785 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_848327-MLB93711830286_102025-AB.webp
 
@@ -373,13 +373,13 @@ Antes de comprar Vitrola Anos 80 Maleta Grava Reproduz Lp Cor Preto 110v/220v Pr
 
 **Roteiro**
 
-Antes de comprar Vitrola Anos 80 Maleta Grava Reproduz Lp Cor Preto 110v/220v Preto…, olha o que o histórico mostra. Hoje ele aparece por R$ 399,97. No Radar, a média foi R$ 390,06 e o menor valor observado foi R$ 352,00, em 78 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Vitrola Anos 80 Maleta Grava Reproduz Lp Cor Preto 110v/220v Preto…, olha o que o histórico mostra. Hoje ele aparece por R$ 399,97. No Radar, a média foi R$ 390,08 e o menor valor observado foi R$ 352,00, em 78 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Vitrola Anos 80 Maleta Grava Reproduz Lp Cor Preto 110v/220v Preto…
 Hoje: R$ 399,97
-Média observada: R$ 390,06
+Média observada: R$ 390,08
 Menor observado: R$ 352,00
 Base: 78 dias acompanhados
 
@@ -390,15 +390,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Vitrola Anos 80 Maleta Grava Reproduz Lp Cor Preto 110v/220v Preto…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_848327-MLB93711830286_102025-AB.webp. Hook 0-3s: Antes de comprar Vitrola Anos 80 Maleta Grava Reproduz Lp Cor Preto 110v/220v Preto…, olha o que o histórico mostra. Mostre preço atual R$ 399,97, média R$ 390,06 e menor observado R$ 352,00. Narração: Antes de comprar Vitrola Anos 80 Maleta Grava Reproduz Lp Cor Preto 110v/220v Preto…, olha o que o histórico mostra. Hoje ele aparece por R$ 399,97. No Radar, a média foi R$ 390,06 e o menor valor observado foi R$ 352,00, em 78 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Vitrola Anos 80 Maleta Grava Reproduz Lp Cor Preto 110v/220v Preto…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_848327-MLB93711830286_102025-AB.webp. Hook 0-3s: Antes de comprar Vitrola Anos 80 Maleta Grava Reproduz Lp Cor Preto 110v/220v Preto…, olha o que o histórico mostra. Mostre preço atual R$ 399,97, média R$ 390,08 e menor observado R$ 352,00. Narração: Antes de comprar Vitrola Anos 80 Maleta Grava Reproduz Lp Cor Preto 110v/220v Preto…, olha o que o histórico mostra. Hoje ele aparece por R$ 399,97. No Radar, a média foi R$ 390,08 e o menor valor observado foi R$ 352,00, em 78 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 6 · Vídeo 2 — Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 899,10 · média R$ 862,15 · mínimo R$ 782,10
-**Base:** 62 dias acompanhados · 450 observações
+**Preço:** R$ 899,10 · média R$ 862,23 · mínimo R$ 782,10
+**Base:** 62 dias acompanhados · 451 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/celulares-da-vitrine-armazenamento-e-perfil/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_793349-MLA91806774304_092025-AB.webp
 
@@ -408,13 +408,13 @@ Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E
 
 **Roteiro**
 
-Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra. Hoje ele aparece por R$ 899,10. No Radar, a média foi R$ 862,15 e o menor valor observado foi R$ 782,10, em 62 dias acompanhados. O preço atual está 4,3% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra. Hoje ele aparece por R$ 899,10. No Radar, a média foi R$ 862,23 e o menor valor observado foi R$ 782,10, em 62 dias acompanhados. O preço atual está 4,3% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…
 Hoje: R$ 899,10
-Média observada: R$ 862,15
+Média observada: R$ 862,23
 Menor observado: R$ 782,10
 Base: 62 dias acompanhados
 
@@ -425,50 +425,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_793349-MLA91806774304_092025-AB.webp. Hook 0-3s: Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra. Mostre preço atual R$ 899,10, média R$ 862,15 e menor observado R$ 782,10. Narração: Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra. Hoje ele aparece por R$ 899,10. No Radar, a média foi R$ 862,15 e o menor valor observado foi R$ 782,10, em 62 dias acompanhados. O preço atual está 4,3% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_793349-MLA91806774304_092025-AB.webp. Hook 0-3s: Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra. Mostre preço atual R$ 899,10, média R$ 862,23 e menor observado R$ 782,10. Narração: Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra. Hoje ele aparece por R$ 899,10. No Radar, a média foi R$ 862,23 e o menor valor observado foi R$ 782,10, em 62 dias acompanhados. O preço atual está 4,3% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
-## Dia 7 · Vídeo 1 — Caneta 3d Impressora Profissional + Refil Filamento + Usb
+## Dia 7 · Vídeo 1 — Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 77,90 · média R$ 69,37 · mínimo R$ 56,90
-**Base:** 78 dias acompanhados · 398 observações
-**Destino:** https://miradesconto.github.io/miradesconto/blog/impressora-termica-caneta-3d-ou-filamento/
-**Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_816284-MLB111134362535_052026-AB-caneta-3d-impressora-profissional-refil-filamento-usb.webp
-
-**Hook**
-
-Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra.
-
-**Roteiro**
-
-Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra. Hoje ele aparece por R$ 77,90. No Radar, a média foi R$ 69,37 e o menor valor observado foi R$ 56,90, em 78 dias acompanhados. O preço atual está 12,3% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
-
-**Legenda**
-
-PREÇO NA MIRA — Caneta 3d Impressora Profissional + Refil Filamento + Usb
-Hoje: R$ 77,90
-Média observada: R$ 69,37
-Menor observado: R$ 56,90
-Base: 78 dias acompanhados
-
-O preço atual está 12,3% acima da média observada.
-
-Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/impressora-termica-caneta-3d-ou-filamento/
-Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
-
-**Prompt Pippit**
-
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Caneta 3d Impressora Profissional + Refil Filamento + Usb. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_816284-MLB111134362535_052026-AB-caneta-3d-impressora-profissional-refil-filamento-usb.webp. Hook 0-3s: Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra. Mostre preço atual R$ 77,90, média R$ 69,37 e menor observado R$ 56,90. Narração: Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra. Hoje ele aparece por R$ 77,90. No Radar, a média foi R$ 69,37 e o menor valor observado foi R$ 56,90, em 78 dias acompanhados. O preço atual está 12,3% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
-
----
-
-## Dia 7 · Vídeo 2 — Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…
-
-**Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 322,76 · média R$ 299,50 · mínimo R$ 272,61
-**Base:** 74 dias acompanhados · 682 observações
+**Preço:** R$ 322,76 · média R$ 299,53 · mínimo R$ 272,61
+**Base:** 74 dias acompanhados · 683 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/impressora-termica-caneta-3d-ou-filamento/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_737140-MLB112939930644_072026-AB.webp
 
@@ -478,13 +443,13 @@ Antes de comprar Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém 
 
 **Roteiro**
 
-Antes de comprar Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…, olha o que o histórico mostra. Hoje ele aparece por R$ 322,76. No Radar, a média foi R$ 299,50 e o menor valor observado foi R$ 272,61, em 74 dias acompanhados. O preço atual está 7,8% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…, olha o que o histórico mostra. Hoje ele aparece por R$ 322,76. No Radar, a média foi R$ 299,53 e o menor valor observado foi R$ 272,61, em 74 dias acompanhados. O preço atual está 7,8% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…
 Hoje: R$ 322,76
-Média observada: R$ 299,50
+Média observada: R$ 299,53
 Menor observado: R$ 272,61
 Base: 74 dias acompanhados
 
@@ -495,6 +460,41 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_737140-MLB112939930644_072026-AB.webp. Hook 0-3s: Antes de comprar Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…, olha o que o histórico mostra. Mostre preço atual R$ 322,76, média R$ 299,50 e menor observado R$ 272,61. Narração: Antes de comprar Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…, olha o que o histórico mostra. Hoje ele aparece por R$ 322,76. No Radar, a média foi R$ 299,50 e o menor valor observado foi R$ 272,61, em 74 dias acompanhados. O preço atual está 7,8% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_737140-MLB112939930644_072026-AB.webp. Hook 0-3s: Antes de comprar Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…, olha o que o histórico mostra. Mostre preço atual R$ 322,76, média R$ 299,53 e menor observado R$ 272,61. Narração: Antes de comprar Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…, olha o que o histórico mostra. Hoje ele aparece por R$ 322,76. No Radar, a média foi R$ 299,53 e o menor valor observado foi R$ 272,61, em 74 dias acompanhados. O preço atual está 7,8% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+
+---
+
+## Dia 7 · Vídeo 2 — Caneta 3d Impressora Profissional + Refil Filamento + Usb
+
+**Ângulo:** Preço na Mira: vale comprar agora?
+**Preço:** R$ 77,90 · média R$ 65,32 · mínimo R$ 61,90
+**Base:** 58 dias acompanhados · 95 observações
+**Destino:** https://miradesconto.github.io/miradesconto/blog/impressora-termica-caneta-3d-ou-filamento/
+**Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_816284-MLB111134362535_052026-AB-caneta-3d-impressora-profissional-refil-filamento-usb.webp
+
+**Hook**
+
+Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra.
+
+**Roteiro**
+
+Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra. Hoje ele aparece por R$ 77,90. No Radar, a média foi R$ 65,32 e o menor valor observado foi R$ 61,90, em 58 dias acompanhados. O preço atual está 19,3% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
+
+**Legenda**
+
+PREÇO NA MIRA — Caneta 3d Impressora Profissional + Refil Filamento + Usb
+Hoje: R$ 77,90
+Média observada: R$ 65,32
+Menor observado: R$ 61,90
+Base: 58 dias acompanhados
+
+O preço atual está 19,3% acima da média observada.
+
+Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/impressora-termica-caneta-3d-ou-filamento/
+Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
+
+**Prompt Pippit**
+
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Caneta 3d Impressora Profissional + Refil Filamento + Usb. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_816284-MLB111134362535_052026-AB-caneta-3d-impressora-profissional-refil-filamento-usb.webp. Hook 0-3s: Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra. Mostre preço atual R$ 77,90, média R$ 65,32 e menor observado R$ 61,90. Narração: Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra. Hoje ele aparece por R$ 77,90. No Radar, a média foi R$ 65,32 e o menor valor observado foi R$ 61,90, em 58 dias acompanhados. O preço atual está 19,3% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
