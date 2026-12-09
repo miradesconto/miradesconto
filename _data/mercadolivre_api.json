@@ -1,14 +1,9 @@
 {
-  "generatedAt": "2026-12-09T00:58:11+00:00",
-  "trendsCheckedAt": "2026-12-08T23:49:24+00:00",
+  "generatedAt": "2026-12-09T08:06:30+00:00",
+  "trendsCheckedAt": "2026-12-09T08:06:30+00:00",
   "trends": [
     {
-      "keyword": "consola playstation 5 sony slim standard 1tb bueno",
-      "categoryId": null,
-      "group": "crescimento"
-    },
-    {
-      "keyword": "smartwatch",
+      "keyword": "iphone 15",
       "categoryId": null,
       "group": "crescimento"
     },
@@ -18,19 +13,19 @@
       "group": "crescimento"
     },
     {
-      "keyword": "iphone 15 pro max",
+      "keyword": "consola playstation 5 sony slim standard 1tb bueno",
       "categoryId": null,
       "group": "mais_buscadas"
     },
     {
-      "keyword": "iphone 16",
+      "keyword": "iphone 15 pro max",
       "categoryId": null,
       "group": "mais_buscadas"
     },
     {
       "keyword": "notebook",
       "categoryId": null,
-      "group": "populares"
+      "group": "mais_buscadas"
     },
     {
       "keyword": "iphone 17 pro max",
@@ -41,39 +36,30 @@
   "highlights": [],
   "items": {},
   "matches": {
-    "MLB3931271317": [
-      "iphone 16"
+    "MLB4408547152": [
+      "iphone 15"
     ],
-    "MLB6472092088": [
-      "iphone 16"
-    ],
-    "MLB4492878341": [
-      "iphone 16"
+    "MLB5125866189": [
+      "iphone 15"
     ],
     "MLB5988661118": [
       "iphone 17 pro max"
     ],
-    "MLB7573323484": [
-      "iphone 16"
+    "MLB4505645691": [
+      "iphone 15"
     ],
-    "MLB5096607647": [
-      "iphone 16"
+    "MLB7739188846": [
+      "iphone 15"
     ],
-    "MLB7500956540": [
-      "iphone 16"
+    "MLB5385916653": [
+      "iphone 15"
     ],
-    "MLB5240067766": [
-      "iphone 16"
+    "MLB5064299465": [
+      "iphone 15"
     ],
-    "MLB5637011221": [
-      "iphone 16"
-    ],
-    "MLB5554836251": [
-      "iphone 16"
-    ],
-    "MLB8123534096": [
-      "iphone 16"
+    "MLB5526092119": [
+      "iphone 15"
     ]
   },
-  "cursor": 67
+  "cursor": 107
 }
