@@ -92,7 +92,8 @@
       "at": "2026-12-09T10:17:42.235401+00:00"
     },
     "23499011933": {
-      "status": "uncertain",
+      "status": "published",
+      "pinId": "1104718983641039091",
       "link": "https://s.shopee.com.br/1LhzEAU7gN",
       "sha256": "997623ee21db5901b533eaf60a905f1c0daba86913a8c3a5083bdad795ac99a8",
       "at": "2026-12-10T02:37:48.766833+00:00"
