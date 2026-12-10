@@ -1,6 +1,6 @@
 # Fila de conteúdo — MiraDesconto → Pippit
 
-**Radar:** 2026-12-10T11:32:28+00:00
+**Radar:** 2026-12-10T18:56:03+00:00
 **Fila:** 14 vídeos · 2 por dia · 7 dias
 
 Prioridade: Radar real, histórico observado, variedade de categorias e artigo de destino. Não usa referência da loja como histórico.
@@ -12,43 +12,78 @@ Revise a fila de vídeos do MiraDesconto. Aponte apenas afirmações sem evidên
 ## Dia 1 · Vídeo 1 — Apple iPhone 15 (128 GB)
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 3.636,00 · média R$ 3.975,99 · mínimo R$ 3.499,00
-**Base:** 81 dias acompanhados · 727 observações
+**Preço:** R$ 3.636,00 · média R$ 3.975,52 · mínimo R$ 3.499,00
+**Base:** 81 dias acompanhados · 728 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/iphone-15-vale-a-pena-em-oferta/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp
 
 **Hook**
 
-Apple iPhone 15 (128 GB) está 8.6% abaixo da média observada. É um bom momento de compra?
+Apple iPhone 15 (128 GB) está 8.5% abaixo da média observada. É um bom momento de compra?
 
 **Roteiro**
 
-Apple iPhone 15 (128 GB) está 8.6% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.636,00. No Radar, a média foi R$ 3.975,99 e o menor valor observado foi R$ 3.499,00, em 81 dias acompanhados. O preço atual está 8,6% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Apple iPhone 15 (128 GB) está 8.5% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.636,00. No Radar, a média foi R$ 3.975,52 e o menor valor observado foi R$ 3.499,00, em 81 dias acompanhados. O preço atual está 8,5% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Apple iPhone 15 (128 GB)
 Hoje: R$ 3.636,00
-Média observada: R$ 3.975,99
+Média observada: R$ 3.975,52
 Menor observado: R$ 3.499,00
 Base: 81 dias acompanhados
 
-O preço atual está 8,6% abaixo da média observada.
+O preço atual está 8,5% abaixo da média observada.
 
 Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/iphone-15-vale-a-pena-em-oferta/
 Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Apple iPhone 15 (128 GB). Imagem: https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp. Hook 0-3s: Apple iPhone 15 (128 GB) está 8.6% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 3.636,00, média R$ 3.975,99 e menor observado R$ 3.499,00. Narração: Apple iPhone 15 (128 GB) está 8.6% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.636,00. No Radar, a média foi R$ 3.975,99 e o menor valor observado foi R$ 3.499,00, em 81 dias acompanhados. O preço atual está 8,6% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Apple iPhone 15 (128 GB). Imagem: https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp. Hook 0-3s: Apple iPhone 15 (128 GB) está 8.5% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 3.636,00, média R$ 3.975,52 e menor observado R$ 3.499,00. Narração: Apple iPhone 15 (128 GB) está 8.5% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.636,00. No Radar, a média foi R$ 3.975,52 e o menor valor observado foi R$ 3.499,00, em 81 dias acompanhados. O preço atual está 8,5% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
-## Dia 1 · Vídeo 2 — Apresentador Controle Passador Slide Caneta Laser Profissional Sem…
+## Dia 1 · Vídeo 2 — Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte…
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 22,90 · média R$ 25,27 · mínimo R$ 20,99
-**Base:** 81 dias acompanhados · 825 observações
+**Preço:** R$ 39,60 · média R$ 43,47 · mínimo R$ 37,13
+**Base:** 81 dias acompanhados · 732 observações
+**Destino:** https://miradesconto.github.io/miradesconto/blog/carregador-usb-c-iphone-como-escolher/
+**Imagem:** https://http2.mlstatic.com/D_NQ_NP_989431-MLA113963894617_062026-O.webp
+
+**Hook**
+
+Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte… está 8.9% abaixo da média observada. É um bom momento de compra?
+
+**Roteiro**
+
+Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte… está 8.9% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 39,60. No Radar, a média foi R$ 43,47 e o menor valor observado foi R$ 37,13, em 81 dias acompanhados. O preço atual está 8,9% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+
+**Legenda**
+
+PREÇO NA MIRA — Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte…
+Hoje: R$ 39,60
+Média observada: R$ 43,47
+Menor observado: R$ 37,13
+Base: 81 dias acompanhados
+
+O preço atual está 8,9% abaixo da média observada.
+
+Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/carregador-usb-c-iphone-como-escolher/
+Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
+
+**Prompt Pippit**
+
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte…. Imagem: https://http2.mlstatic.com/D_NQ_NP_989431-MLA113963894617_062026-O.webp. Hook 0-3s: Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte… está 8.9% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 39,60, média R$ 43,47 e menor observado R$ 37,13. Narração: Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte… está 8.9% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 39,60. No Radar, a média foi R$ 43,47 e o menor valor observado foi R$ 37,13, em 81 dias acompanhados. O preço atual está 8,9% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+
+---
+
+## Dia 2 · Vídeo 1 — Apresentador Controle Passador Slide Caneta Laser Profissional Sem…
+
+**Ângulo:** Abaixo da média observada: vale agora?
+**Preço:** R$ 22,90 · média R$ 25,26 · mínimo R$ 20,99
+**Base:** 81 dias acompanhados · 826 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/kit-para-gravar-videos-com-celular/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_736960-MLA108725614078_032026-AB.webp
 
@@ -58,13 +93,13 @@ Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 9.4%
 
 **Roteiro**
 
-Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 9.4% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 22,90. No Radar, a média foi R$ 25,27 e o menor valor observado foi R$ 20,99, em 81 dias acompanhados. O preço atual está 9,4% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 9.4% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 22,90. No Radar, a média foi R$ 25,26 e o menor valor observado foi R$ 20,99, em 81 dias acompanhados. O preço atual está 9,4% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Apresentador Controle Passador Slide Caneta Laser Profissional Sem…
 Hoje: R$ 22,90
-Média observada: R$ 25,27
+Média observada: R$ 25,26
 Menor observado: R$ 20,99
 Base: 81 dias acompanhados
 
@@ -75,15 +110,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Apresentador Controle Passador Slide Caneta Laser Profissional Sem…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_736960-MLA108725614078_032026-AB.webp. Hook 0-3s: Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 9.4% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 22,90, média R$ 25,27 e menor observado R$ 20,99. Narração: Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 9.4% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 22,90. No Radar, a média foi R$ 25,27 e o menor valor observado foi R$ 20,99, em 81 dias acompanhados. O preço atual está 9,4% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Apresentador Controle Passador Slide Caneta Laser Profissional Sem…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_736960-MLA108725614078_032026-AB.webp. Hook 0-3s: Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 9.4% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 22,90, média R$ 25,26 e menor observado R$ 20,99. Narração: Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 9.4% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 22,90. No Radar, a média foi R$ 25,26 e o menor valor observado foi R$ 20,99, em 81 dias acompanhados. O preço atual está 9,4% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
-## Dia 2 · Vídeo 1 — Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0…
+## Dia 2 · Vídeo 2 — Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0…
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 142,49 · média R$ 154,39 · mínimo R$ 131,97
-**Base:** 65 dias acompanhados · 647 observações
+**Preço:** R$ 142,49 · média R$ 154,37 · mínimo R$ 131,97
+**Base:** 65 dias acompanhados · 648 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_681719-MLA99467991212_112025-AB.webp
 
@@ -93,13 +128,13 @@ Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 7.7%
 
 **Roteiro**
 
-Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 7.7% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 142,49. No Radar, a média foi R$ 154,39 e o menor valor observado foi R$ 131,97, em 65 dias acompanhados. O preço atual está 7,7% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 7.7% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 142,49. No Radar, a média foi R$ 154,37 e o menor valor observado foi R$ 131,97, em 65 dias acompanhados. O preço atual está 7,7% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0…
 Hoje: R$ 142,49
-Média observada: R$ 154,39
+Média observada: R$ 154,37
 Menor observado: R$ 131,97
 Base: 65 dias acompanhados
 
@@ -110,50 +145,50 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_681719-MLA99467991212_112025-AB.webp. Hook 0-3s: Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 7.7% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 142,49, média R$ 154,39 e menor observado R$ 131,97. Narração: Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 7.7% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 142,49. No Radar, a média foi R$ 154,39 e o menor valor observado foi R$ 131,97, em 65 dias acompanhados. O preço atual está 7,7% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_681719-MLA99467991212_112025-AB.webp. Hook 0-3s: Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 7.7% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 142,49, média R$ 154,37 e menor observado R$ 131,97. Narração: Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 7.7% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 142,49. No Radar, a média foi R$ 154,37 e o menor valor observado foi R$ 131,97, em 65 dias acompanhados. O preço atual está 7,7% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
-## Dia 2 · Vídeo 2 — Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto
+## Dia 3 · Vídeo 1 — Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 59,99 · média R$ 63,86 · mínimo R$ 58,37
-**Base:** 81 dias acompanhados · 838 observações
+**Preço:** R$ 61,00 · média R$ 63,86 · mínimo R$ 58,37
+**Base:** 81 dias acompanhados · 839 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_888868-MLB117019480199_092026-AB.webp
 
 **Hook**
 
-Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 6.1% abaixo da média observada. É um bom momento de compra?
+Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.5% abaixo da média observada. É um bom momento de compra?
 
 **Roteiro**
 
-Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 6.1% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 59,99. No Radar, a média foi R$ 63,86 e o menor valor observado foi R$ 58,37, em 81 dias acompanhados. O preço atual está 6,1% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.5% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 61,00. No Radar, a média foi R$ 63,86 e o menor valor observado foi R$ 58,37, em 81 dias acompanhados. O preço atual está 4,5% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto
-Hoje: R$ 59,99
+Hoje: R$ 61,00
 Média observada: R$ 63,86
 Menor observado: R$ 58,37
 Base: 81 dias acompanhados
 
-O preço atual está 6,1% abaixo da média observada.
+O preço atual está 4,5% abaixo da média observada.
 
 Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/
 Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_888868-MLB117019480199_092026-AB.webp. Hook 0-3s: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 6.1% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 59,99, média R$ 63,86 e menor observado R$ 58,37. Narração: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 6.1% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 59,99. No Radar, a média foi R$ 63,86 e o menor valor observado foi R$ 58,37, em 81 dias acompanhados. O preço atual está 6,1% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_888868-MLB117019480199_092026-AB.webp. Hook 0-3s: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.5% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 61,00, média R$ 63,86 e menor observado R$ 58,37. Narração: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.5% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 61,00. No Radar, a média foi R$ 63,86 e o menor valor observado foi R$ 58,37, em 81 dias acompanhados. O preço atual está 4,5% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
-## Dia 3 · Vídeo 1 — Kit 4 Botão Capa Analógico Protetora Compatível Controle Ps5
+## Dia 3 · Vídeo 2 — Kit 4 Botão Capa Analógico Protetora Compatível Controle Ps5
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 19,00 · média R$ 19,62 · mínimo R$ 18,81
-**Base:** 81 dias acompanhados · 838 observações
+**Base:** 81 dias acompanhados · 839 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/acessorios-ps4-ps5-switch-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_641341-MLB109378980820_042026-O-kit-4-botao-capa-analogico-protetora-compativel-controle-ps5.webp
 
@@ -184,11 +219,11 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 ---
 
-## Dia 3 · Vídeo 2 — Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…
+## Dia 4 · Vídeo 1 — Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 8.399,00 · média R$ 8.289,82 · mínimo R$ 7.199,00
-**Base:** 68 dias acompanhados · 692 observações
+**Preço:** R$ 8.399,00 · média R$ 8.289,97 · mínimo R$ 7.199,00
+**Base:** 68 dias acompanhados · 693 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/notebook-para-trabalho-configuracoes/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_727317-MLA101294168698_122025-T.webp
 
@@ -198,13 +233,13 @@ Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM,
 
 **Roteiro**
 
-Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Hoje ele aparece por R$ 8.399,00. No Radar, a média foi R$ 8.289,82 e o menor valor observado foi R$ 7.199,00, em 68 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Hoje ele aparece por R$ 8.399,00. No Radar, a média foi R$ 8.289,97 e o menor valor observado foi R$ 7.199,00, em 68 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…
 Hoje: R$ 8.399,00
-Média observada: R$ 8.289,82
+Média observada: R$ 8.289,97
 Menor observado: R$ 7.199,00
 Base: 68 dias acompanhados
 
@@ -215,50 +250,50 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_727317-MLA101294168698_122025-T.webp. Hook 0-3s: Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Mostre preço atual R$ 8.399,00, média R$ 8.289,82 e menor observado R$ 7.199,00. Narração: Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Hoje ele aparece por R$ 8.399,00. No Radar, a média foi R$ 8.289,82 e o menor valor observado foi R$ 7.199,00, em 68 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_727317-MLA101294168698_122025-T.webp. Hook 0-3s: Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Mostre preço atual R$ 8.399,00, média R$ 8.289,97 e menor observado R$ 7.199,00. Narração: Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Hoje ele aparece por R$ 8.399,00. No Radar, a média foi R$ 8.289,97 e o menor valor observado foi R$ 7.199,00, em 68 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
-## Dia 4 · Vídeo 1 — Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v
+## Dia 4 · Vídeo 2 — Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 30,97 · média R$ 31,44 · mínimo R$ 30,87
-**Base:** 81 dias acompanhados · 837 observações
-**Destino:** https://miradesconto.github.io/miradesconto/blog/carregador-usb-c-iphone-como-escolher/
-**Imagem:** https://http2.mlstatic.com/D_NQ_NP_853083-MLB108107437166_032026-O-carregador-magnetico-fam-magsafe-usbc-15w-p-iphone-12-a-16.webp
+**Preço:** R$ 872,10 · média R$ 864,55 · mínimo R$ 782,10
+**Base:** 66 dias acompanhados · 463 observações
+**Destino:** https://miradesconto.github.io/miradesconto/blog/celulares-da-vitrine-armazenamento-e-perfil/
+**Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_793349-MLA91806774304_092025-AB.webp
 
 **Hook**
 
-Antes de comprar Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v, olha o que o histórico mostra.
+Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra.
 
 **Roteiro**
 
-Antes de comprar Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v, olha o que o histórico mostra. Hoje ele aparece por R$ 30,97. No Radar, a média foi R$ 31,44 e o menor valor observado foi R$ 30,87, em 81 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra. Hoje ele aparece por R$ 872,10. No Radar, a média foi R$ 864,55 e o menor valor observado foi R$ 782,10, em 66 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
-PREÇO NA MIRA — Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v
-Hoje: R$ 30,97
-Média observada: R$ 31,44
-Menor observado: R$ 30,87
-Base: 81 dias acompanhados
+PREÇO NA MIRA — Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…
+Hoje: R$ 872,10
+Média observada: R$ 864,55
+Menor observado: R$ 782,10
+Base: 66 dias acompanhados
 
 O preço atual está próximo da média observada.
 
-Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/carregador-usb-c-iphone-como-escolher/
+Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/celulares-da-vitrine-armazenamento-e-perfil/
 Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v. Imagem: https://http2.mlstatic.com/D_NQ_NP_853083-MLB108107437166_032026-O-carregador-magnetico-fam-magsafe-usbc-15w-p-iphone-12-a-16.webp. Hook 0-3s: Antes de comprar Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v, olha o que o histórico mostra. Mostre preço atual R$ 30,97, média R$ 31,44 e menor observado R$ 30,87. Narração: Antes de comprar Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v, olha o que o histórico mostra. Hoje ele aparece por R$ 30,97. No Radar, a média foi R$ 31,44 e o menor valor observado foi R$ 30,87, em 81 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_793349-MLA91806774304_092025-AB.webp. Hook 0-3s: Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra. Mostre preço atual R$ 872,10, média R$ 864,55 e menor observado R$ 782,10. Narração: Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra. Hoje ele aparece por R$ 872,10. No Radar, a média foi R$ 864,55 e o menor valor observado foi R$ 782,10, em 66 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
-## Dia 4 · Vídeo 2 — Kit Chave Precisão Profissional 115 Peças Magnético Manutenção…
+## Dia 5 · Vídeo 1 — Kit Chave Precisão Profissional 115 Peças Magnético Manutenção…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 33,80 · média R$ 33,62 · mínimo R$ 28,40
-**Base:** 81 dias acompanhados · 830 observações
+**Base:** 81 dias acompanhados · 831 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/mouse-teclado-acessorios-setup/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_751055-MLA112428593866_062026-AB.webp
 
@@ -289,11 +324,11 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 ---
 
-## Dia 5 · Vídeo 1 — Suporte Base Carregador Controles Compatível com Playstation PS4…
+## Dia 5 · Vídeo 2 — Suporte Base Carregador Controles Compatível com Playstation PS4…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 39,99 · média R$ 39,86 · mínimo R$ 38,70
-**Base:** 81 dias acompanhados · 826 observações
+**Base:** 81 dias acompanhados · 827 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/acessorios-ps4-ps5-switch-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_903454-MLA116376701107_082026-O.webp
 
@@ -324,11 +359,11 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 ---
 
-## Dia 5 · Vídeo 2 — Conversor Mídia Fibra Óptica Gigabit Rj45 1000 Mb Par A+b
+## Dia 6 · Vídeo 1 — Conversor Mídia Fibra Óptica Gigabit Rj45 1000 Mb Par A+b
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 72,27 · média R$ 72,27 · mínimo R$ 66,92
-**Base:** 81 dias acompanhados · 838 observações
+**Base:** 81 dias acompanhados · 839 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/modem-4g-ou-conversor-fibra/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_668420-MLB116950397541_082026-AB.webp
 
@@ -359,11 +394,11 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 ---
 
-## Dia 6 · Vídeo 1 — Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…
+## Dia 6 · Vídeo 2 — Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 2.199,00 · média R$ 1.802,51 · mínimo R$ 1.658,00
-**Base:** 65 dias acompanhados · 629 observações
+**Preço:** R$ 2.199,00 · média R$ 1.803,14 · mínimo R$ 1.658,00
+**Base:** 66 dias acompanhados · 630 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/qual-celular-comprar-2026/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_631624-MLA99926713059_112025-AB.webp
 
@@ -373,15 +408,15 @@ Antes de comprar Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram�
 
 **Roteiro**
 
-Antes de comprar Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…, olha o que o histórico mostra. Hoje ele aparece por R$ 2.199,00. No Radar, a média foi R$ 1.802,51 e o menor valor observado foi R$ 1.658,00, em 65 dias acompanhados. O preço atual está 22,0% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…, olha o que o histórico mostra. Hoje ele aparece por R$ 2.199,00. No Radar, a média foi R$ 1.803,14 e o menor valor observado foi R$ 1.658,00, em 66 dias acompanhados. O preço atual está 22,0% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…
 Hoje: R$ 2.199,00
-Média observada: R$ 1.802,51
+Média observada: R$ 1.803,14
 Menor observado: R$ 1.658,00
-Base: 65 dias acompanhados
+Base: 66 dias acompanhados
 
 O preço atual está 22,0% acima da média observada.
 
@@ -390,50 +425,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_631624-MLA99926713059_112025-AB.webp. Hook 0-3s: Antes de comprar Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…, olha o que o histórico mostra. Mostre preço atual R$ 2.199,00, média R$ 1.802,51 e menor observado R$ 1.658,00. Narração: Antes de comprar Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…, olha o que o histórico mostra. Hoje ele aparece por R$ 2.199,00. No Radar, a média foi R$ 1.802,51 e o menor valor observado foi R$ 1.658,00, em 65 dias acompanhados. O preço atual está 22,0% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
-
----
-
-## Dia 6 · Vídeo 2 — Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…
-
-**Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 989,10 · média R$ 864,53 · mínimo R$ 782,10
-**Base:** 65 dias acompanhados · 462 observações
-**Destino:** https://miradesconto.github.io/miradesconto/blog/celulares-da-vitrine-armazenamento-e-perfil/
-**Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_793349-MLA91806774304_092025-AB.webp
-
-**Hook**
-
-Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra.
-
-**Roteiro**
-
-Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra. Hoje ele aparece por R$ 989,10. No Radar, a média foi R$ 864,53 e o menor valor observado foi R$ 782,10, em 65 dias acompanhados. O preço atual está 14,4% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
-
-**Legenda**
-
-PREÇO NA MIRA — Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…
-Hoje: R$ 989,10
-Média observada: R$ 864,53
-Menor observado: R$ 782,10
-Base: 65 dias acompanhados
-
-O preço atual está 14,4% acima da média observada.
-
-Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/celulares-da-vitrine-armazenamento-e-perfil/
-Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
-
-**Prompt Pippit**
-
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_793349-MLA91806774304_092025-AB.webp. Hook 0-3s: Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra. Mostre preço atual R$ 989,10, média R$ 864,53 e menor observado R$ 782,10. Narração: Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra. Hoje ele aparece por R$ 989,10. No Radar, a média foi R$ 864,53 e o menor valor observado foi R$ 782,10, em 65 dias acompanhados. O preço atual está 14,4% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_631624-MLA99926713059_112025-AB.webp. Hook 0-3s: Antes de comprar Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…, olha o que o histórico mostra. Mostre preço atual R$ 2.199,00, média R$ 1.803,14 e menor observado R$ 1.658,00. Narração: Antes de comprar Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…, olha o que o histórico mostra. Hoje ele aparece por R$ 2.199,00. No Radar, a média foi R$ 1.803,14 e o menor valor observado foi R$ 1.658,00, em 66 dias acompanhados. O preço atual está 22,0% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 7 · Vídeo 1 — Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 3.752,00 · média R$ 3.490,78 · mínimo R$ 3.127,00
-**Base:** 66 dias acompanhados · 222 observações
+**Preço:** R$ 3.752,00 · média R$ 3.491,95 · mínimo R$ 3.127,00
+**Base:** 66 dias acompanhados · 223 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/notebook-para-trabalho-configuracoes/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_722728-MLA110061030541_042026-T.webp
 
@@ -443,58 +443,58 @@ Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixe
 
 **Roteiro**
 
-Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black, olha o que o histórico mostra. Hoje ele aparece por R$ 3.752,00. No Radar, a média foi R$ 3.490,78 e o menor valor observado foi R$ 3.127,00, em 66 dias acompanhados. O preço atual está 7,5% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black, olha o que o histórico mostra. Hoje ele aparece por R$ 3.752,00. No Radar, a média foi R$ 3.491,95 e o menor valor observado foi R$ 3.127,00, em 66 dias acompanhados. O preço atual está 7,4% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black
 Hoje: R$ 3.752,00
-Média observada: R$ 3.490,78
+Média observada: R$ 3.491,95
 Menor observado: R$ 3.127,00
 Base: 66 dias acompanhados
 
-O preço atual está 7,5% acima da média observada.
+O preço atual está 7,4% acima da média observada.
 
 Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/notebook-para-trabalho-configuracoes/
 Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_722728-MLA110061030541_042026-T.webp. Hook 0-3s: Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black, olha o que o histórico mostra. Mostre preço atual R$ 3.752,00, média R$ 3.490,78 e menor observado R$ 3.127,00. Narração: Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black, olha o que o histórico mostra. Hoje ele aparece por R$ 3.752,00. No Radar, a média foi R$ 3.490,78 e o menor valor observado foi R$ 3.127,00, em 66 dias acompanhados. O preço atual está 7,5% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_722728-MLA110061030541_042026-T.webp. Hook 0-3s: Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black, olha o que o histórico mostra. Mostre preço atual R$ 3.752,00, média R$ 3.491,95 e menor observado R$ 3.127,00. Narração: Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black, olha o que o histórico mostra. Hoje ele aparece por R$ 3.752,00. No Radar, a média foi R$ 3.491,95 e o menor valor observado foi R$ 3.127,00, em 66 dias acompanhados. O preço atual está 7,4% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
-## Dia 7 · Vídeo 2 — Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…
+## Dia 7 · Vídeo 2 — Smart Tv Lg 43 Ld Wifi Bluetooth Full Hd 43lr6700psa Hdr10 Pro
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 322,76 · média R$ 299,60 · mínimo R$ 272,61
-**Base:** 77 dias acompanhados · 685 observações
-**Destino:** https://miradesconto.github.io/miradesconto/blog/impressora-termica-caneta-3d-ou-filamento/
-**Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_737140-MLB112939930644_072026-AB.webp
+**Preço:** R$ 1.777,00 · média R$ 1.675,99 · mínimo R$ 1.471,00
+**Base:** 57 dias acompanhados · 202 observações
+**Destino:** https://miradesconto.github.io/miradesconto/blog/lg-43lr6700psa-vale-a-pena/
+**Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_741946-MLA107875422514_032026-V.webp
 
 **Hook**
 
-Antes de comprar Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…, olha o que o histórico mostra.
+Antes de comprar Smart Tv Lg 43 Ld Wifi Bluetooth Full Hd 43lr6700psa Hdr10 Pro, olha o que o histórico mostra.
 
 **Roteiro**
 
-Antes de comprar Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…, olha o que o histórico mostra. Hoje ele aparece por R$ 322,76. No Radar, a média foi R$ 299,60 e o menor valor observado foi R$ 272,61, em 77 dias acompanhados. O preço atual está 7,7% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Smart Tv Lg 43 Ld Wifi Bluetooth Full Hd 43lr6700psa Hdr10 Pro, olha o que o histórico mostra. Hoje ele aparece por R$ 1.777,00. No Radar, a média foi R$ 1.675,99 e o menor valor observado foi R$ 1.471,00, em 57 dias acompanhados. O preço atual está 6,0% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
-PREÇO NA MIRA — Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…
-Hoje: R$ 322,76
-Média observada: R$ 299,60
-Menor observado: R$ 272,61
-Base: 77 dias acompanhados
+PREÇO NA MIRA — Smart Tv Lg 43 Ld Wifi Bluetooth Full Hd 43lr6700psa Hdr10 Pro
+Hoje: R$ 1.777,00
+Média observada: R$ 1.675,99
+Menor observado: R$ 1.471,00
+Base: 57 dias acompanhados
 
-O preço atual está 7,7% acima da média observada.
+O preço atual está 6,0% acima da média observada.
 
-Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/impressora-termica-caneta-3d-ou-filamento/
+Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/lg-43lr6700psa-vale-a-pena/
 Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_737140-MLB112939930644_072026-AB.webp. Hook 0-3s: Antes de comprar Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…, olha o que o histórico mostra. Mostre preço atual R$ 322,76, média R$ 299,60 e menor observado R$ 272,61. Narração: Antes de comprar Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…, olha o que o histórico mostra. Hoje ele aparece por R$ 322,76. No Radar, a média foi R$ 299,60 e o menor valor observado foi R$ 272,61, em 77 dias acompanhados. O preço atual está 7,7% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smart Tv Lg 43 Ld Wifi Bluetooth Full Hd 43lr6700psa Hdr10 Pro. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_741946-MLA107875422514_032026-V.webp. Hook 0-3s: Antes de comprar Smart Tv Lg 43 Ld Wifi Bluetooth Full Hd 43lr6700psa Hdr10 Pro, olha o que o histórico mostra. Mostre preço atual R$ 1.777,00, média R$ 1.675,99 e menor observado R$ 1.471,00. Narração: Antes de comprar Smart Tv Lg 43 Ld Wifi Bluetooth Full Hd 43lr6700psa Hdr10 Pro, olha o que o histórico mostra. Hoje ele aparece por R$ 1.777,00. No Radar, a média foi R$ 1.675,99 e o menor valor observado foi R$ 1.471,00, em 57 dias acompanhados. O preço atual está 6,0% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---

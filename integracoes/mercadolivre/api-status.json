@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-10T11:32:23+00:00",
+  "generatedAt": "2026-12-10T18:55:58+00:00",
   "source": "api.mercadolibre.com",
   "capabilities": {
     "items": {
-      "ok": 0,
-      "failed": 1,
       "status": "bloqueado",
       "http": 403,
       "reason": "permission_or_policy_restriction",
-      "lastAttemptAt": "2026-12-10T11:32:23+00:00"
+      "lastAttemptAt": "2026-12-10T11:32:23+00:00",
+      "nextRetryAt": "2026-12-11T11:32:23+00:00",
+      "cached": true
     },
     "trends": {
       "ok": 1,
@@ -22,5 +22,5 @@
   "status": "atenção",
   "trendsFound": 6,
   "catalogTrendMatches": 8,
-  "calls": 3
+  "calls": 2
 }
