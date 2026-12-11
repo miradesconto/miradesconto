@@ -97,6 +97,20 @@
       "link": "https://s.shopee.com.br/1LhzEAU7gN",
       "sha256": "997623ee21db5901b533eaf60a905f1c0daba86913a8c3a5083bdad795ac99a8",
       "at": "2026-12-10T02:37:48.766833+00:00"
+    },
+    "58253291231": {
+      "status": "reprovado",
+      "link": "https://s.shopee.com.br/4qHtBXSHVq",
+      "motivos": [
+        "promessa de frete escrita na arte (FRETE GRÁTIS)"
+      ],
+      "at": "2026-12-11T05:31:37.676870+00:00"
+    },
+    "46961279852": {
+      "status": "uncertain",
+      "link": "https://s.shopee.com.br/8po1wv3Rjv",
+      "sha256": "e1d171435353f92821493a58877ba69b1cc47edb2281abf89fa8caa4d47dd6a8",
+      "at": "2026-12-11T05:31:37.676870+00:00"
     }
   }
 }
