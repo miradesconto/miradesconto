@@ -112,6 +112,12 @@
       "link": "https://s.shopee.com.br/8po1wv3Rjv",
       "sha256": "e1d171435353f92821493a58877ba69b1cc47edb2281abf89fa8caa4d47dd6a8",
       "at": "2026-12-11T05:31:37.676870+00:00"
+    },
+    "58219306871": {
+      "status": "uncertain",
+      "link": "https://s.shopee.com.br/4Vf2mxx81z",
+      "sha256": "44da39f0513149b0e12c0930d2076c769cfe233c37e1b05a4d3f178d3431b21f",
+      "at": "2026-12-12T05:25:37.654858+00:00"
     }
   }
 }
