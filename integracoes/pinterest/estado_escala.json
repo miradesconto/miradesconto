@@ -119,6 +119,29 @@
       "link": "https://s.shopee.com.br/4Vf2mxx81z",
       "sha256": "44da39f0513149b0e12c0930d2076c769cfe233c37e1b05a4d3f178d3431b21f",
       "at": "2026-12-12T05:25:37.654858+00:00"
+    },
+    "58258111675": {
+      "status": "imagem_ruim",
+      "link": "https://s.shopee.com.br/3VmVb6ODue",
+      "at": "2026-12-13T04:03:39.382245+00:00"
+    },
+    "20798026236": {
+      "status": "imagem_ruim",
+      "link": "https://s.shopee.com.br/5qAQNNxk1x",
+      "at": "2026-12-13T04:03:39.382245+00:00"
+    },
+    "22497317265": {
+      "status": "imagem_ruim",
+      "link": "https://s.shopee.com.br/5LE9mSze2s",
+      "at": "2026-12-13T04:03:39.382245+00:00"
+    },
+    "22291501948": {
+      "status": "reprovado",
+      "link": "https://s.shopee.com.br/8AYL9iN6um",
+      "motivos": [
+        "O selo verde indica 'Decoração de setup', que é incompatível com o produto anunciado (Nicho para Banheiro e Cozinha)."
+      ],
+      "at": "2026-12-13T04:03:39.382245+00:00"
     }
   }
 }
