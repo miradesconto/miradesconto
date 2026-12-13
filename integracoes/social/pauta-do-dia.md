@@ -1,6 +1,6 @@
 # Fila de conteúdo — MiraDesconto → Pippit
 
-**Radar:** 2026-12-13T03:16:41+00:00
+**Radar:** 2026-12-13T07:31:35+00:00
 **Fila:** 14 vídeos · 2 por dia · 7 dias
 
 Prioridade: Radar real, histórico observado, variedade de categorias e artigo de destino. Não usa referência da loja como histórico.
@@ -12,8 +12,8 @@ Revise a fila de vídeos do MiraDesconto. Aponte apenas afirmações sem evidên
 ## Dia 1 · Vídeo 1 — Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte…
 
 **Ângulo:** Menor preço observado: vale aproveitar?
-**Preço:** R$ 33,42 · média R$ 43,43 · mínimo R$ 33,42
-**Base:** 84 dias acompanhados · 739 observações
+**Preço:** R$ 33,42 · média R$ 43,42 · mínimo R$ 33,42
+**Base:** 84 dias acompanhados · 740 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/carregador-usb-c-iphone-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_989431-MLA113963894617_062026-O.webp
 
@@ -23,13 +23,13 @@ Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte… está no me
 
 **Roteiro**
 
-Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 33,42. No Radar, a média foi R$ 43,43 e o menor valor observado foi R$ 33,42, em 84 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
+Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 33,42. No Radar, a média foi R$ 43,42 e o menor valor observado foi R$ 33,42, em 84 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte…
 Hoje: R$ 33,42
-Média observada: R$ 43,43
+Média observada: R$ 43,42
 Menor observado: R$ 33,42
 Base: 84 dias acompanhados
 
@@ -40,42 +40,42 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte…. Imagem: https://http2.mlstatic.com/D_NQ_NP_989431-MLA113963894617_062026-O.webp. Hook 0-3s: Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte… está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 33,42, média R$ 43,43 e menor observado R$ 33,42. Narração: Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 33,42. No Radar, a média foi R$ 43,43 e o menor valor observado foi R$ 33,42, em 84 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte…. Imagem: https://http2.mlstatic.com/D_NQ_NP_989431-MLA113963894617_062026-O.webp. Hook 0-3s: Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte… está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 33,42, média R$ 43,42 e menor observado R$ 33,42. Narração: Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 33,42. No Radar, a média foi R$ 43,42 e o menor valor observado foi R$ 33,42, em 84 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
-## Dia 1 · Vídeo 2 — Câmera Inteligente Externa Full HD iM5 SC Black Intelbras
+## Dia 1 · Vídeo 2 — Apple iPhone 15 (128 GB)
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 219,60 · média R$ 245,35 · mínimo R$ 199,92
-**Base:** 84 dias acompanhados · 55 observações
-**Destino:** https://miradesconto.github.io/miradesconto/blog/intelbras-im3-c-ou-im5-sc/
-**Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_651897-MLA99455126600_112025-AB.webp
+**Preço:** R$ 3.609,00 · média R$ 3.972,60 · mínimo R$ 3.499,00
+**Base:** 84 dias acompanhados · 734 observações
+**Destino:** https://miradesconto.github.io/miradesconto/blog/iphone-15-vale-a-pena-em-oferta/
+**Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp
 
 **Hook**
 
-Câmera Inteligente Externa Full HD iM5 SC Black Intelbras está 10.5% abaixo da média observada. É um bom momento de compra?
+Apple iPhone 15 (128 GB) está 9.2% abaixo da média observada. É um bom momento de compra?
 
 **Roteiro**
 
-Câmera Inteligente Externa Full HD iM5 SC Black Intelbras está 10.5% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 219,60. No Radar, a média foi R$ 245,35 e o menor valor observado foi R$ 199,92, em 84 dias acompanhados. O preço atual está 10,5% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Apple iPhone 15 (128 GB) está 9.2% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.609,00. No Radar, a média foi R$ 3.972,60 e o menor valor observado foi R$ 3.499,00, em 84 dias acompanhados. O preço atual está 9,2% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
-PREÇO NA MIRA — Câmera Inteligente Externa Full HD iM5 SC Black Intelbras
-Hoje: R$ 219,60
-Média observada: R$ 245,35
-Menor observado: R$ 199,92
+PREÇO NA MIRA — Apple iPhone 15 (128 GB)
+Hoje: R$ 3.609,00
+Média observada: R$ 3.972,60
+Menor observado: R$ 3.499,00
 Base: 84 dias acompanhados
 
-O preço atual está 10,5% abaixo da média observada.
+O preço atual está 9,2% abaixo da média observada.
 
-Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/intelbras-im3-c-ou-im5-sc/
+Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/iphone-15-vale-a-pena-em-oferta/
 Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Câmera Inteligente Externa Full HD iM5 SC Black Intelbras. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_651897-MLA99455126600_112025-AB.webp. Hook 0-3s: Câmera Inteligente Externa Full HD iM5 SC Black Intelbras está 10.5% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 219,60, média R$ 245,35 e menor observado R$ 199,92. Narração: Câmera Inteligente Externa Full HD iM5 SC Black Intelbras está 10.5% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 219,60. No Radar, a média foi R$ 245,35 e o menor valor observado foi R$ 199,92, em 84 dias acompanhados. O preço atual está 10,5% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Apple iPhone 15 (128 GB). Imagem: https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp. Hook 0-3s: Apple iPhone 15 (128 GB) está 9.2% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 3.609,00, média R$ 3.972,60 e menor observado R$ 3.499,00. Narração: Apple iPhone 15 (128 GB) está 9.2% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.609,00. No Radar, a média foi R$ 3.972,60 e o menor valor observado foi R$ 3.499,00, em 84 dias acompanhados. O preço atual está 9,2% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -83,7 +83,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 22,90 · média R$ 25,24 · mínimo R$ 20,99
-**Base:** 84 dias acompanhados · 833 observações
+**Base:** 84 dias acompanhados · 834 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/kit-para-gravar-videos-com-celular/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_736960-MLA108725614078_032026-AB.webp
 
@@ -117,8 +117,8 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 ## Dia 2 · Vídeo 2 — Notebook ASUS Vivobook Go 15 E1504, AMD RYZEN 5 7520U 2,8 GHz, 8GB…
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 3.193,00 · média R$ 3.302,93 · mínimo R$ 2.959,00
-**Base:** 71 dias acompanhados · 580 observações
+**Preço:** R$ 3.193,00 · média R$ 3.302,74 · mínimo R$ 2.959,00
+**Base:** 71 dias acompanhados · 581 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/notebook-para-trabalho-configuracoes/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_874571-MLA99984971829_112025-T.webp
 
@@ -128,13 +128,13 @@ Notebook ASUS Vivobook Go 15 E1504, AMD RYZEN 5 7520U 2,8 GHz, 8GB… está 3.3%
 
 **Roteiro**
 
-Notebook ASUS Vivobook Go 15 E1504, AMD RYZEN 5 7520U 2,8 GHz, 8GB… está 3.3% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.193,00. No Radar, a média foi R$ 3.302,93 e o menor valor observado foi R$ 2.959,00, em 71 dias acompanhados. O preço atual está 3,3% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Notebook ASUS Vivobook Go 15 E1504, AMD RYZEN 5 7520U 2,8 GHz, 8GB… está 3.3% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.193,00. No Radar, a média foi R$ 3.302,74 e o menor valor observado foi R$ 2.959,00, em 71 dias acompanhados. O preço atual está 3,3% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Notebook ASUS Vivobook Go 15 E1504, AMD RYZEN 5 7520U 2,8 GHz, 8GB…
 Hoje: R$ 3.193,00
-Média observada: R$ 3.302,93
+Média observada: R$ 3.302,74
 Menor observado: R$ 2.959,00
 Base: 71 dias acompanhados
 
@@ -145,7 +145,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook ASUS Vivobook Go 15 E1504, AMD RYZEN 5 7520U 2,8 GHz, 8GB…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_874571-MLA99984971829_112025-T.webp. Hook 0-3s: Notebook ASUS Vivobook Go 15 E1504, AMD RYZEN 5 7520U 2,8 GHz, 8GB… está 3.3% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 3.193,00, média R$ 3.302,93 e menor observado R$ 2.959,00. Narração: Notebook ASUS Vivobook Go 15 E1504, AMD RYZEN 5 7520U 2,8 GHz, 8GB… está 3.3% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.193,00. No Radar, a média foi R$ 3.302,93 e o menor valor observado foi R$ 2.959,00, em 71 dias acompanhados. O preço atual está 3,3% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook ASUS Vivobook Go 15 E1504, AMD RYZEN 5 7520U 2,8 GHz, 8GB…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_874571-MLA99984971829_112025-T.webp. Hook 0-3s: Notebook ASUS Vivobook Go 15 E1504, AMD RYZEN 5 7520U 2,8 GHz, 8GB… está 3.3% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 3.193,00, média R$ 3.302,74 e menor observado R$ 2.959,00. Narração: Notebook ASUS Vivobook Go 15 E1504, AMD RYZEN 5 7520U 2,8 GHz, 8GB… está 3.3% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.193,00. No Radar, a média foi R$ 3.302,74 e o menor valor observado foi R$ 2.959,00, em 71 dias acompanhados. O preço atual está 3,3% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -153,7 +153,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 61,00 · média R$ 63,83 · mínimo R$ 58,37
-**Base:** 84 dias acompanhados · 846 observações
+**Base:** 84 dias acompanhados · 847 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_888868-MLB117019480199_092026-AB.webp
 
@@ -187,8 +187,8 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 ## Dia 3 · Vídeo 2 — Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0…
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 149,99 · média R$ 154,33 · mínimo R$ 131,97
-**Base:** 68 dias acompanhados · 655 observações
+**Preço:** R$ 149,99 · média R$ 154,32 · mínimo R$ 131,97
+**Base:** 68 dias acompanhados · 656 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_681719-MLA99467991212_112025-AB.webp
 
@@ -198,13 +198,13 @@ Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 2.8%
 
 **Roteiro**
 
-Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 2.8% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 149,99. No Radar, a média foi R$ 154,33 e o menor valor observado foi R$ 131,97, em 68 dias acompanhados. O preço atual está 2,8% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 2.8% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 149,99. No Radar, a média foi R$ 154,32 e o menor valor observado foi R$ 131,97, em 68 dias acompanhados. O preço atual está 2,8% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0…
 Hoje: R$ 149,99
-Média observada: R$ 154,33
+Média observada: R$ 154,32
 Menor observado: R$ 131,97
 Base: 68 dias acompanhados
 
@@ -215,50 +215,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_681719-MLA99467991212_112025-AB.webp. Hook 0-3s: Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 2.8% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 149,99, média R$ 154,33 e menor observado R$ 131,97. Narração: Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 2.8% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 149,99. No Radar, a média foi R$ 154,33 e o menor valor observado foi R$ 131,97, em 68 dias acompanhados. O preço atual está 2,8% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_681719-MLA99467991212_112025-AB.webp. Hook 0-3s: Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 2.8% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 149,99, média R$ 154,32 e menor observado R$ 131,97. Narração: Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 2.8% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 149,99. No Radar, a média foi R$ 154,32 e o menor valor observado foi R$ 131,97, em 68 dias acompanhados. O preço atual está 2,8% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
-## Dia 4 · Vídeo 1 — Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v
-
-**Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 31,27 · média R$ 31,43 · mínimo R$ 30,87
-**Base:** 84 dias acompanhados · 845 observações
-**Destino:** https://miradesconto.github.io/miradesconto/blog/carregador-usb-c-iphone-como-escolher/
-**Imagem:** https://http2.mlstatic.com/D_NQ_NP_853083-MLB108107437166_032026-O-carregador-magnetico-fam-magsafe-usbc-15w-p-iphone-12-a-16.webp
-
-**Hook**
-
-Antes de comprar Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v, olha o que o histórico mostra.
-
-**Roteiro**
-
-Antes de comprar Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v, olha o que o histórico mostra. Hoje ele aparece por R$ 31,27. No Radar, a média foi R$ 31,43 e o menor valor observado foi R$ 30,87, em 84 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
-
-**Legenda**
-
-PREÇO NA MIRA — Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v
-Hoje: R$ 31,27
-Média observada: R$ 31,43
-Menor observado: R$ 30,87
-Base: 84 dias acompanhados
-
-O preço atual está próximo da média observada.
-
-Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/carregador-usb-c-iphone-como-escolher/
-Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
-
-**Prompt Pippit**
-
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v. Imagem: https://http2.mlstatic.com/D_NQ_NP_853083-MLB108107437166_032026-O-carregador-magnetico-fam-magsafe-usbc-15w-p-iphone-12-a-16.webp. Hook 0-3s: Antes de comprar Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v, olha o que o histórico mostra. Mostre preço atual R$ 31,27, média R$ 31,43 e menor observado R$ 30,87. Narração: Antes de comprar Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v, olha o que o histórico mostra. Hoje ele aparece por R$ 31,27. No Radar, a média foi R$ 31,43 e o menor valor observado foi R$ 30,87, em 84 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
-
----
-
-## Dia 4 · Vídeo 2 — Kit Chave Precisão Profissional 115 Peças Magnético Manutenção…
+## Dia 4 · Vídeo 1 — Kit Chave Precisão Profissional 115 Peças Magnético Manutenção…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 33,80 · média R$ 33,62 · mínimo R$ 28,40
-**Base:** 84 dias acompanhados · 838 observações
+**Base:** 84 dias acompanhados · 839 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/mouse-teclado-acessorios-setup/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_751055-MLA112428593866_062026-AB.webp
 
@@ -289,11 +254,11 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 ---
 
-## Dia 5 · Vídeo 1 — Kit 4 Botão Capa Analógico Protetora Compatível Controle Ps5
+## Dia 4 · Vídeo 2 — Kit 4 Botão Capa Analógico Protetora Compatível Controle Ps5
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 19,99 · média R$ 19,61 · mínimo R$ 18,81
-**Base:** 84 dias acompanhados · 846 observações
+**Base:** 84 dias acompanhados · 847 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/acessorios-ps4-ps5-switch-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_641341-MLB109378980820_042026-O-kit-4-botao-capa-analogico-protetora-compativel-controle-ps5.webp
 
@@ -324,11 +289,11 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 ---
 
-## Dia 5 · Vídeo 2 — Suporte Base Carregador Controles Compatível com Playstation PS4…
+## Dia 5 · Vídeo 1 — Suporte Base Carregador Controles Compatível com Playstation PS4…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 39,99 · média R$ 39,86 · mínimo R$ 38,70
-**Base:** 84 dias acompanhados · 834 observações
+**Base:** 84 dias acompanhados · 835 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/acessorios-ps4-ps5-switch-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_903454-MLA116376701107_082026-O.webp
 
@@ -359,46 +324,81 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 ---
 
-## Dia 6 · Vídeo 1 — Notebook ASUS VivoBook Go 15, AMD Ryzen 5 7520U, 8GB RAM, 512GB…
+## Dia 5 · Vídeo 2 — Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD,…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 3.311,00 · média R$ 3.104,19 · mínimo R$ 2.611,00
-**Base:** 71 dias acompanhados · 435 observações
-**Destino:** https://miradesconto.github.io/miradesconto/blog/notebook-para-trabalho-configuracoes/
-**Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_737034-MLU75570682760_042024-T.webp
+**Preço:** R$ 2.759,00 · média R$ 2.611,05 · mínimo R$ 2.449,00
+**Base:** 71 dias acompanhados · 612 observações
+**Destino:** https://miradesconto.github.io/miradesconto/blog/notebook-de-entrada-como-escolher/
+**Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_972674-MLA113064679728_072026-T.webp
 
 **Hook**
 
-Antes de comprar Notebook ASUS VivoBook Go 15, AMD Ryzen 5 7520U, 8GB RAM, 512GB…, olha o que o histórico mostra.
+Antes de comprar Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD,…, olha o que o histórico mostra.
 
 **Roteiro**
 
-Antes de comprar Notebook ASUS VivoBook Go 15, AMD Ryzen 5 7520U, 8GB RAM, 512GB…, olha o que o histórico mostra. Hoje ele aparece por R$ 3.311,00. No Radar, a média foi R$ 3.104,19 e o menor valor observado foi R$ 2.611,00, em 71 dias acompanhados. O preço atual está 6,7% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD,…, olha o que o histórico mostra. Hoje ele aparece por R$ 2.759,00. No Radar, a média foi R$ 2.611,05 e o menor valor observado foi R$ 2.449,00, em 71 dias acompanhados. O preço atual está 5,7% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
-PREÇO NA MIRA — Notebook ASUS VivoBook Go 15, AMD Ryzen 5 7520U, 8GB RAM, 512GB…
-Hoje: R$ 3.311,00
-Média observada: R$ 3.104,19
-Menor observado: R$ 2.611,00
+PREÇO NA MIRA — Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD,…
+Hoje: R$ 2.759,00
+Média observada: R$ 2.611,05
+Menor observado: R$ 2.449,00
 Base: 71 dias acompanhados
 
-O preço atual está 6,7% acima da média observada.
+O preço atual está 5,7% acima da média observada.
 
-Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/notebook-para-trabalho-configuracoes/
+Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/notebook-de-entrada-como-escolher/
 Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook ASUS VivoBook Go 15, AMD Ryzen 5 7520U, 8GB RAM, 512GB…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_737034-MLU75570682760_042024-T.webp. Hook 0-3s: Antes de comprar Notebook ASUS VivoBook Go 15, AMD Ryzen 5 7520U, 8GB RAM, 512GB…, olha o que o histórico mostra. Mostre preço atual R$ 3.311,00, média R$ 3.104,19 e menor observado R$ 2.611,00. Narração: Antes de comprar Notebook ASUS VivoBook Go 15, AMD Ryzen 5 7520U, 8GB RAM, 512GB…, olha o que o histórico mostra. Hoje ele aparece por R$ 3.311,00. No Radar, a média foi R$ 3.104,19 e o menor valor observado foi R$ 2.611,00, em 71 dias acompanhados. O preço atual está 6,7% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD,…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_972674-MLA113064679728_072026-T.webp. Hook 0-3s: Antes de comprar Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD,…, olha o que o histórico mostra. Mostre preço atual R$ 2.759,00, média R$ 2.611,05 e menor observado R$ 2.449,00. Narração: Antes de comprar Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD,…, olha o que o histórico mostra. Hoje ele aparece por R$ 2.759,00. No Radar, a média foi R$ 2.611,05 e o menor valor observado foi R$ 2.449,00, em 71 dias acompanhados. O preço atual está 5,7% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+
+---
+
+## Dia 6 · Vídeo 1 — Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…
+
+**Ângulo:** Preço na Mira: vale comprar agora?
+**Preço:** R$ 6.299,00 · média R$ 5.780,92 · mínimo R$ 5.309,00
+**Base:** 68 dias acompanhados · 527 observações
+**Destino:** https://miradesconto.github.io/miradesconto/blog/qual-celular-comprar-2026/
+**Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_939755-MLA109096677198_042026-AB.webp
+
+**Hook**
+
+Antes de comprar Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…, olha o que o histórico mostra.
+
+**Roteiro**
+
+Antes de comprar Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…, olha o que o histórico mostra. Hoje ele aparece por R$ 6.299,00. No Radar, a média foi R$ 5.780,92 e o menor valor observado foi R$ 5.309,00, em 68 dias acompanhados. O preço atual está 9,0% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
+
+**Legenda**
+
+PREÇO NA MIRA — Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…
+Hoje: R$ 6.299,00
+Média observada: R$ 5.780,92
+Menor observado: R$ 5.309,00
+Base: 68 dias acompanhados
+
+O preço atual está 9,0% acima da média observada.
+
+Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/qual-celular-comprar-2026/
+Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
+
+**Prompt Pippit**
+
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_939755-MLA109096677198_042026-AB.webp. Hook 0-3s: Antes de comprar Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…, olha o que o histórico mostra. Mostre preço atual R$ 6.299,00, média R$ 5.780,92 e menor observado R$ 5.309,00. Narração: Antes de comprar Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…, olha o que o histórico mostra. Hoje ele aparece por R$ 6.299,00. No Radar, a média foi R$ 5.780,92 e o menor valor observado foi R$ 5.309,00, em 68 dias acompanhados. O preço atual está 9,0% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 6 · Vídeo 2 — Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 962,10 · média R$ 865,65 · mínimo R$ 782,10
-**Base:** 68 dias acompanhados · 470 observações
+**Preço:** R$ 962,10 · média R$ 865,85 · mínimo R$ 782,10
+**Base:** 68 dias acompanhados · 471 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/celulares-da-vitrine-armazenamento-e-perfil/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_793349-MLA91806774304_092025-AB.webp
 
@@ -408,13 +408,13 @@ Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E
 
 **Roteiro**
 
-Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra. Hoje ele aparece por R$ 962,10. No Radar, a média foi R$ 865,65 e o menor valor observado foi R$ 782,10, em 68 dias acompanhados. O preço atual está 11,1% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra. Hoje ele aparece por R$ 962,10. No Radar, a média foi R$ 865,85 e o menor valor observado foi R$ 782,10, em 68 dias acompanhados. O preço atual está 11,1% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…
 Hoje: R$ 962,10
-Média observada: R$ 865,65
+Média observada: R$ 865,85
 Menor observado: R$ 782,10
 Base: 68 dias acompanhados
 
@@ -425,15 +425,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_793349-MLA91806774304_092025-AB.webp. Hook 0-3s: Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra. Mostre preço atual R$ 962,10, média R$ 865,65 e menor observado R$ 782,10. Narração: Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra. Hoje ele aparece por R$ 962,10. No Radar, a média foi R$ 865,65 e o menor valor observado foi R$ 782,10, em 68 dias acompanhados. O preço atual está 11,1% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_793349-MLA91806774304_092025-AB.webp. Hook 0-3s: Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra. Mostre preço atual R$ 962,10, média R$ 865,85 e menor observado R$ 782,10. Narração: Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra. Hoje ele aparece por R$ 962,10. No Radar, a média foi R$ 865,85 e o menor valor observado foi R$ 782,10, em 68 dias acompanhados. O preço atual está 11,1% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 7 · Vídeo 1 — Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 3.752,00 · média R$ 3.499,87 · mínimo R$ 3.127,00
-**Base:** 69 dias acompanhados · 230 observações
+**Preço:** R$ 3.752,00 · média R$ 3.500,96 · mínimo R$ 3.127,00
+**Base:** 69 dias acompanhados · 231 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/notebook-para-trabalho-configuracoes/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_722728-MLA110061030541_042026-T.webp
 
@@ -443,13 +443,13 @@ Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixe
 
 **Roteiro**
 
-Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black, olha o que o histórico mostra. Hoje ele aparece por R$ 3.752,00. No Radar, a média foi R$ 3.499,87 e o menor valor observado foi R$ 3.127,00, em 69 dias acompanhados. O preço atual está 7,2% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black, olha o que o histórico mostra. Hoje ele aparece por R$ 3.752,00. No Radar, a média foi R$ 3.500,96 e o menor valor observado foi R$ 3.127,00, em 69 dias acompanhados. O preço atual está 7,2% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black
 Hoje: R$ 3.752,00
-Média observada: R$ 3.499,87
+Média observada: R$ 3.500,96
 Menor observado: R$ 3.127,00
 Base: 69 dias acompanhados
 
@@ -460,15 +460,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_722728-MLA110061030541_042026-T.webp. Hook 0-3s: Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black, olha o que o histórico mostra. Mostre preço atual R$ 3.752,00, média R$ 3.499,87 e menor observado R$ 3.127,00. Narração: Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black, olha o que o histórico mostra. Hoje ele aparece por R$ 3.752,00. No Radar, a média foi R$ 3.499,87 e o menor valor observado foi R$ 3.127,00, em 69 dias acompanhados. O preço atual está 7,2% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_722728-MLA110061030541_042026-T.webp. Hook 0-3s: Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black, olha o que o histórico mostra. Mostre preço atual R$ 3.752,00, média R$ 3.500,96 e menor observado R$ 3.127,00. Narração: Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black, olha o que o histórico mostra. Hoje ele aparece por R$ 3.752,00. No Radar, a média foi R$ 3.500,96 e o menor valor observado foi R$ 3.127,00, em 69 dias acompanhados. O preço atual está 7,2% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 7 · Vídeo 2 — Caneta 3d Impressora Profissional + Refil Filamento + Usb
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 114,90 · média R$ 70,60 · mínimo R$ 56,90
-**Base:** 84 dias acompanhados · 409 observações
+**Preço:** R$ 114,90 · média R$ 72,03 · mínimo R$ 56,90
+**Base:** 83 dias acompanhados · 184 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/impressora-termica-caneta-3d-ou-filamento/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_816284-MLB111134362535_052026-AB-caneta-3d-impressora-profissional-refil-filamento-usb.webp
 
@@ -478,23 +478,23 @@ Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha
 
 **Roteiro**
 
-Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra. Hoje ele aparece por R$ 114,90. No Radar, a média foi R$ 70,60 e o menor valor observado foi R$ 56,90, em 84 dias acompanhados. O preço atual está 62,7% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra. Hoje ele aparece por R$ 114,90. No Radar, a média foi R$ 72,03 e o menor valor observado foi R$ 56,90, em 83 dias acompanhados. O preço atual está 59,5% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Caneta 3d Impressora Profissional + Refil Filamento + Usb
 Hoje: R$ 114,90
-Média observada: R$ 70,60
+Média observada: R$ 72,03
 Menor observado: R$ 56,90
-Base: 84 dias acompanhados
+Base: 83 dias acompanhados
 
-O preço atual está 62,7% acima da média observada.
+O preço atual está 59,5% acima da média observada.
 
 Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/impressora-termica-caneta-3d-ou-filamento/
 Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Caneta 3d Impressora Profissional + Refil Filamento + Usb. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_816284-MLB111134362535_052026-AB-caneta-3d-impressora-profissional-refil-filamento-usb.webp. Hook 0-3s: Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra. Mostre preço atual R$ 114,90, média R$ 70,60 e menor observado R$ 56,90. Narração: Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra. Hoje ele aparece por R$ 114,90. No Radar, a média foi R$ 70,60 e o menor valor observado foi R$ 56,90, em 84 dias acompanhados. O preço atual está 62,7% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Caneta 3d Impressora Profissional + Refil Filamento + Usb. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_816284-MLB111134362535_052026-AB-caneta-3d-impressora-profissional-refil-filamento-usb.webp. Hook 0-3s: Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra. Mostre preço atual R$ 114,90, média R$ 72,03 e menor observado R$ 56,90. Narração: Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra. Hoje ele aparece por R$ 114,90. No Radar, a média foi R$ 72,03 e o menor valor observado foi R$ 56,90, em 83 dias acompanhados. O preço atual está 59,5% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
