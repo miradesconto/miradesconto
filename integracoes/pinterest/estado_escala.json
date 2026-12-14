@@ -142,6 +142,20 @@
         "O selo verde indica 'Decoração de setup', que é incompatível com o produto anunciado (Nicho para Banheiro e Cozinha)."
       ],
       "at": "2026-12-13T04:03:39.382245+00:00"
+    },
+    "19699867711": {
+      "status": "reprovado",
+      "link": "https://s.shopee.com.br/8VBBYKLqEs",
+      "motivos": [
+        "produto da foto incompatível com o título original: há um nicho preto na foto, enquanto o título especifica 'Branco'"
+      ],
+      "at": "2026-12-14T03:29:06.059608+00:00"
+    },
+    "22598826303": {
+      "status": "uncertain",
+      "link": "https://s.shopee.com.br/9AQsLUlSIe",
+      "sha256": "f2d5b149afdf834c6622420a32fc432069edd341baf42a70e5fc7681e405b7bf",
+      "at": "2026-12-14T03:29:06.059608+00:00"
     }
   }
 }
