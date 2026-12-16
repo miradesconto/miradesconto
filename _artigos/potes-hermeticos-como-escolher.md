@@ -28,7 +28,7 @@ Meça a altura e a profundidade do armário. Compare as dimensões de cada unida
 
 O anúncio do kit de quatro potes informa tampa de bambu. Confira na página da loja as medidas, o material dos recipientes e os cuidados de limpeza da tampa. Verifique também quais unidades acompanham a variante selecionada.
 
-[Conferir anúncio do kit na Shopee](https://s.shopee.com.br/3VmeCr9OYC)
+<a href="https://s.shopee.com.br/3VmeCr9OYC" rel="sponsored nofollow noopener">Conferir anúncio do kit na Shopee</a>
 
 ## Antes de finalizar
 
