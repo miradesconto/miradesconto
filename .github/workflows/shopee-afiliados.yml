@@ -60,6 +60,13 @@ jobs:
           print(f"Busca validada via {data['keyword_source']}: {data['keyword_new_count']} anúncios novos.")
           PY
           fi
+      - name: Preparar anúncios com links e fotos oficiais
+        env:
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_APP_SECRET: ${{ secrets.SHOPEE_APP_SECRET }}
+        run: |
+          python3 -m pip install 'Pillow>=10,<12'
+          python3 integracoes/shopee/publicar_candidatos.py --preview preview/shopee.json --bundle preview/shopee-publish
       - name: Mostrar status e preços na execução
         if: always()
         run: |
@@ -97,6 +104,7 @@ jobs:
           path: |
             preview/shopee.json
             preview/shopee-precos.json
+            preview/shopee-publish/
           if-no-files-found: ignore
           retention-days: 7
   publish-prices:
@@ -115,11 +123,13 @@ jobs:
         with:
           name: shopee-previsao-${{ github.run_id }}
           path: preview
-      - name: Atualizar somente os preços verificados
+      - name: Incorporar anúncios preparados
+        run: python3 integracoes/shopee/publicar_candidatos.py --apply --bundle preview/shopee-publish
+      - name: Atualizar preços e anúncios verificados
         run: |
           test -s preview/shopee-precos.json
           cp preview/shopee-precos.json _data/shopee_api_prices.json
-          git add _data/shopee_api_prices.json
+          git add _data/shopee_api_prices.json _data/shopee_gamer_publicados.json _data/shopee_fotos_locais.json assets/ofertas
           if ! git diff --cached --quiet; then
             git -c user.name='github-actions[bot]' \
                 -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
