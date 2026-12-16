@@ -1,7 +1,7 @@
 ---
 custom_image: "/assets/ofertas/71c304219b31e98e196ceae0.webp"
-title: "Carregador de 30 W no iPhone 15: pode usar?"
-description: "Veja se pode usar carregador de 30 W no iPhone 15 e quais cabos usar. Confira também quando o iPhone passou a ter USB-C."
+title: "iPhone com USB-C: a partir de qual modelo e pode usar 30 W?"
+description: "A partir de qual iPhone o conector é USB-C? Saiba se pode usar carregador de 30 W no iPhone 15 e qual cabo escolher."
 resumo: "O conector e a potência do anúncio não bastam: confira fonte, cabo, protocolo e condições de uso."
 categoria: "guias"
 produtos: ["MLB4171634813", "MLB6472092088", "MLB6618891208"]
@@ -9,12 +9,12 @@ status: "publicado"
 published: true
 autor: "MiraDesconto"
 data: "2026-10-02"
-atualizado: "2026-11-20"
+atualizado: "2026-12-16"
 ordem: 4
 destaque: false
 ---
 
-Pode usar carregador USB-C de 30 W no iPhone 15, desde que a fonte e o cabo sejam compatíveis. A potência indicada na fonte é o máximo que ela pode fornecer nas condições especificadas, e o iPhone controla a energia que recebe.
+O iPhone 15 foi o primeiro da linha a usar USB-C no conector do telefone. Pode usar carregador USB-C de 30 W no iPhone 15, desde que a fonte e o cabo sejam compatíveis. O iPhone controla a energia que recebe.
 
 ## A partir de qual iPhone o carregador é USB-C?
 
@@ -25,12 +25,6 @@ A linha iPhone 15 passou a usar USB-C no conector do telefone. A linha iPhone 14
 Para iPhone 15 ou 16, confira **potência suportada pelo aparelho, protocolo de carregamento da fonte e cabo adequado**. Ter um conector USB-C não significa automaticamente oferecer carregamento rápido em qualquer combinação.
 
 Evite avaliar uma fonte apenas pelo número de watts impresso no título. Procure identificação do fabricante, informações elétricas coerentes e condições de garantia. Se o anúncio mistura várias potências na mesma página, selecione a variante correta antes de comparar o preço.
-
-
-
-**Comece pelo cabo que encaixa no seu iPhone e pelo protocolo da fonte.** “30 W” no título não garante carga rápida, qualidade ou compatibilidade com qualquer aparelho.
-
-Quem tem iPhone 15 ou posterior usa USB-C no telefone. Modelos anteriores, como o iPhone 14, usam Lightning. Parece detalhe, mas é a diferença entre receber um acessório útil e outro que não conecta.
 
 ## Fonte com cabo: a opção para carregar na tomada
 
