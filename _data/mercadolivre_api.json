@@ -1,17 +1,7 @@
 {
-  "generatedAt": "2026-12-16T03:42:17+00:00",
-  "trendsCheckedAt": "2026-12-16T00:18:44+00:00",
+  "generatedAt": "2026-12-16T11:49:05+00:00",
+  "trendsCheckedAt": "2026-12-16T11:49:05+00:00",
   "trends": [
-    {
-      "keyword": "iphone 15",
-      "categoryId": null,
-      "group": "crescimento"
-    },
-    {
-      "keyword": "microfone",
-      "categoryId": null,
-      "group": "crescimento"
-    },
     {
       "keyword": "consola playstation 5 sony slim standard 1tb bueno",
       "categoryId": null,
@@ -36,30 +26,9 @@
   "highlights": [],
   "items": {},
   "matches": {
-    "MLB4408547152": [
-      "iphone 15"
-    ],
-    "MLB5125866189": [
-      "iphone 15"
-    ],
     "MLB5988661118": [
       "iphone 17 pro max"
-    ],
-    "MLB4505645691": [
-      "iphone 15"
-    ],
-    "MLB7739188846": [
-      "iphone 15"
-    ],
-    "MLB5385916653": [
-      "iphone 15"
-    ],
-    "MLB5064299465": [
-      "iphone 15"
-    ],
-    "MLB5526092119": [
-      "iphone 15"
     ]
   },
-  "cursor": 80
+  "cursor": 120
 }
