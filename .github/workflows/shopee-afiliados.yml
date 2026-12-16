@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       keyword:
-        description: Termo opcional para substituir a lista gamer nesta execução
+        description: Termo opcional para substituir a lista de categorias nesta execução
         type: string
       generate_links:
         description: Testar geração individual e em lote para os anúncios cadastrados
@@ -37,7 +37,7 @@ jobs:
           SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
           SHOPEE_APP_SECRET: ${{ secrets.SHOPEE_APP_SECRET }}
           KEYWORD: ${{ inputs.keyword }}
-          KEYWORDS: headset gamer, mouse gamer sem fio, teclado mecanico switch red, cadeira gamer, monitor gamer 144hz, placa de video rtx, ssd nvme 1tb
+          KEYWORDS: headset gamer, mouse gamer sem fio, teclado mecanico switch red, cadeira gamer, monitor gamer 144hz, placa de video rtx, ssd nvme 1tb, organizador de cozinha, potes hermeticos, utensilios silicone, organizador guarda roupa, bolsa feminina, necessaire viagem, acessorios cabelo, escova limpeza, brinquedo pet, comedouro pet, garrafa termica, material escolar, organizador viagem, acessorios carro
           MAX_PRODUCTS: '60'
           GENERATE_LINKS: ${{ inputs.generate_links }}
           VALIDATION_ID: ${{ secrets.SHOPEE_VALIDATION_ID }}
