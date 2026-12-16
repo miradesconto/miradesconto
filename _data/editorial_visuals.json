@@ -298,5 +298,15 @@
     "kicker": "Comparativo de notebooks",
     "hook": "Core i3 ou Core i5?",
     "tone": "blue"
+  },
+  "potes-hermeticos-como-escolher": {
+    "kicker": "GUIA DE COMPRA",
+    "hook": "Potes herméticos: qual tamanho?",
+    "tone": "sage"
+  },
+  "necessaire-viagem-como-escolher": {
+    "kicker": "GUIA DE COMPRA",
+    "hook": "Necessaire de viagem: como escolher?",
+    "tone": "cream"
   }
 }
