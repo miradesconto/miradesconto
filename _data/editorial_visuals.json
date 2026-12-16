@@ -308,5 +308,15 @@
     "kicker": "GUIA DE COMPRA",
     "hook": "Necessaire de viagem: como escolher?",
     "tone": "cream"
+  },
+  "brinquedos-para-gatos-eletrico-ou-catnip": {
+    "kicker": "GUIA DE COMPRA",
+    "hook": "Gatos: movimento ou catnip?",
+    "tone": "mint"
+  },
+  "comparativo-potes-vidro-bambu-ou-plastico": {
+    "kicker": "COMPARATIVO",
+    "hook": "Vidro ou plástico na cozinha?",
+    "tone": "cream"
   }
 }
