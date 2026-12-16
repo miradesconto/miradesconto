@@ -62,3 +62,27 @@ granted.click({itemId:'OUTSIDE',itemName:'Editorial product'});assert.equal(gran
 console.log('OK: consent, exact product attribution, editorial metadata and shared affiliate links');
 
 }
+
+{
+  const state = run('G-ABCDE12345', 'granted');
+  function click(href, rel, dataset = {}) {
+    const link = {href, rel, dataset, textContent:'Ver oferta', closest:()=>null};
+    state.listeners.click[0]({target:{closest:()=>link}});
+  }
+  click('https://www.shopee.com.br/product/123/456', 'sponsored nofollow', {itemId:'456',itemName:'Produto Shopee',linkLocation:'article-related',destinationType:'product'});
+  const event = state.window.dataLayer.at(-1);
+  assert.equal(event[1], 'affiliate_click');
+  assert.equal(event[2].affiliate_platform, 'shopee');
+  assert.equal(event[2].item_id, '456');
+  assert.equal(event[2].content_path, undefined); // mocked location has no pathname
+  const count = state.window.dataLayer.length;
+  click('https://www.shopee.com.br/product/123/456', 'nofollow');
+  click('https://www.shopee.com.br.evil.test/product/123/456', 'sponsored');
+  click('https://user@www.shopee.com.br/product/123/456', 'sponsored');
+  assert.equal(state.window.dataLayer.length, count);
+  click('https://meli.la/abc', 'sponsored');
+  assert.equal(state.window.dataLayer.at(-1)[2].affiliate_platform, 'mercadolivre');
+  click('https://shope.ee/abc', 'sponsored');
+  assert.equal(state.window.dataLayer.at(-1)[2].affiliate_platform, 'shopee');
+  console.log('OK: plataforma e links patrocinados Shopee');
+}
