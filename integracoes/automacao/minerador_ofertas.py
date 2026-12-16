@@ -42,6 +42,20 @@ QUERIES = ("notebook", "ssd nvme", "monitor gamer", "fone bluetooth", "mouse gam
 # Achados acessíveis para tecnologia, organização e decoração de setup.
 SHOPEE_SETUP_MAX_PRICE = 300
 SHOPEE_SETUP_QUERIES = {
+    'organizador de cozinha': r'organizador.*(?:cozinha|pia|arm[aá]rio)',
+    'potes hermeticos': r'potes?.*(?:herm[eé]tic|mantimento)',
+    'utensilios silicone': r'(?:utens[ií]lios|esp[aá]tula|colher).*silicone',
+    'organizador guarda roupa': r'organizador.*(?:roupa|gaveta|arm[aá]rio)',
+    'bolsa feminina': r'bolsa.*(?:feminina|transversal)',
+    'necessaire viagem': r'necessaire|necess[aá]ire',
+    'acessorios cabelo': r'(?:presilha|piranha|el[aá]stico).*cabelo',
+    'escova limpeza': r'escova.*limpeza',
+    'brinquedo pet': r'brinquedo.*(?:pet|cachorro|gato)',
+    'comedouro pet': r'comedouro',
+    'garrafa termica': r'garrafa.*t[eé]rmica',
+    'material escolar': r'(?:estojo|marca.texto|caneta|caderno)',
+    'organizador viagem': r'organizador.*(?:viagem|mala)',
+    'acessorios carro': r'(?:organizador|suporte|lixeira).*(?:carro|automotivo|veicular)',
     'organizador de cabos': '\\b(?:organizador|presilha|velcro|abra[cç]adeira)\\b.*\\b(?:cabo|cabos|fio|fios)\\b',
     'suporte headset': '\\b(?:suporte|gancho)\\b.*\\b(?:headset|fone|fones)\\b',
     'suporte celular mesa': '\\bsuporte\\b.*\\bcelular\\b',
