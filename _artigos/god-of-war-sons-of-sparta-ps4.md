@@ -8,7 +8,7 @@ status: "publicado"
 published: true
 autor: "MiraDesconto"
 data: "2026-11-15"
-atualizado: "2026-11-20"
+atualizado: "2026-12-16"
 ordem: 0
 destaque: false
 custom_image: "/assets/blog/covers/god-of-war-sons-of-sparta-ps4.webp"
@@ -18,7 +18,7 @@ custom_image: "/assets/blog/covers/god-of-war-sons-of-sparta-ps4.webp"
 
 Não compre um anúncio apenas por usar o nome de uma franquia popular. **Confira na fonte oficial a existência do jogo, as plataformas confirmadas e o formato da edição anunciada.** Artes promocionais, capas reproduzidas e títulos de vendedores não comprovam lançamento nem compatibilidade.
 
-Se aparecer um anúncio de pré-venda, examine quem entrega, prazo, política de cancelamento e se se trata de jogo, acessório ou item decorativo. Sem uma oferta de afiliado verificada, este guia permanece informativo; não incluiremos um botão comercial genérico.
+Se aparecer um anúncio de pré-venda, examine quem entrega, prazo, política de cancelamento e se se trata de jogo, acessório ou item decorativo. Para o jogo, este guia indica apenas a loja oficial, sem link de afiliado; os itens temáticos da Shopee, mais abaixo, usam links de afiliado.
 
 
 
@@ -48,13 +48,13 @@ Para comparar uma eventual oferta de Black Friday, anote edição, plataforma e 
 
 | Item encontrado | Loja anunciada | O que conferir |
 | --- | --- | --- |
-| [Caneca God of War Ragnarök – Kratos](https://shopee.com.br/Caneca-Games-God-Of-War-Ragnarok-Kratos-i.284022598.18763037777) | rjpoficial | Material, capacidade e estampa da variação. |
-| [Boneco Kratos com caixa personalizada](https://shopee.com.br/Boneco-Colecionavel-God-Of-War-COM-CAIXA-Personalizada--Kratos-i.1330944570.58269397521) | NOXstore_ | Qual das três variações está selecionada e o conteúdo da embalagem. |
-| [Mousepad God of War 90 × 40 cm](https://shopee.com.br/Mouse-Pad-Gamer-God-of-War-90x40cm-Mousepad-Antiderrapante-12-Modelos-i.640273146.16224382019) | NerdSama | Espaço na mesa, estampa e prazo: o anúncio indicava envio após sete dias. |
-| [Boneco Kratos com Machado Leviatã, 15 cm](https://shopee.com.br/Boneco-Kratos-Machado-Leviat%C3%A3-15cm-i.291575240.58210822544) | Fábrica do Player | Dimensões e prazo: o anúncio indicava envio após três dias. |
-| [Quadro decorativo God of War](https://shopee.com.br/Quadro-Decorativo-God-of-War-%E2%80%93-Kratos-Deus-da-Guerra-Gamer-Decora%C3%A7%C3%A3o-de-Parede-para-Jogos-i.348088184.19599096220) | Dragão Zaylu | Medidas e opção com ou sem moldura; a página retornou dados antigos. |
+| [Caneca God of War Ragnarök – Kratos](https://s.shopee.com.br/8poAc2wnJS){:rel="sponsored nofollow noopener noreferrer"} | rjpoficial | Material, capacidade e estampa da variação. |
+| [Boneco Kratos com caixa personalizada](https://s.shopee.com.br/8fUkPjxQeR){:rel="sponsored nofollow noopener noreferrer"} | NOXstore_ | Qual das três variações está selecionada e o conteúdo da embalagem. |
+| [Mousepad God of War 90 × 40 cm](https://s.shopee.com.br/7fcDDuW29J){:rel="sponsored nofollow noopener noreferrer"} | NerdSama | Espaço na mesa, estampa e prazo: o anúncio indicava envio após sete dias. |
+| [Boneco Kratos com Machado Leviatã, 15 cm](https://s.shopee.com.br/7VIn1bWfUI){:rel="sponsored nofollow noopener noreferrer"} | Fábrica do Player | Dimensões e prazo: o anúncio indicava envio após três dias. |
+| [Quadro decorativo God of War](https://s.shopee.com.br/7KzMpIXIpH){:rel="sponsored nofollow noopener noreferrer"} | Dragão Zaylu | Medidas e opção com ou sem moldura; a página retornou dados antigos. |
 
-**Todos os links da tabela são comuns, NÃO afiliados.** Preço, estoque, variação e frete precisam ser conferidos no anúncio. Não temos dados que permitam classificar estes produtos como os mais vendidos.
+**Os links da tabela são de afiliado e podem gerar comissão em compras elegíveis.** Preço, estoque, variação e frete precisam ser conferidos no anúncio. Não temos dados que permitam classificar estes produtos como os mais vendidos.
 
 Para uma mesa pequena, comece medindo o espaço disponível. Um mousepad de 90 cm pode ocupar quase toda a superfície; um boneco exige uma base estável; um quadro libera espaço da mesa, mas precisa de fixação adequada.
 
