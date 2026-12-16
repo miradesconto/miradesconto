@@ -30535,6 +30535,28 @@
       },
       "source": "Mercado Livre — cartão público do produto",
       "affiliateLinkSource": "official_existing"
+    },
+    {
+      "id": "MLB5720245564",
+      "itemId": "MLB5720245564",
+      "name": "Smart TV 43\" Full HD F6000F 2025 Samsung Bivolt",
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_780396-MLA123903816173_122026-O.webp",
+      "affiliateUrl": "https://meli.la/1MWzFQN",
+      "productUrl": "https://www.mercadolivre.com.br/p/MLB49741878?pdp_filters=item_id%3AMLB5720245564#wid=MLB5720245564",
+      "featured": false,
+      "category": "TVs e projetores",
+      "rank": 832,
+      "registrationSource": "affiliate-panel",
+      "price": 1839.99,
+      "oldPrice": 3200.0,
+      "discount": 42.5003,
+      "displayedDiscount": "42% OFF",
+      "available": null,
+      "availabilityStatus": "unknown",
+      "collectedAt": "16/12/2026",
+      "source": "Mercado Livre — página do anúncio",
+      "affiliateLinkSource": "official_existing",
+      "affiliateLinkType": "product"
     }
   ]
 }
