@@ -1,48 +1,114 @@
 {% assign article_text = content | strip_html | strip %}
 {% assign ready = false %}{% if page.status == 'publicado' or page.status == 'arquivado' %}{% if article_text != '' %}{% assign ready = true %}{% endif %}{% endif %}
+{% assign indexable = false %}{% if ready and page.status == 'publicado' %}{% assign indexable = true %}{% endif %}
+{% assign meta_description = page.description | default: page.resumo | strip_html | strip | truncate: 160 %}
+{% include blog-tema.html entry=page %}
+{% include blog-capa.html entry=page %}
+{% assign art_capa = capa_src %}{% assign social_image = capa_abs %}
+{% assign art_palavras = article_text | number_of_words %}{% assign art_minutos = art_palavras | divided_by: 200 | plus: 1 %}
+{% assign art_atualizado = page.atualizado | default: page.data %}
+{% case page.categoria %}{% when 'reviews' %}{% assign secao_nome = 'Reviews' %}{% when 'comparativos' %}{% assign secao_nome = 'Comparativos' %}{% else %}{% assign secao_nome = 'Guias de compra' %}{% endcase %}
+{% assign secao_url = '/blog/#' | append: page.categoria | default: '/blog/' %}
 <!doctype html><html lang="pt-BR"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-{% assign meta_description = page.description | default: page.resumo %}
-<title>{{ page.title | escape }} | MiraDesconto</title><meta name="description" content="{{ meta_description | strip_html | strip | truncate: 160 | escape }}">
+<title>{{ page.title | escape }} | MiraDesconto</title><meta name="description" content="{{ meta_description | escape }}">
 <link rel="icon" type="image/svg+xml" href="{{ '/favicon.svg' | relative_url }}"><meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
-{% if page.en_url %}<link rel="alternate" hreflang="pt-BR" href="{{ page.url | absolute_url }}"><link rel="alternate" hreflang="en" href="{{ page.en_url | absolute_url }}">{% endif %}
-{% if page.status == 'arquivado' or ready == false %}<meta name="robots" content="noindex,follow">{% endif %}
-<meta property="og:title" content="{{ page.title | escape }}"><meta property="og:description" content="{{ meta_description | strip_html | strip | truncate: 160 | escape }}"><meta property="og:url" content="{{ page.url | absolute_url }}"><meta property="og:site_name" content="MiraDesconto"><meta property="og:locale" content="pt_BR"><meta property="og:type" content="{% if ready %}article{% else %}website{% endif %}"><meta property="og:image" content="{% assign cover_og = page.custom_image | default: page.cover | default: page.image %}{% if cover_og %}{% if cover_og contains '://' %}{{ cover_og | escape }}{% else %}{{ cover_og | absolute_url | escape }}{% endif %}{% else %}{{ '/blog/social.png' | absolute_url }}{% endif %}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{{ page.title | escape }}"><meta name="twitter:description" content="{{ meta_description | strip_html | strip | truncate: 160 | escape }}">
-{% assign social_image = page.custom_image | default: page.cover | default: page.image | default: '/blog/social.png' %}
-<meta name="twitter:image" content="{% if social_image contains '://' %}{{ social_image | escape }}{% else %}{{ social_image | absolute_url | escape }}{% endif %}">
-{% if ready and page.status == 'publicado' %}<meta property="article:published_time" content="{{ page.data | escape }}">{% if page.atualizado %}<meta property="article:modified_time" content="{{ page.atualizado | escape }}">{% endif %}{% endif %}
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":{{ '/' | absolute_url | jsonify }}},{"@type":"ListItem","position":2,"name":"Blog","item":{{ '/blog/' | absolute_url | jsonify }}},{"@type":"ListItem","position":3,"name":{{ page.title | jsonify }},"item":{{ page.url | absolute_url | jsonify }}}]}</script>
+{% if page.en_url %}<link rel="alternate" hreflang="pt-BR" href="{{ page.url | absolute_url }}"><link rel="alternate" hreflang="en" href="{{ page.en_url | absolute_url }}"><link rel="alternate" hreflang="x-default" href="{{ page.url | absolute_url }}">{% endif %}
+{% if indexable %}<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">{% else %}<meta name="robots" content="noindex,follow">{% endif %}
+<meta property="og:title" content="{{ page.title | escape }}"><meta property="og:description" content="{{ meta_description | escape }}"><meta property="og:url" content="{{ page.url | absolute_url }}"><meta property="og:site_name" content="MiraDesconto"><meta property="og:locale" content="pt_BR"><meta property="og:type" content="{% if ready %}article{% else %}website{% endif %}"><meta property="og:image" content="{{ social_image | escape }}"><meta property="og:image:alt" content="{{ page.title | escape }}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{{ page.title | escape }}"><meta name="twitter:description" content="{{ meta_description | escape }}">
+<meta name="twitter:image" content="{{ social_image | escape }}">
+{% if indexable %}<meta property="article:published_time" content="{{ page.data | escape }}"><meta property="article:modified_time" content="{{ art_atualizado | escape }}"><meta property="article:section" content="{{ secao_nome }}"><meta property="article:tag" content="{{ tema_nome }}">{% endif %}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":{{ '/' | absolute_url | jsonify }}},{"@type":"ListItem","position":2,"name":"Guias e Reviews","item":{{ '/blog/' | absolute_url | jsonify }}},{"@type":"ListItem","position":3,"name":{{ page.title | jsonify }},"item":{{ page.url | absolute_url | jsonify }}}]}</script>
+{% if art_capa %}<link rel="preload" as="image" href="{{ art_capa | relative_url }}" fetchpriority="high">{% endif %}
 <link rel="stylesheet" href="{{ '/blog/blog.css?v=20261013audit' | relative_url }}"><link rel="stylesheet" href="{{ '/blog/artigo.css?v=20261013audit' | relative_url }}"><script src="{{ '/blog/blog.js?v=20261013audit' | relative_url }}" defer></script>
-
-{% if ready %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ page.title | jsonify }},"description":{{ meta_description | jsonify }},"url":{{ page.url | absolute_url | jsonify }},"mainEntityOfPage":{"@type":"WebPage","@id":{{ page.url | absolute_url | jsonify }}},"image":{% if social_image contains "://" %}{{ social_image | jsonify }}{% else %}{{ social_image | absolute_url | jsonify }}{% endif %},"inLanguage":"pt-BR","author":{"@type":"{% if page.autor == 'MiraDesconto' %}Organization{% else %}Person{% endif %}","name":{{ page.autor | jsonify }}},"publisher":{"@type":"Organization","name":"MiraDesconto"}{% if page.data and page.data != '' %},"datePublished":{{ page.data | jsonify }}{% endif %}{% if page.atualizado and page.atualizado != '' %},"dateModified":{{ page.atualizado | jsonify }}{% endif %}}</script>{% endif %}
-<link rel="stylesheet" href="/site-polish.css?v=20261110nav"><link rel="stylesheet" href="{{ '/idiomas.css' | relative_url }}"><link rel="stylesheet" href="{{ '/compra.css' | relative_url }}"><link rel="stylesheet" href="{{ '/' | relative_url }}analytics.css"></head><body class="mira-polished"><a class="skip" href="#texto">Pular para o conteúdo</a>
+{% if ready %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ page.title | jsonify }},"description":{{ meta_description | jsonify }},"url":{{ page.url | absolute_url | jsonify }},"mainEntityOfPage":{"@type":"WebPage","@id":{{ page.url | absolute_url | jsonify }}},"image":{{ social_image | jsonify }},"inLanguage":"pt-BR","articleSection":{{ secao_nome | jsonify }},"keywords":{{ tema_nome | jsonify }},"wordCount":{{ art_palavras }},"timeRequired":"PT{{ art_minutos }}M","isPartOf":{"@type":"Blog","@id":"https://miradesconto.com.br/blog/#blog","name":"MiraDesconto Editorial"},"author":{"@type":"{% if page.autor == 'MiraDesconto' %}Organization{% else %}Person{% endif %}","name":{{ page.autor | jsonify }}{% if page.autor == 'MiraDesconto' %},"url":"https://miradesconto.com.br/sobre.html"{% endif %}},"publisher":{"@type":"Organization","@id":"https://miradesconto.com.br/#organization","name":"MiraDesconto","url":"https://miradesconto.com.br/"}{% if page.data and page.data != '' %},"datePublished":{{ page.data | jsonify }},"dateModified":{{ art_atualizado | jsonify }}{% endif %}}</script>{% endif %}
+<link rel="stylesheet" href="/site-polish.css?v=20261110nav"><link rel="stylesheet" href="{{ '/idiomas.css' | relative_url }}"><link rel="stylesheet" href="{{ '/compra.css' | relative_url }}"><link rel="stylesheet" href="{{ '/' | relative_url }}analytics.css"><link rel="stylesheet" href="{{ '/blog/editorial-v2.css?v=20261216' | relative_url }}"></head><body class="mira-polished blog-article"><a class="skip" href="#texto">Pular para o conteúdo</a>
 <header class="site-header"><div class="wrap header-inner"><a class="logo" href="{{ '/' | relative_url }}">Mira<span>Desconto</span></a>{% include site-nav.html current="/blog/" %}<nav class="mira-languages" aria-label="Idioma / Language"><a href="{{ page.url | relative_url }}" lang="pt-BR" aria-current="page">PT</a><a href="{{ page.en_url | default: '/en/blog/' | relative_url }}" lang="en" aria-label="English buying guides">EN</a></nav></div></header>
-<main class="wrap article-page"><nav class="breadcrumbs" aria-label="Caminho de navegação"><a href="{{ '/blog/' | relative_url }}">Blog</a><span aria-hidden="true">/</span><span>{{ page.title | escape }}</span></nav>
-<article><header class="article-heading"><p class="eyebrow">MiraDesconto Editorial · {% if ready %}Artigo{% else %}Pauta editorial{% endif %}</p><h1>{{ page.title | escape }}</h1><p class="lead">{{ page.resumo | escape }}</p>{% if ready %}<p class="article-meta">Por {{ page.autor | escape }}{% if page.data and page.data != '' %} · Publicado em {{ page.data | date: '%d/%m/%Y' }}{% endif %}{% if page.atualizado and page.atualizado != '' %} · Atualizado em {{ page.atualizado | date: '%d/%m/%Y' }}{% endif %}</p>{% endif %}</header>
-{% if ready and page.status == 'publicado' %}<p class="article-meta"><a href="https://www.pinterest.com/pin/create/button/" data-pin-do="buttonBookmark" data-pin-custom="true" class="text-link">Salvar este guia no Pinterest ↗</a></p>{% endif %}
-{% if page.status == "arquivado" %}<aside class="notice"><p>Conteúdo arquivado: o MiraDesconto agora é focado em tecnologia. Este artigo foi preservado como referência anterior. <a href="{{ "/blog/" | relative_url }}">Explore os guias de tecnologia.</a></p></aside>{% endif %}
-{% assign radar_id = page.produtos | first %}{% if radar_id %}{% assign radar_insight = site.data.radar.byId[radar_id] %}{% endif %}
-{% if ready and radar_insight %}<aside class="article-radar"><p>Quer comparar com o preço observado anteriormente?</p><a href="{{ '/radar/' | relative_url }}">Consultar o Radar de preços →</a></aside>{% endif %}
-<div id="texto" class="article-body">{% if ready %}{{ content }}{% else %}<section class="draft-notice"><h2>Esta pauta ainda não virou artigo.</h2><p>O conteúdo está reservado para uma futura publicação. Ainda não há análise, teste ou recomendação de compra do MiraDesconto nesta página.</p><p>Enquanto isso, você pode conhecer os produtos relacionados no catálogo.</p></section>{% endif %}</div>
-{% comment %}Ofertas relacionadas: links cadastrados, sem preços ou avaliações inventadas. Apenas produtos com imagem e link de afiliado.{% endcomment %}
-{% if ready and page.status == 'publicado' and page.produtos.size > 0 %}
-{% capture product_cards %}
-{% for product_id in page.produtos limit:4 %}
-  {% assign editorial_product = site.data.editorial_products[product_id] %}
-  {% assign catalog_product = site.data.produtos[product_id] %}
-  {% assign linked_product = editorial_product | default: catalog_product %}
-  {% if linked_product and linked_product.affiliateUrl and linked_product.imageUrl %}
-  <div class="article-product" style="display:flex;gap:16px;align-items:center;margin:14px 0;padding:14px;border:1px solid #d9e1e8;border-radius:12px">
-    <img src="{{ linked_product.imageUrl | escape }}" loading="lazy" decoding="async" width="112" height="112" style="width:112px;height:112px;object-fit:contain" alt="{{ linked_product.name | escape }}">
-    <div><p style="margin:0 0 8px"><strong>{{ linked_product.name | escape }}</strong></p><a data-item-id="{{ product_id | escape }}" data-item-name="{{ linked_product.name | escape }}" data-link-location="article-related" data-destination-type="product" href="{{ linked_product.affiliateUrl | escape }}" rel="sponsored nofollow noopener noreferrer" target="_blank">Consultar preço e disponibilidade na loja →</a></div>
+<main class="wrap article-page art-page">
+<nav class="breadcrumbs art-breadcrumbs" aria-label="Caminho de navegação"><a href="{{ '/' | relative_url }}">Início</a><span aria-hidden="true">›</span><a href="{{ '/blog/' | relative_url }}">Guias e Reviews</a><span aria-hidden="true">›</span><a href="{{ secao_url | relative_url }}">{{ secao_nome }}</a></nav>
+<article class="art">
+<header class="art-hero{% unless art_capa %} art-hero--sem-capa{% endunless %}">
+  <div class="art-hero-text">
+    <p class="bh-tags"><span class="bh-tipo bh-tipo--{{ page.categoria | default: 'guias' }}">{% if ready %}{{ tipo_nome }}{% else %}Pauta editorial{% endif %}</span><span class="bh-tema">{{ tema_nome }}</span></p>
+    <h1>{{ page.title | escape }}</h1>
+    <p class="lead art-lead">{{ page.resumo | escape }}</p>
+    {% if ready %}<p class="art-meta"><span>Por <a href="{{ '/sobre.html' | relative_url }}">{{ page.autor | escape }}</a></span>{% if page.data and page.data != '' %}<span>Publicado em <time datetime="{{ page.data | date: '%Y-%m-%d' }}">{{ page.data | date: '%d/%m/%Y' }}</time></span>{% endif %}{% if page.atualizado and page.atualizado != '' and page.atualizado != page.data %}<span>Atualizado em <time datetime="{{ page.atualizado | date: '%Y-%m-%d' }}">{{ page.atualizado | date: '%d/%m/%Y' }}</time></span>{% endif %}<span>{{ art_minutos }} min de leitura</span></p>{% endif %}
+    {% if indexable %}<p class="art-share"><a href="https://www.pinterest.com/pin/create/button/" data-pin-do="buttonBookmark" data-pin-custom="true" class="text-link">Salvar no Pinterest ↗</a></p>{% endif %}
   </div>
+  {% if art_capa %}<figure class="art-cover editorial-card-media"><img src="{{ art_capa | relative_url | escape }}" alt="{{ page.title | escape }}" width="720" height="540" fetchpriority="high" decoding="async"></figure>{% endif %}
+</header>
+{% if page.status == "arquivado" %}<aside class="notice"><p>Conteúdo arquivado: o MiraDesconto agora é focado em tecnologia. Este artigo foi preservado como referência anterior. <a href="{{ "/blog/" | relative_url }}">Explore os guias de tecnologia.</a></p></aside>{% endif %}
+
+{% comment %}Índice gerado dos H2 com id criados pelo kramdown.{% endcomment %}
+{% assign toc_parts = content | split: '<h2 id="' %}
+{% capture toc_items %}{% for part in toc_parts offset: 1 %}{% assign toc_id = part | split: '"' | first %}{% assign toc_text = part | split: '</h2>' | first | remove_first: toc_id | remove_first: '">' | strip_html | strip %}{% if toc_id != '' and toc_text != '' %}<li><a href="#{{ toc_id }}">{{ toc_text }}</a></li>{% endif %}{% endfor %}{% endcapture %}
+{% assign toc_items = toc_items | strip %}
+{% assign toc_count = toc_parts.size | minus: 1 %}
+
+{% comment %}Produto principal: primeiro produto citado com link e foto cadastrados.{% endcomment %}
+{% assign side_product = nil %}
+{% for product_id in page.produtos %}{% assign candidate = site.data.editorial_products[product_id] | default: site.data.produtos[product_id] %}{% if candidate and candidate.affiliateUrl and candidate.imageUrl %}{% assign side_product = candidate %}{% assign side_product_id = product_id %}{% break %}{% endif %}{% endfor %}
+
+<div class="art-layout{% if ready and toc_count >= 2 %} art-layout--toc{% endif %}">
+  {% if ready and toc_count >= 2 %}
+  <aside class="art-aside" aria-label="Navegação do artigo">
+    <details class="art-toc" data-art-toc open>
+      <summary>Neste artigo</summary>
+      <ol>{{ toc_items }}</ol>
+    </details>
+    {% if indexable and side_product %}
+    <div class="art-side-product">
+      <p class="art-side-label">Produto citado</p>
+      <img src="{{ side_product.imageUrl | escape }}" alt="{{ side_product.name | escape }}" width="160" height="160" loading="lazy" decoding="async">
+      <p class="art-side-name">{{ side_product.name | escape | truncate: 70 }}</p>
+      <a class="art-side-cta" data-item-id="{{ side_product_id | escape }}" data-item-name="{{ side_product.name | escape }}" data-link-location="article-sidebar" data-destination-type="product" href="{{ side_product.affiliateUrl | escape }}" rel="sponsored nofollow noopener noreferrer" target="_blank">Ver preço na loja <span aria-hidden="true">↗</span></a>
+      <p class="art-side-note">Link de afiliado. Confira preço e frete na loja.</p>
+    </div>
+    {% endif %}
+  </aside>
   {% endif %}
-{% endfor %}
+
+  <div class="art-main">
+    {% assign radar_id = page.produtos | first %}{% if radar_id %}{% assign radar_insight = site.data.radar.byId[radar_id] %}{% endif %}
+    {% if ready and radar_insight %}<aside class="article-radar"><p>Quer comparar com o preço observado anteriormente?</p><a href="{{ '/radar/' | relative_url }}">Consultar o Radar de preços →</a></aside>{% endif %}
+    <div id="texto" class="article-body">{% if ready %}{{ content }}{% else %}<section class="draft-notice"><h2>Esta pauta ainda não virou artigo.</h2><p>O conteúdo está reservado para uma futura publicação. Ainda não há análise, teste ou recomendação de compra do MiraDesconto nesta página.</p><p>Enquanto isso, você pode conhecer os produtos relacionados no catálogo.</p></section>{% endif %}</div>
+
+    {% comment %}Ofertas relacionadas: links cadastrados, sem preços ou avaliações inventadas. Apenas produtos com imagem e link de afiliado.{% endcomment %}
+    {% if indexable and page.produtos.size > 0 %}
+    {% capture product_cards %}
+    {% for product_id in page.produtos limit:4 %}
+      {% assign editorial_product = site.data.editorial_products[product_id] %}
+      {% assign catalog_product = site.data.produtos[product_id] %}
+      {% assign linked_product = editorial_product | default: catalog_product %}
+      {% if linked_product and linked_product.affiliateUrl and linked_product.imageUrl %}
+      <div class="article-product art-product">
+        <img src="{{ linked_product.imageUrl | escape }}" loading="lazy" decoding="async" width="112" height="112" alt="{{ linked_product.name | escape }}">
+        <div><p class="art-product-name">{{ linked_product.name | escape }}</p><a class="art-product-cta" data-item-id="{{ product_id | escape }}" data-item-name="{{ linked_product.name | escape }}" data-link-location="article-related" data-destination-type="product" href="{{ linked_product.affiliateUrl | escape }}" rel="sponsored nofollow noopener noreferrer" target="_blank">Consultar preço e disponibilidade na loja <span aria-hidden="true">→</span></a></div>
+      </div>
+      {% endif %}
+    {% endfor %}
+    {% endcapture %}
+    {% assign card_markup = product_cards | strip %}
+    {% if card_markup != '' %}<section class="article-related-products art-products" aria-labelledby="produtos-citados"><h2 id="produtos-citados">Produtos citados: confira os anúncios</h2><p>Os links abaixo são de afiliados. Preço, vendedor, frete e estoque podem mudar; confirme tudo antes de comprar.</p>{{ card_markup }}</section>{% endif %}
+    {% endif %}
+
+    <aside class="notice article-disclosure"><p><strong>Transparência editorial:</strong> este artigo é informativo. Links de afiliado, inclusive os produtos relacionados abaixo do texto, podem gerar comissão em compras elegíveis. <a href="{{ '/transparencia.html' | relative_url }}">Entenda nossa política</a>.</p></aside>
+  </div>
+</div>
+</article>
+
+{% if ready %}
+{% comment %}Leia também: mesmo assunto primeiro, depois o mesmo tipo de conteúdo.{% endcomment %}
+{% assign pagina_tema = tema_slug %}
+{% assign relacionados = site.artigos | where: "status", "publicado" | sort: "data" | reverse %}
+{% assign rel_urls = '' %}{% assign rel_total = 0 %}
+{% capture rel_cards %}
+{% for entry in relacionados %}{% if rel_total < 3 and entry.url != page.url %}{% include blog-tema.html entry=entry %}{% if tema_slug == pagina_tema %}{% include blog-card.html entry=entry %}{% assign rel_urls = rel_urls | append: entry.url | append: '|' %}{% assign rel_total = rel_total | plus: 1 %}{% endif %}{% endif %}{% endfor %}
+{% for entry in relacionados %}{% if rel_total < 3 and entry.url != page.url and entry.categoria == page.categoria %}{% assign rel_chave = entry.url | append: '|' %}{% unless rel_urls contains rel_chave %}{% include blog-card.html entry=entry %}{% assign rel_urls = rel_urls | append: rel_chave %}{% assign rel_total = rel_total | plus: 1 %}{% endunless %}{% endif %}{% endfor %}
 {% endcapture %}
-{% assign card_markup = product_cards | strip %}
-{% if card_markup != '' %}<section class="article-related-products" aria-label="Produtos citados no artigo"><h2>Produtos citados: confira os anúncios</h2><p>Os links abaixo são de afiliados. Preço, vendedor, frete e estoque podem mudar; confirme tudo antes de comprar.</p>{{ card_markup }}</section>{% endif %}
+{% if rel_total > 0 %}<section class="art-related" aria-labelledby="leia-tambem"><h2 id="leia-tambem" class="bh-section-title">Leia também</h2><div class="bh-grid bh-grid--3">{{ rel_cards }}</div></section>{% endif %}
 {% endif %}
-<aside class="notice article-disclosure"><p><strong>Transparência editorial:</strong> este artigo é informativo. Links de afiliado, inclusive os produtos relacionados abaixo do texto, podem gerar comissão em compras elegíveis. <a href="{{ '/transparencia.html' | relative_url }}">Entenda nossa política</a>.</p></aside>
-<a class="text-link" href="{{ '/blog/' | relative_url }}">← Voltar ao blog</a></article></main>
-<footer><div class="wrap footer-inner"><a class="logo" href="{{ '/' | relative_url }}">Mira<span>Desconto</span></a><nav aria-label="Informações institucionais"><a href="{{ '/radar/' | relative_url }}">Radar</a><a href="{{ '/sobre.html' | relative_url }}">Sobre</a><a href="{{ '/transparencia.html' | relative_url }}">Transparência</a><a href="{{ '/privacidade.html' | relative_url }}">Privacidade</a></nav></div></footer><script src="/afiliados.js"></script><script src="{{ '/' | relative_url }}analytics-config.js"></script><script src="{{ '/' | relative_url }}analytics.js"></script>{% if ready and page.status == 'publicado' %}<script async defer src="https://assets.pinterest.com/js/pinit.js"></script>{% endif %}</body></html>
+<p class="art-back"><a class="text-link" href="{{ '/blog/' | relative_url }}">← Ver todos os guias e reviews</a></p>
+</main>
+<footer><div class="wrap footer-inner"><a class="logo" href="{{ '/' | relative_url }}">Mira<span>Desconto</span></a><nav aria-label="Informações institucionais"><a href="{{ '/radar/' | relative_url }}">Radar</a><a href="{{ '/sobre.html' | relative_url }}">Sobre</a><a href="{{ '/transparencia.html' | relative_url }}">Transparência</a><a href="{{ '/privacidade.html' | relative_url }}">Privacidade</a></nav></div></footer><script src="/afiliados.js"></script><script src="{{ '/blog/editorial-v2.js?v=20261216' | relative_url }}" defer></script><script src="{{ '/' | relative_url }}analytics-config.js"></script><script src="{{ '/' | relative_url }}analytics.js"></script>{% if indexable %}<script async defer src="https://assets.pinterest.com/js/pinit.js"></script>{% endif %}</body></html>

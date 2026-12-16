@@ -1,0 +1,10 @@
+[
+  {"slug": "games", "nome": "Games", "chaves": ["gta", "god-of-war", "nintendo", "ps4", "ps5", "xbox", "kit-gamer"]},
+  {"slug": "setup", "nome": "Setup e periféricos", "chaves": ["mouse", "attack-shark", "machenike", "teclado", "monitor", "setup", "hub-usb", "suporte-para-notebook", "impressora"]},
+  {"slug": "notebooks", "nome": "Notebooks", "chaves": ["notebook", "acer-aspire"]},
+  {"slug": "celulares", "nome": "Celulares e acessórios", "chaves": ["celular", "iphone", "galaxy-a17", "carregador", "power-bank", "smart-tag", "carplay"]},
+  {"slug": "audio", "nome": "Áudio", "chaves": ["fone", "jbl", "qcy", "buds", "kapbom", "caixa-de-som"]},
+  {"slug": "tv-casa-conectada", "nome": "TV, câmeras e rede", "chaves": ["tv", "projetor", "lg-43", "camera", "fechadura", "intelbras", "modem", "drone", "gravar-videos"]},
+  {"slug": "casa", "nome": "Casa e cozinha", "chaves": ["potes", "cafeteira", "mondial", "ventilador", "aspirador"]},
+  {"slug": "estilo-vida", "nome": "Moda, saúde e pets", "chaves": ["meias", "camisetas", "tenis", "creatina", "necessaire", "gatos"]}
+]

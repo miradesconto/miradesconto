@@ -32,7 +32,7 @@ for file in root.rglob('*.html'):
     assert '{{' not in text and '{%' not in text, f'Unrendered Liquid: {file}'
     pages[file.relative_to(root).as_posix()]=Page(text)
 sitemap=ElementTree.parse(root/'sitemap.xml')
-urls=[e.text for e in sitemap.findall('.//{*}loc')]
+urls=[e.text for e in sitemap.findall('./{http://www.sitemaps.org/schemas/sitemap/0.9}url/{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
 assert len(urls)==len(set(urls)), 'Sitemap contains duplicate URLs'
 source=Path(__file__).resolve().parents[1]
 for file in (source/'_compras').glob('*.md'):

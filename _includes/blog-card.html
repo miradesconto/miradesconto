@@ -1,0 +1,17 @@
+{%- comment -%}Card do hub editorial. include.entry; include.recente marca os itens já mostrados no destaque.{%- endcomment -%}
+{%- assign card = include.entry -%}
+{%- include blog-tema.html entry=card -%}
+{%- assign card_palavras = card.content | strip_html | number_of_words -%}
+{%- assign card_minutos = card_palavras | divided_by: 200 | plus: 1 -%}
+{%- assign card_data = card.atualizado | default: card.data -%}
+<article class="bh-card" data-tipo="{{ card.categoria | default: 'guias' }}" data-tema="{{ tema_slug }}"{% if include.recente %} data-recente{% endif %} data-busca="{{ card.title | escape }} {{ card.resumo | escape }} {{ tipo_nome }} {{ tema_nome }}">
+  <a class="editorial-card-media bh-card-media" href="{{ card.url | relative_url }}" tabindex="-1" aria-hidden="true">
+    {% include editorial-cover.html entry=card %}
+  </a>
+  <div class="bh-card-body">
+    <p class="bh-tags"><span class="bh-tipo bh-tipo--{{ card.categoria | default: 'guias' }}">{{ tipo_nome }}</span><span class="bh-tema">{{ tema_nome }}</span></p>
+    <h3><a href="{{ card.url | relative_url }}">{{ card.title | escape }}</a></h3>
+    <p class="bh-resumo">{{ card.resumo | escape }}</p>
+    <p class="bh-meta">{% if card_data and card_data != '' %}<time datetime="{{ card_data | date: '%Y-%m-%d' }}">{% if card.atualizado and card.atualizado != card.data %}Atualizado em {% endif %}{{ card_data | date: '%d/%m/%Y' }}</time> · {% endif %}{{ card_minutos }} min de leitura</p>
+  </div>
+</article>
