@@ -21,9 +21,11 @@
     document.head.append(script);
   }
 
-  function isAffiliate(href) {
+  function isAffiliate(href, sponsored = false) {
     try {
       const url = new URL(href, window.location.href);
+      if (url.protocol !== 'https:' || url.username || url.password || url.port) return false;
+      if (sponsored && ['shopee.com.br','www.shopee.com.br'].includes(url.hostname) && url.pathname !== '/') return true;
       if (window.MiraAffiliate?.platform(href)) return true;
       if (url.protocol === 'https:' && !url.username && !url.password && !url.port) {
         if (['amzn.to','a.co','s.shopee.com.br','shope.ee'].includes(url.hostname) && /^\/[A-Za-z0-9]+\/?$/.test(url.pathname)) return true;
@@ -38,10 +40,18 @@
     } catch { return false; }
   }
 
+  function affiliatePlatform(href) {
+    const host = new URL(href, window.location.href).hostname.toLowerCase();
+    if (['meli.la','mercadolivre.com.br','www.mercadolivre.com.br'].includes(host)) return 'mercadolivre';
+    if (['shopee.com.br','www.shopee.com.br','s.shopee.com.br','shope.ee'].includes(host)) return 'shopee';
+    if (['amazon.com.br','www.amazon.com.br','amzn.to','a.co'].includes(host)) return 'amazon';
+    return 'other';
+  }
+
   function track(event) {
     if (choice !== 'granted' || !started) return;
     const link = event.target?.closest?.('a[href]');
-    if (!link || !isAffiliate(link.href)) return;
+    if (!link || !isAffiliate(link.href, /(?:^|\s)sponsored(?:\s|$)/i.test(link.rel || ''))) return;
     const catalog = window.MIRA_DATA?.products || [];
     const matches = catalog.filter(p => p.affiliateUrl === link.href);
     const product = link.dataset.itemId ? catalog.find(p => p.id === link.dataset.itemId) : matches.length === 1 ? matches[0] : null;
@@ -52,6 +62,7 @@
       destination_type: link.dataset.destinationType || (matches.length > 1 ? 'affiliate_list' : 'product'),
       content_path: window.location.pathname,
       affiliate_host: new URL(link.href).hostname,
+      affiliate_platform: affiliatePlatform(link.href),
       item_name: String(link.dataset.itemName || product?.name || link.textContent || '').trim().slice(0,100),
     };
     if (link.dataset.itemId || product?.id) params.item_id = link.dataset.itemId || product.id;
