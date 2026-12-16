@@ -1,4 +1,4 @@
-name: Revisão visual de Pin MiraDesconto
+name: Revisão visual de Pin MiraDesconto — identidade geral
 on:
   push:
     branches: [main]
