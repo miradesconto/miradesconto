@@ -1,6 +1,6 @@
 # Fila de conteúdo — MiraDesconto → Pippit
 
-**Radar:** 2026-12-16T20:27:01+00:00
+**Radar:** 2026-12-16T22:37:28+00:00
 **Fila:** 14 vídeos · 2 por dia · 7 dias
 
 Prioridade: Radar real, histórico observado, variedade de categorias e artigo de destino. Não usa referência da loja como histórico.
@@ -13,7 +13,7 @@ Revise a fila de vídeos do MiraDesconto. Aponte apenas afirmações sem evidên
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 22,90 · média R$ 25,21 · mínimo R$ 20,99
-**Base:** 87 dias acompanhados · 845 observações
+**Base:** 87 dias acompanhados · 846 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/kit-para-gravar-videos-com-celular/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_736960-MLA108725614078_032026-AB.webp
 
@@ -48,7 +48,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 61,00 · média R$ 63,79 · mínimo R$ 58,37
-**Base:** 87 dias acompanhados · 858 observações
+**Base:** 87 dias acompanhados · 859 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_888868-MLB117019480199_092026-AB.webp
 
@@ -83,7 +83,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 149,99 · média R$ 154,27 · mínimo R$ 131,97
-**Base:** 72 dias acompanhados · 667 observações
+**Base:** 72 dias acompanhados · 668 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_681719-MLA99467991212_112025-AB.webp
 
@@ -118,7 +118,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 19,29 · média R$ 19,61 · mínimo R$ 18,81
-**Base:** 87 dias acompanhados · 858 observações
+**Base:** 87 dias acompanhados · 859 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/acessorios-ps4-ps5-switch-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_641341-MLB109378980820_042026-O-kit-4-botao-capa-analogico-protetora-compativel-controle-ps5.webp
 
@@ -152,8 +152,8 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 ## Dia 3 · Vídeo 1 — Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 1.799,00 · média R$ 1.809,77 · mínimo R$ 1.658,00
-**Base:** 72 dias acompanhados · 647 observações
+**Preço:** R$ 1.799,00 · média R$ 1.809,75 · mínimo R$ 1.658,00
+**Base:** 72 dias acompanhados · 648 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/qual-celular-comprar-2026/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_631624-MLA99926713059_112025-AB.webp
 
@@ -163,13 +163,13 @@ Antes de comprar Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram�
 
 **Roteiro**
 
-Antes de comprar Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…, olha o que o histórico mostra. Hoje ele aparece por R$ 1.799,00. No Radar, a média foi R$ 1.809,77 e o menor valor observado foi R$ 1.658,00, em 72 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…, olha o que o histórico mostra. Hoje ele aparece por R$ 1.799,00. No Radar, a média foi R$ 1.809,75 e o menor valor observado foi R$ 1.658,00, em 72 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…
 Hoje: R$ 1.799,00
-Média observada: R$ 1.809,77
+Média observada: R$ 1.809,75
 Menor observado: R$ 1.658,00
 Base: 72 dias acompanhados
 
@@ -180,7 +180,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_631624-MLA99926713059_112025-AB.webp. Hook 0-3s: Antes de comprar Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…, olha o que o histórico mostra. Mostre preço atual R$ 1.799,00, média R$ 1.809,77 e menor observado R$ 1.658,00. Narração: Antes de comprar Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…, olha o que o histórico mostra. Hoje ele aparece por R$ 1.799,00. No Radar, a média foi R$ 1.809,77 e o menor valor observado foi R$ 1.658,00, em 72 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_631624-MLA99926713059_112025-AB.webp. Hook 0-3s: Antes de comprar Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…, olha o que o histórico mostra. Mostre preço atual R$ 1.799,00, média R$ 1.809,75 e menor observado R$ 1.658,00. Narração: Antes de comprar Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…, olha o que o histórico mostra. Hoje ele aparece por R$ 1.799,00. No Radar, a média foi R$ 1.809,75 e o menor valor observado foi R$ 1.658,00, em 72 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -188,7 +188,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 30,97 · média R$ 31,43 · mínimo R$ 30,87
-**Base:** 87 dias acompanhados · 857 observações
+**Base:** 87 dias acompanhados · 858 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/carregador-usb-c-iphone-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_853083-MLB108107437166_032026-O-carregador-magnetico-fam-magsafe-usbc-15w-p-iphone-12-a-16.webp
 
@@ -223,7 +223,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 33,80 · média R$ 33,62 · mínimo R$ 28,40
-**Base:** 87 dias acompanhados · 850 observações
+**Base:** 87 dias acompanhados · 851 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/mouse-teclado-acessorios-setup/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_751055-MLA112428593866_062026-AB.webp
 
@@ -257,8 +257,8 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 ## Dia 4 · Vídeo 2 — Power Bank Carregador Magsafe 5000mh Magnético iPhone Induçã…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 51,24 · média R$ 50,84 · mínimo R$ 49,35
-**Base:** 87 dias acompanhados · 852 observações
+**Preço:** R$ 51,24 · média R$ 50,85 · mínimo R$ 49,35
+**Base:** 87 dias acompanhados · 853 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/carregador-usb-c-iphone-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_880374-MLB113794413087_062026-AB.webp
 
@@ -268,13 +268,13 @@ Antes de comprar Power Bank Carregador Magsafe 5000mh Magnético iPhone Induçã
 
 **Roteiro**
 
-Antes de comprar Power Bank Carregador Magsafe 5000mh Magnético iPhone Induçã…, olha o que o histórico mostra. Hoje ele aparece por R$ 51,24. No Radar, a média foi R$ 50,84 e o menor valor observado foi R$ 49,35, em 87 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Power Bank Carregador Magsafe 5000mh Magnético iPhone Induçã…, olha o que o histórico mostra. Hoje ele aparece por R$ 51,24. No Radar, a média foi R$ 50,85 e o menor valor observado foi R$ 49,35, em 87 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Power Bank Carregador Magsafe 5000mh Magnético iPhone Induçã…
 Hoje: R$ 51,24
-Média observada: R$ 50,84
+Média observada: R$ 50,85
 Menor observado: R$ 49,35
 Base: 87 dias acompanhados
 
@@ -285,7 +285,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Power Bank Carregador Magsafe 5000mh Magnético iPhone Induçã…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_880374-MLB113794413087_062026-AB.webp. Hook 0-3s: Antes de comprar Power Bank Carregador Magsafe 5000mh Magnético iPhone Induçã…, olha o que o histórico mostra. Mostre preço atual R$ 51,24, média R$ 50,84 e menor observado R$ 49,35. Narração: Antes de comprar Power Bank Carregador Magsafe 5000mh Magnético iPhone Induçã…, olha o que o histórico mostra. Hoje ele aparece por R$ 51,24. No Radar, a média foi R$ 50,84 e o menor valor observado foi R$ 49,35, em 87 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Power Bank Carregador Magsafe 5000mh Magnético iPhone Induçã…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_880374-MLB113794413087_062026-AB.webp. Hook 0-3s: Antes de comprar Power Bank Carregador Magsafe 5000mh Magnético iPhone Induçã…, olha o que o histórico mostra. Mostre preço atual R$ 51,24, média R$ 50,85 e menor observado R$ 49,35. Narração: Antes de comprar Power Bank Carregador Magsafe 5000mh Magnético iPhone Induçã…, olha o que o histórico mostra. Hoje ele aparece por R$ 51,24. No Radar, a média foi R$ 50,85 e o menor valor observado foi R$ 49,35, em 87 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -293,7 +293,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 73,99 · média R$ 72,29 · mínimo R$ 66,92
-**Base:** 87 dias acompanhados · 856 observações
+**Base:** 87 dias acompanhados · 857 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/modem-4g-ou-conversor-fibra/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_668420-MLB116950397541_082026-AB.webp
 
@@ -328,7 +328,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 19,00 · média R$ 18,90 · mínimo R$ 17,48
-**Base:** 87 dias acompanhados · 858 observações
+**Base:** 87 dias acompanhados · 859 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/acessorios-ps4-ps5-switch-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_890540-MLB92255675680_092025-O-kit-8-grip-protetor-analogico-compativel-ps3-ps4-ps5-xbox.webp
 
@@ -362,8 +362,8 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 ## Dia 6 · Vídeo 1 — Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD,…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 2.759,00 · média R$ 2.613,43 · mínimo R$ 2.449,00
-**Base:** 75 dias acompanhados · 622 observações
+**Preço:** R$ 2.759,00 · média R$ 2.613,66 · mínimo R$ 2.449,00
+**Base:** 75 dias acompanhados · 623 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/notebook-de-entrada-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_972674-MLA113064679728_072026-T.webp
 
@@ -373,13 +373,13 @@ Antes de comprar Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB 
 
 **Roteiro**
 
-Antes de comprar Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD,…, olha o que o histórico mostra. Hoje ele aparece por R$ 2.759,00. No Radar, a média foi R$ 2.613,43 e o menor valor observado foi R$ 2.449,00, em 75 dias acompanhados. O preço atual está 5,6% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD,…, olha o que o histórico mostra. Hoje ele aparece por R$ 2.759,00. No Radar, a média foi R$ 2.613,66 e o menor valor observado foi R$ 2.449,00, em 75 dias acompanhados. O preço atual está 5,6% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD,…
 Hoje: R$ 2.759,00
-Média observada: R$ 2.613,43
+Média observada: R$ 2.613,66
 Menor observado: R$ 2.449,00
 Base: 75 dias acompanhados
 
@@ -390,15 +390,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD,…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_972674-MLA113064679728_072026-T.webp. Hook 0-3s: Antes de comprar Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD,…, olha o que o histórico mostra. Mostre preço atual R$ 2.759,00, média R$ 2.613,43 e menor observado R$ 2.449,00. Narração: Antes de comprar Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD,…, olha o que o histórico mostra. Hoje ele aparece por R$ 2.759,00. No Radar, a média foi R$ 2.613,43 e o menor valor observado foi R$ 2.449,00, em 75 dias acompanhados. O preço atual está 5,6% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD,…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_972674-MLA113064679728_072026-T.webp. Hook 0-3s: Antes de comprar Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD,…, olha o que o histórico mostra. Mostre preço atual R$ 2.759,00, média R$ 2.613,66 e menor observado R$ 2.449,00. Narração: Antes de comprar Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD,…, olha o que o histórico mostra. Hoje ele aparece por R$ 2.759,00. No Radar, a média foi R$ 2.613,66 e o menor valor observado foi R$ 2.449,00, em 75 dias acompanhados. O preço atual está 5,6% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 6 · Vídeo 2 — Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 987,45 · média R$ 868,02 · mínimo R$ 782,10
-**Base:** 72 dias acompanhados · 482 observações
+**Preço:** R$ 987,45 · média R$ 868,27 · mínimo R$ 782,10
+**Base:** 72 dias acompanhados · 483 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/celulares-da-vitrine-armazenamento-e-perfil/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_793349-MLA91806774304_092025-AB.webp
 
@@ -408,32 +408,32 @@ Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E
 
 **Roteiro**
 
-Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra. Hoje ele aparece por R$ 987,45. No Radar, a média foi R$ 868,02 e o menor valor observado foi R$ 782,10, em 72 dias acompanhados. O preço atual está 13,8% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra. Hoje ele aparece por R$ 987,45. No Radar, a média foi R$ 868,27 e o menor valor observado foi R$ 782,10, em 72 dias acompanhados. O preço atual está 13,7% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…
 Hoje: R$ 987,45
-Média observada: R$ 868,02
+Média observada: R$ 868,27
 Menor observado: R$ 782,10
 Base: 72 dias acompanhados
 
-O preço atual está 13,8% acima da média observada.
+O preço atual está 13,7% acima da média observada.
 
 Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/celulares-da-vitrine-armazenamento-e-perfil/
 Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_793349-MLA91806774304_092025-AB.webp. Hook 0-3s: Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra. Mostre preço atual R$ 987,45, média R$ 868,02 e menor observado R$ 782,10. Narração: Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra. Hoje ele aparece por R$ 987,45. No Radar, a média foi R$ 868,02 e o menor valor observado foi R$ 782,10, em 72 dias acompanhados. O preço atual está 13,8% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_793349-MLA91806774304_092025-AB.webp. Hook 0-3s: Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra. Mostre preço atual R$ 987,45, média R$ 868,27 e menor observado R$ 782,10. Narração: Antes de comprar Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E…, olha o que o histórico mostra. Hoje ele aparece por R$ 987,45. No Radar, a média foi R$ 868,27 e o menor valor observado foi R$ 782,10, em 72 dias acompanhados. O preço atual está 13,7% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 7 · Vídeo 1 — Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 3.752,00 · média R$ 3.512,37 · mínimo R$ 3.127,00
-**Base:** 72 dias acompanhados · 242 observações
+**Preço:** R$ 3.752,00 · média R$ 3.513,35 · mínimo R$ 3.127,00
+**Base:** 72 dias acompanhados · 243 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/notebook-para-trabalho-configuracoes/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_722728-MLA110061030541_042026-T.webp
 
@@ -443,13 +443,13 @@ Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixe
 
 **Roteiro**
 
-Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black, olha o que o histórico mostra. Hoje ele aparece por R$ 3.752,00. No Radar, a média foi R$ 3.512,37 e o menor valor observado foi R$ 3.127,00, em 72 dias acompanhados. O preço atual está 6,8% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black, olha o que o histórico mostra. Hoje ele aparece por R$ 3.752,00. No Radar, a média foi R$ 3.513,35 e o menor valor observado foi R$ 3.127,00, em 72 dias acompanhados. O preço atual está 6,8% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black
 Hoje: R$ 3.752,00
-Média observada: R$ 3.512,37
+Média observada: R$ 3.513,35
 Menor observado: R$ 3.127,00
 Base: 72 dias acompanhados
 
@@ -460,15 +460,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_722728-MLA110061030541_042026-T.webp. Hook 0-3s: Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black, olha o que o histórico mostra. Mostre preço atual R$ 3.752,00, média R$ 3.512,37 e menor observado R$ 3.127,00. Narração: Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black, olha o que o histórico mostra. Hoje ele aparece por R$ 3.752,00. No Radar, a média foi R$ 3.512,37 e o menor valor observado foi R$ 3.127,00, em 72 dias acompanhados. O preço atual está 6,8% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_722728-MLA110061030541_042026-T.webp. Hook 0-3s: Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black, olha o que o histórico mostra. Mostre preço atual R$ 3.752,00, média R$ 3.513,35 e menor observado R$ 3.127,00. Narração: Antes de comprar Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black, olha o que o histórico mostra. Hoje ele aparece por R$ 3.752,00. No Radar, a média foi R$ 3.513,35 e o menor valor observado foi R$ 3.127,00, em 72 dias acompanhados. O preço atual está 6,8% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 7 · Vídeo 2 — Caneta 3d Impressora Profissional + Refil Filamento + Usb
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 129,90 · média R$ 68,63 · mínimo R$ 59,90
-**Base:** 80 dias acompanhados · 154 observações
+**Preço:** R$ 129,90 · média R$ 69,03 · mínimo R$ 59,90
+**Base:** 80 dias acompanhados · 155 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/impressora-termica-caneta-3d-ou-filamento/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_816284-MLB111134362535_052026-AB-caneta-3d-impressora-profissional-refil-filamento-usb.webp
 
@@ -478,23 +478,23 @@ Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha
 
 **Roteiro**
 
-Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra. Hoje ele aparece por R$ 129,90. No Radar, a média foi R$ 68,63 e o menor valor observado foi R$ 59,90, em 80 dias acompanhados. O preço atual está 89,3% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra. Hoje ele aparece por R$ 129,90. No Radar, a média foi R$ 69,03 e o menor valor observado foi R$ 59,90, em 80 dias acompanhados. O preço atual está 88,2% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Caneta 3d Impressora Profissional + Refil Filamento + Usb
 Hoje: R$ 129,90
-Média observada: R$ 68,63
+Média observada: R$ 69,03
 Menor observado: R$ 59,90
 Base: 80 dias acompanhados
 
-O preço atual está 89,3% acima da média observada.
+O preço atual está 88,2% acima da média observada.
 
 Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/impressora-termica-caneta-3d-ou-filamento/
 Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Caneta 3d Impressora Profissional + Refil Filamento + Usb. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_816284-MLB111134362535_052026-AB-caneta-3d-impressora-profissional-refil-filamento-usb.webp. Hook 0-3s: Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra. Mostre preço atual R$ 129,90, média R$ 68,63 e menor observado R$ 59,90. Narração: Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra. Hoje ele aparece por R$ 129,90. No Radar, a média foi R$ 68,63 e o menor valor observado foi R$ 59,90, em 80 dias acompanhados. O preço atual está 89,3% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Caneta 3d Impressora Profissional + Refil Filamento + Usb. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_816284-MLB111134362535_052026-AB-caneta-3d-impressora-profissional-refil-filamento-usb.webp. Hook 0-3s: Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra. Mostre preço atual R$ 129,90, média R$ 69,03 e menor observado R$ 59,90. Narração: Antes de comprar Caneta 3d Impressora Profissional + Refil Filamento + Usb, olha o que o histórico mostra. Hoje ele aparece por R$ 129,90. No Radar, a média foi R$ 69,03 e o menor valor observado foi R$ 59,90, em 80 dias acompanhados. O preço atual está 88,2% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
