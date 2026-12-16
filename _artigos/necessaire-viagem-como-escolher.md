@@ -28,7 +28,7 @@ Se você leva pincéis e pequenos acessórios, compartimentos separados podem fa
 
 O anúncio selecionado apresenta uma necessaire para maquiagem e viagem. Confira as fotos da variante escolhida, as medidas e o material informado pela loja. Se for transportar líquidos, use proteção adicional contra vazamentos.
 
-[Conferir anúncio na Shopee](https://s.shopee.com.br/6q36B0E2PM)
+<a href="https://s.shopee.com.br/6q36B0E2PM" rel="sponsored nofollow noopener">Conferir anúncio na Shopee</a>
 
 ## Antes de comprar
 
