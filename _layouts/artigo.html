@@ -35,7 +35,7 @@
   {% if linked_product and linked_product.affiliateUrl and linked_product.imageUrl %}
   <div class="article-product" style="display:flex;gap:16px;align-items:center;margin:14px 0;padding:14px;border:1px solid #d9e1e8;border-radius:12px">
     <img src="{{ linked_product.imageUrl | escape }}" loading="lazy" decoding="async" width="112" height="112" style="width:112px;height:112px;object-fit:contain" alt="{{ linked_product.name | escape }}">
-    <div><p style="margin:0 0 8px"><strong>{{ linked_product.name | escape }}</strong></p><a href="{{ linked_product.affiliateUrl | escape }}" rel="sponsored nofollow noopener noreferrer" target="_blank">Consultar preço e disponibilidade na loja →</a></div>
+    <div><p style="margin:0 0 8px"><strong>{{ linked_product.name | escape }}</strong></p><a data-item-id="{{ product_id | escape }}" data-item-name="{{ linked_product.name | escape }}" data-link-location="article-related" data-destination-type="product" href="{{ linked_product.affiliateUrl | escape }}" rel="sponsored nofollow noopener noreferrer" target="_blank">Consultar preço e disponibilidade na loja →</a></div>
   </div>
   {% endif %}
 {% endfor %}
