@@ -1,6 +1,7 @@
 ---
 custom_image: "/assets/ofertas/71c304219b31e98e196ceae0.webp"
-title: "Carregador USB-C para iPhone: compatibilidade antes da potência"
+title: "Carregador de 30 W no iPhone 15: pode usar?"
+description: "Veja se pode usar carregador de 30 W no iPhone 15 e quais cabos usar. Confira também quando o iPhone passou a ter USB-C."
 resumo: "O conector e a potência do anúncio não bastam: confira fonte, cabo, protocolo e condições de uso."
 categoria: "guias"
 produtos: ["MLB4171634813", "MLB6472092088", "MLB6618891208"]
@@ -12,6 +13,12 @@ atualizado: "2026-11-20"
 ordem: 4
 destaque: false
 ---
+
+Pode usar carregador USB-C de 30 W no iPhone 15, desde que a fonte e o cabo sejam compatíveis. A potência indicada na fonte é o máximo que ela pode fornecer nas condições especificadas, e o iPhone controla a energia que recebe.
+
+## A partir de qual iPhone o carregador é USB-C?
+
+A linha iPhone 15 passou a usar USB-C no conector do telefone. A linha iPhone 14 usa Lightning. Uma fonte USB-C pode carregar um iPhone com Lightning usando um cabo USB-C para Lightning compatível.
 
 ## Exemplo prático: iPhone com USB-C não dispensa conferência
 
@@ -54,6 +61,8 @@ Para um aparelho compacto com conector direto, compare também [o power bank USB
 
 Se falta um carregador confiável para uso diário, resolveria a fonte e o cabo antes de acrescentar acessórios magnéticos. Depois escolheria a base ou power bank pela rotina, não pela maior quantidade de watts na embalagem.
 
-### Fonte e método
+### Fontes e método
+
+[Apple: carregamento rápido do iPhone](https://support.apple.com/pt-br/102574), consultada em 16/12/2026.
 
 [Apple: carregar por USB-C](https://support.apple.com/pt-br/105099), consultada em 12/10/2026. Características dos acessórios são informações do catálogo; não fizemos ensaios elétricos nem atestamos certificação.
