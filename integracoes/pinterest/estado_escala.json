@@ -164,6 +164,21 @@
       "link": "https://s.shopee.com.br/4LLjFjeOwv",
       "sha256": "5595c9977b8d341b3cf6d8e3d38a79bcca65389ae5a82e90c37844a3c994ea5f",
       "at": "2026-12-15T09:43:38.450185+00:00"
+    },
+    "58212490237": {
+      "status": "reprovado",
+      "link": "https://s.shopee.com.br/5AuqFJjEG7",
+      "motivos": [
+        "texto cortado, sobreposto ou ilegível",
+        "qualquer preço, desconto, porcentagem ou promessa de frete escrita na arte"
+      ],
+      "at": "2026-12-16T05:42:21.050720+00:00"
+    },
+    "43050661409": {
+      "status": "uncertain",
+      "link": "https://s.shopee.com.br/gSQszSRYM",
+      "sha256": "ce4820062f4e26e0b8230ea28b88a937dddd5f13e99043ce12380d0eb6fc4f76",
+      "at": "2026-12-16T05:42:21.050720+00:00"
     }
   }
 }
