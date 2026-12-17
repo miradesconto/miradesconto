@@ -41,5 +41,7 @@ layout: null
 {% for entry in site.artigos %}{% assign words = entry.content | markdownify | strip_html | strip %}{% if entry.status == 'publicado' and words != '' %}<url><loc>{{ entry.url | absolute_url | xml_escape }}</loc>{% if entry.atualizado and entry.atualizado != '' %}<lastmod>{{ entry.atualizado | date: "%Y-%m-%d" }}</lastmod>{% elsif entry.data and entry.data != '' %}<lastmod>{{ entry.data | date: "%Y-%m-%d" }}</lastmod>{% endif %}</url>{% endif %}{% endfor %}
 {% for entry in site.compras %}<url><loc>{{ entry.url | absolute_url | xml_escape }}</loc></url>{% endfor %}
   <url><loc>https://miradesconto.com.br/black-friday/</loc><changefreq>daily</changefreq></url>
+  <url><loc>https://miradesconto.com.br/listas/</loc><changefreq>daily</changefreq></url>
+{% for entry in site.listas %}{% assign l = site.data.listas_site[entry.lista_id] %}{% unless l.thin %}<url><loc>{{ entry.url | absolute_url | xml_escape }}</loc></url>{% endunless %}{% endfor %}
 {% for entry in site.ofertas %}<url><loc>{{ entry.url | absolute_url | xml_escape }}</loc></url>{% endfor %}
 </urlset>
