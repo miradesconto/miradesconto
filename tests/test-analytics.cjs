@@ -39,6 +39,18 @@ assert.equal(event[2].link_location, 'hero');
 assert.equal(event[2].item_price, 89.9);
 assert.equal(JSON.stringify(event).includes('https://meli.la/abc'), false);
 console.log('GA4: consentimento, carregamento e clique de afiliado OK');
+{
+  const last = () => accepted.window.dataLayer.at(-1)[2];
+  const click = link => accepted.listeners.click[0]({target:{closest:()=>link}});
+  click({href:'https://s.shopee.com.br/abc123',rel:'sponsored',textContent:'Ver na Shopee',dataset:{itemId:'SHOPEE-1',itemCategory:'Pets',itemPrice:'10.90',linkLocation:'guia',destinationType:'product'},closest:()=>null});
+  assert.equal(last().affiliate_platform,'shopee');
+  assert.equal(last().item_price,10.9);
+  assert.equal(last().item_category,'Pets');
+  assert.equal(last().link_location,'guia');
+  click({href:'https://link.amazon/B0jatgSKF',rel:'sponsored',textContent:'PS5',dataset:{},closest:()=>null});
+  assert.equal(last().affiliate_platform,'amazon','link curto da Amazon precisa ser medido');
+  assert.equal(last().item_price,undefined,'sem preço na tela, sem preço no evento');
+}
 const direct = {href:'https://www.mercadolivre.com.br/notebook/p/MLB123#source=affiliate-profile&matt_tool_id=29904275&wid=MLB456',textContent:'Ver produto',dataset:{itemId:'MLB456',destinationType:'product'},closest:()=>null};
 accepted.listeners.click[0]({target:{closest:()=>direct}});
 assert.equal(accepted.window.dataLayer.at(-1)[2].item_id,'MLB456');

@@ -1,0 +1,52 @@
+name: Shopee — preços e ranking comercial
+on:
+  schedule:
+    - cron: '50 11,23 * * *'   # 8h50 e 20h50 em Brasília, depois da coleta diária
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/shopee-ranking.yml'
+      - 'integracoes/shopee/ranking.py'
+permissions:
+  contents: read
+concurrency:
+  group: shopee-ranking
+  cancel-in-progress: false
+jobs:
+  ranking:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Testar o cálculo sem rede
+        run: python3 -m unittest discover -s tests -p 'test_shopee_ranking.py'
+      - name: Consultar preço, avaliação, vendas, comissão e conversão
+        env:
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_APP_SECRET: ${{ secrets.SHOPEE_APP_SECRET }}
+        run: python3 integracoes/shopee/ranking.py --coletar "$RUNNER_TEMP/ranking.json"
+      - name: Aplicar sobre a versão mais recente e publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for tentativa in 1 2 3; do
+            git fetch origin main && git reset --hard origin/main
+            python3 integracoes/shopee/ranking.py --aplicar "$RUNNER_TEMP/ranking.json"
+            git add _data/shopee_gamer_publicados.json _data/shopee_ranking.json
+            git diff --cached --quiet && exit 0
+            git commit -m 'Atualiza preços e ranking comercial da Shopee'
+            if git push origin HEAD:main; then
+              gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+              exit 0
+            fi
+            sleep 5
+          done
+          exit 1

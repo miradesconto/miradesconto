@@ -1,9 +1,10 @@
 {% if site.data.shopee_gamer_publicados.size > 0 %}
-<aside class="mira-shop-entry{% if include.wrap %} wrap{% endif %}" aria-label="Seleção de ofertas da Shopee">
+<aside class="mira-shop-entry{% if include.wrap %} wrap{% endif %}" aria-label="Achadinhos da Shopee por categoria">
   <div>
     <strong>Achadinhos da Shopee</strong>
-    <p>{{ include.note | default: 'Explore ofertas de casa, moda, pets e tecnologia por categoria.' | escape }}</p>
+    <p>{{ include.note | default: 'Vá direto à categoria que interessa.' | escape }}</p>
+    <p class="mira-shop-entry-links">{% for dep in site.data.shopee_categorias limit: 5 %}<a href="{{ '/achadinhos-shopee/' | relative_url }}#{{ dep.slug }}">{{ dep.nome }}</a>{% endfor %}</p>
   </div>
-  <a href="{{ '/shopee-gamer/' | relative_url }}">Ver seleção Shopee →</a>
+  <a href="{{ '/achadinhos-shopee/' | relative_url }}">Ver todos os achadinhos →</a>
 </aside>
 {% endif %}
