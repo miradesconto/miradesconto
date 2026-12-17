@@ -1,25 +1,27 @@
 {
-  "generatedAt": "2026-12-17T14:40:35+00:00",
+  "generatedAt": "2026-12-17T16:03:27+00:00",
   "source": "api.mercadolibre.com",
   "capabilities": {
     "items": {
-      "ok": 0,
-      "failed": 1,
       "status": "bloqueado",
       "http": 403,
       "reason": "permission_or_policy_restriction",
-      "lastAttemptAt": "2026-12-17T14:40:35+00:00"
+      "lastAttemptAt": "2026-12-17T14:40:35+00:00",
+      "nextRetryAt": "2026-12-18T14:40:35+00:00",
+      "cached": true
     },
     "trends": {
-      "status": "cache",
-      "checkedAt": "2026-12-17T09:42:10+00:00"
+      "ok": 0,
+      "failed": 1,
+      "status": "requer intervenção",
+      "reason": "oauth_renewal_required"
     }
   },
   "pricesConfirmed": 0,
   "itemsChecked": 0,
   "candidates": [],
-  "status": "atenção",
-  "trendsFound": 4,
-  "catalogTrendMatches": 1,
+  "status": "requer intervenção",
+  "trendsFound": 0,
+  "catalogTrendMatches": 0,
   "calls": 1
 }
