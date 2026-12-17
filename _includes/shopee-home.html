@@ -19,10 +19,11 @@
         <span class="shopee-home-category">{{ item.keyword | escape }}</span>
         <h3>{{ item.title | escape }}</h3>
         {% assign checked_seconds = item.checked_at | date: '%s' | plus: 0 %}
+                {% assign checked_local_date = checked_seconds | minus: 10800 %}
         {% assign price_age = site.time | date: '%s' | minus: checked_seconds %}
         {% if price_age >= 0 and price_age < 129600 and item.price_min_brl %}
         <strong class="shopee-home-price">R$ {{ item.price_min_brl | replace: '.', ',' }}</strong>
-        <small>Preço observado em {{ item.checked_at | date: '%d/%m/%Y' }}; pode mudar.</small>
+        <small>Preço observado em {{ checked_local_date | date: "%d/%m/%Y" }}; pode mudar.</small>
         {% else %}
         <span class="shopee-home-price-unverified">Consultar preço na Shopee</span>
         {% endif %}
