@@ -311,8 +311,11 @@ def refresh_shopee_setup(session):
     if not selected:
         return False
     # Preserva o catálogo editorial e as categorias que falharam nesta coleta.
+    # Produto citado em guia nunca sai: o texto do guia depende do cartão dele.
+    fixed = guide_item_ids()
     selected.extend(row for row in old if row["item_id"] not in seen
-                    and not (row.get("sales") and row["keyword"] in refreshed))
+                    and (str(row["item_id"]) in fixed
+                         or not (row.get("sales") and row["keyword"] in refreshed)))
     content = json.dumps(selected, ensure_ascii=False, indent=2) + "\n"
     return commit_github(SHOPEE_PUBLISHED, content)
 
@@ -454,6 +457,13 @@ def merge_items(shopee, ml, old, *, shopee_ok, ml_ok, limit=36):
                 row = group[i]
                 unique.setdefault(row["loja"] + ":" + row["link_afiliado"], row)
     return list(unique.values())[:limit]
+
+
+def guide_item_ids(folder=ROOT / "_artigos"):
+    """IDs dos produtos da Shopee citados nos guias (include achado-shopee.html id="...")."""
+    pattern = re.compile(r'achado-shopee\.html\s+id=["\'](\d+)["\']')
+    return {item for path in sorted(folder.glob("*.md"))
+            for item in pattern.findall(path.read_text(encoding="utf-8"))}
 
 
 def commit_github(path, content):
