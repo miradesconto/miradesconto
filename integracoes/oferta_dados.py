@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import json
 import re
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 HISTORY_DAYS = 90
@@ -32,6 +32,18 @@ def short_name(name: str, limit: int = 70) -> str:
 
 def _parse(stamp: str) -> datetime:
     return datetime.fromisoformat(str(stamp).replace('Z', '+00:00'))
+
+
+BRASILIA = timezone(timedelta(hours=-3))  # sem horário de verão desde 2019
+
+
+def checked_text(stamp: str) -> str:
+    local = _parse(stamp).astimezone(BRASILIA)
+    return local.strftime('%d/%m/%Y às %Hh%M')
+
+
+def valid_until(stamp: str) -> str:
+    return (_parse(stamp).astimezone(BRASILIA) + timedelta(days=1)).date().isoformat()
 
 
 def history_summary(observations: list[dict]) -> dict | None:

@@ -58,6 +58,8 @@ def enrich_offers(mapping,root):
         item['priceVerified']=bool(verified)
         if verified:
             item['priceCheckedAt']=checked
+            item['priceCheckedText']=oferta_dados.checked_text(checked)
+            item['priceValidUntil']=oferta_dados.valid_until(checked)
             item['priceText']=oferta_dados.brl(item['price'])
             if isinstance(item.get('oldPrice'),(int,float)) and item['oldPrice']>item['price']:
                 item['oldPriceText']=oferta_dados.brl(item['oldPrice'])

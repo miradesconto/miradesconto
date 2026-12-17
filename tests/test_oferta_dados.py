@@ -7,7 +7,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'integracoes'))
-from oferta_dados import availability, brl, history_summary, paused_pins, related_ids, short_name
+from oferta_dados import availability, brl, checked_text, valid_until, history_summary, paused_pins, related_ids, short_name
 
 
 def obs(day, price, hour=12):
@@ -19,6 +19,11 @@ class OfertaDadosTests(unittest.TestCase):
     def test_brl(self):
         self.assertEqual(brl(589.9), 'R$ 589,90')
         self.assertEqual(brl(3752), 'R$ 3.752,00')
+
+    def test_checked_text_in_brasilia(self):
+        self.assertEqual(checked_text('2026-12-16T22:37:28+00:00'), '16/12/2026 às 19h37')
+        self.assertEqual(checked_text('2026-12-17T01:05:00+00:00'), '16/12/2026 às 22h05')
+        self.assertEqual(valid_until('2026-12-16T22:37:28+00:00'), '2026-12-17')
 
     def test_short_name(self):
         self.assertEqual(short_name('Apple iPhone 15 (128 GB) - Azul - Distribuidor Autorizado'),
