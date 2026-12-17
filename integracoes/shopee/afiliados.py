@@ -348,6 +348,9 @@ def collect(api, args):
     full_feeds = [f for f in feed_entries if f.get("datafeedId") and f.get("feedMode") == "FULL"]
     feed_results = {}
     known_ids = {str(item_id) for _, item_id, _ in rows}
+    published_file = ROOT / "_data/shopee_gamer_publicados.json"
+    if published_file.is_file():
+        known_ids.update(str(row["item_id"]) for row in json.loads(published_file.read_text(encoding="utf-8")))
     if full_feeds:
         total_rows = 0
         has_more = False
