@@ -14,7 +14,7 @@ from afiliados import ApiError, Shopee, brl, quoted, short_link, tokens
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "_data/shopee_gamer_publicados.json"
 PHOTOS = ROOT / "_data/shopee_fotos_locais.json"
-MAX_NEW = 12
+MAX_NEW = 60
 IMAGE_HOSTS = {"cf.shopee.com.br", "down-br.img.susercontent.com", "sg-live-01.slatic.net"}
 
 
