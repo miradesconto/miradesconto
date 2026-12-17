@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "id": "MLB4195554165",
+    "file": "docs/pinterest-destinos.json",
+    "url": "https://miradesconto.com.br/oferta/mlb4195554165/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=oferta&utm_content=mlb4195554165",
+    "name": "Apple Car Play Adaptador Usb Sem Fio iPhone Plug Play",
+    "status": "paused"
+  },
+  {
+    "id": "MLB5174506341",
+    "file": "docs/pinterest-destinos.json",
+    "url": "https://miradesconto.com.br/oferta/mlb5174506341/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=oferta&utm_content=mlb5174506341",
+    "name": "Fone Qcy T13 Anc 2 Bluetooth 5.3 Conexão Multiponto Cor Azul",
+    "status": "paused"
+  },
+  {
+    "id": "MLB5209104787",
+    "file": "docs/pinterest-destinos.json",
+    "url": "https://miradesconto.com.br/oferta/mlb5209104787/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=oferta&utm_content=mlb5209104787",
+    "name": "Fechadura Digital Biometrica Touch Id Senha Tag Inteligente Preta",
+    "status": "paused"
+  },
+  {
+    "id": "MLB5209104787",
+    "file": "integracoes/pinterest/cinco_corrigidos.json",
+    "url": "https://meli.la/1HoTph8",
+    "name": "Fechadura Digital Biometrica Touch Id Senha Tag Inteligente Preta",
+    "status": "paused"
+  },
+  {
+    "id": "MLB5209104787",
+    "file": "integracoes/pinterest/fila_aprovada.json",
+    "url": "https://meli.la/1HoTph8",
+    "name": "Fechadura Digital Biometrica Touch Id Senha Tag Inteligente Preta",
+    "status": "paused"
+  },
+  {
+    "id": "MLB6926131276",
+    "file": "docs/pinterest-destinos.json",
+    "url": "https://miradesconto.com.br/oferta/mlb6926131276/?utm_source=pinterest&utm_medium=organic_social&utm_campaign=oferta&utm_content=mlb6926131276",
+    "name": "Projetor Bettdow Ac1094 450ansi Com Netflix Wifi Bluetooth Branco 127/220v",
+    "status": "paused"
+  }
+]
