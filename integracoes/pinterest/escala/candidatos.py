@@ -15,6 +15,13 @@ ROTULOS = {
     "Periféricos": ("mousepad gamer", "apoio de pulso", "mouse gamer sem fio", "teclado mecanico switch red",
                     "headset gamer", "microfone usb", "hub usb", "leitor cartao usb", "kit limpeza teclado",
                     "power bank usb c"),
+    "Cozinha": ("organizador de cozinha", "potes hermeticos", "utensilios silicone", "garrafa termica"),
+    "Casa": ("organizador guarda roupa", "escova limpeza"),
+    "Pets": ("comedouro pet", "brinquedo pet"),
+    "Moda": ("bolsa feminina", "acessorios cabelo"),
+    "Viagem": ("necessaire viagem", "organizador viagem"),
+    "Papelaria": ("material escolar",),
+    "Para o carro": ("acessorios carro",),
     "Games": ("controle dualsense", "controle xbox series", "console playstation 5", "console xbox series"),
 }
 # Termos comerciais nunca vão para a arte nem para o título do pin (preço muda; o pin dura meses).

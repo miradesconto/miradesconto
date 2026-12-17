@@ -1,96 +1,12 @@
 ---
 layout: null
 permalink: /shopee-gamer/
+sitemap: false
 ---
-{% assign items = site.data.shopee_gamer_publicados %}
-{% assign keywords = "organizador de cabos|suporte headset|suporte celular mesa|suporte notebook|mousepad gamer|apoio de pulso|kit limpeza teclado|hub usb|leitor cartao usb|luminaria monitor|fita led usb|boneco gamer|prateleira decorativa|nicho parede|painel perfurado organizador|suporte para monitor|microfone usb|mouse gamer sem fio|headset gamer|teclado mecanico switch red|cadeira gamer|monitor gamer 144hz|placa de video rtx|ssd nvme 1tb|mesa gamer|power bank usb c|console playstation 5|console xbox series|controle dualsense|controle xbox series|organizador de cozinha|potes hermeticos|utensilios silicone|organizador guarda roupa|bolsa feminina|necessaire viagem|acessorios cabelo|escova limpeza|brinquedo pet|comedouro pet|garrafa termica|material escolar|organizador viagem|acessorios carro" | split: "|" %}
-{% assign labels = "Organizadores de cabos|Suportes para headset|Suportes para celular|Suportes para notebook|Mousepads|Apoios de pulso|Limpeza de eletrônicos|Hubs USB|Leitores de cartão|Luminárias para o setup|Fitas LED USB|Bonecos e miniaturas gamer|Prateleiras|Nichos de parede|Painéis organizadores|Suportes para monitor|Microfones USB|Mouses sem fio|Headsets gamer|Teclados mecânicos switch red|Cadeiras gamer|Monitores gamer 144 Hz|Placas de vídeo RTX|SSDs NVMe 1 TB|Mesas gamer|Carregadores portáteis|PlayStation 5|Xbox Series X e S|Controles DualSense para PS5|Controles para Xbox Series|Organização de cozinha|Potes herméticos|Utensílios de silicone|Organização de roupas|Bolsas femininas|Necessaires|Acessórios de cabelo|Escovas de limpeza|Brinquedos para pets|Comedouros|Garrafas térmicas|Papelaria|Organização de viagem|Acessórios automotivos" | split: "|" %}
 <!doctype html>
-<html lang="pt-BR">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Achadinhos da Shopee: casa, moda, pets e tecnologia | MiraDesconto</title>
-  <meta name="description" content="Ofertas de casa, cozinha, moda, pets, organização e tecnologia, com preços observados e links de afiliado Shopee.">
-  <link rel="canonical" href="{{ page.url | absolute_url }}">
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <link rel="stylesheet" href="/blog/blog.css?v=20261013audit">
-  <link rel="stylesheet" href="/radar.css?v=20261006">
-  <link rel="stylesheet" href="/analytics.css">
-<link rel="stylesheet" href="/site-polish.css?v=20261110nav"></head>
-<body class="mira-polished">
-<a class="skip" href="#conteudo">Pular para o conteúdo</a>
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="logo" href="/">Mira<span>Desconto</span></a>
-    {% include site-nav.html current="/shopee-gamer/" %}
-  </div>
-</header>
-<main id="conteudo">
-  <section class="radar-hero">
-    <div class="wrap radar-hero-inner">
-      <p class="eyebrow">Seleção MiraDesconto</p>
-      <h1>Achadinhos da Shopee: casa, moda, pets e tecnologia</h1>
-      <p class="radar-lead">{% if items.size > 0 %}{{ items.size }} anúncios conferidos. Confirme o preço, a variante, o frete e a disponibilidade na loja.{% else %}Estamos atualizando a seleção. <a href="/catalogo/">Explore o catálogo de ofertas</a> enquanto isso.{% endif %}</p>
-      <p>Procurando um console para GTA VI? Compare PlayStation 5 e Xbox Series X e S no <a href="/blog/gta-6-qual-console-comprar/">guia de consoles para GTA VI</a>.</p>
-      <p>Publicidade. A página contém links de afiliado. O MiraDesconto pode receber comissão por compras atribuídas a esses links.</p>
-    </div>
-  </section>
-  {% if items.size > 0 %}
-  <nav class="wrap shopee-category-nav" aria-label="Categorias de ofertas">
-    <ul>
-      {% for keyword in keywords %}
-        {% assign group = items | where: "keyword", keyword %}
-        {% if group.size > 0 %}
-          <li><a href="#{{ keyword | slugify }}">{{ labels[forloop.index0] }} ({{ group.size }})</a></li>
-        {% endif %}
-      {% endfor %}
-    </ul>
-  </nav>
-  {% endif %}
-  {% for keyword in keywords %}
-    {% assign group = items | where: "keyword", keyword %}
-    {% if group.size > 0 %}
-      <section class="wrap radar-content" aria-labelledby="{{ keyword | slugify }}">
-        <header class="radar-section-head">
-          <h2 id="{{ keyword | slugify }}">{{ labels[forloop.index0] }}</h2>
-        </header>
-        <div class="radar-grid">
-          {% for item in group %}
-            <article class="radar-card" data-shopee-item="{{ item.item_id | escape }}">
-              {% assign local_photo = site.data.shopee_fotos_locais[item.item_id] %}
-              {% assign photo = local_photo | default: item.image_url %}
-              {% if photo %}
-                <div class="radar-card-image"><img src="{{ photo | escape }}" alt="" loading="lazy" decoding="async" width="420" height="300"></div>
-              {% endif %}
-              <div class="radar-card-body">
-                <h3>{{ item.title | escape }}</h3>
-                {% if item.sales %}<p class="radar-evidence">{{ item.sales }} vendas informadas pela Shopee na coleta.</p>{% endif %}
-                {% if item.merchant %}<p class="radar-evidence">Loja {{ item.merchant | escape }}</p>{% endif %}
-                {% assign checked_seconds = item.checked_at | date: "%s" | plus: 0 %}
-                {% assign price_age = site.time | date: "%s" | minus: checked_seconds %}
-                {% if price_age >= 0 and price_age < 129600 %}
-                <p class="radar-evidence">Preço observado em <time datetime="{{ item.checked_at | escape }}">{{ item.checked_at | date: "%d/%m/%Y" }}</time></p>
-                <p class="radar-price">R$ {{ item.price_min_brl | replace: ".", "," }}{% if item.price_min_brl != item.price_max_brl %} a R$ {{ item.price_max_brl | replace: ".", "," }}{% endif %}</p>
-                {% else %}<p class="radar-evidence">Consulte o preço na Shopee.</p>{% endif %}
-                <div class="radar-actions">
-                  <a class="radar-primary" href="{{ item.affiliate_url | escape }}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-item-id="{{ item.item_id | escape }}" data-item-name="{{ item.title | escape }}" data-link-location="shopee-gamer">Ver na Shopee <span aria-hidden="true">↗</span></a>
-                </div>
-              </div>
-            </article>
-          {% endfor %}
-        </div>
-      </section>
-    {% endif %}
-  {% endfor %}
-</main>
-<footer>
-  <div class="wrap footer-inner">
-    <div><a class="logo" href="/">Mira<span>Desconto</span></a><p>Informação para escolher melhor.</p></div>
-    <nav aria-label="Informações institucionais"><a href="/sobre.html">Sobre</a><a href="/transparencia.html">Transparência</a><a href="/privacidade.html">Privacidade</a></nav>
-  </div>
-</footer>
-<script src="/blog/blog.js?v=20261013audit" defer></script>
-<script src="/analytics-config.js"></script><script src="/analytics.js?v=20261216affiliates2"></script>
-</body>
-</html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Achadinhos da Shopee mudou de endereço | MiraDesconto</title>
+<link rel="canonical" href="{{ '/achadinhos-shopee/' | absolute_url }}">
+<script>location.replace('/achadinhos-shopee/' + location.search + location.hash);</script>
+<meta http-equiv="refresh" content="0; url=/achadinhos-shopee/">
+</head><body><p>Esta página mudou para <a href="/achadinhos-shopee/">Achadinhos da Shopee</a>.</p></body></html>

@@ -1,0 +1,25 @@
+name: Atualizar vitrine publicada
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'achadinhos-shopee/index.html'
+      - '_includes/shopee-home.html'
+      - '_data/shopee_gamer_publicados.json'
+      - '_data/shopee_fotos_locais.json'
+      - '_data/shopee_categorias.json'
+      - '.github/workflows/atualizar-vitrine.yml'
+permissions:
+  pages: write
+  contents: read
+concurrency:
+  group: atualizar-vitrine
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Solicitar build do GitHub Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent

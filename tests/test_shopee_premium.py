@@ -18,17 +18,24 @@ class ShopeePremiumTest(unittest.TestCase):
                 self.assertTrue(any(p.get("keyword") == keyword for p in data))
 
     def test_dedicated_page_uses_api_data_and_cached_images(self):
-        page = (ROOT / "shopee-gamer/index.html").read_text()
+        page = (ROOT / "achadinhos-shopee/index.html").read_text() + (ROOT / "_includes/achado-card.html").read_text()
         for term in ("site.data.shopee_gamer_publicados", "site.data.shopee_fotos_locais",
                      "item.affiliate_url", "sponsored nofollow noopener noreferrer",
-                     "Consulte o preço na Shopee"):
+                     "Consulte o preço na Shopee", "ranking.ordem"):
             with self.subTest(term=term):
                 self.assertIn(term, page)
+
+    def test_old_url_redirects_and_keeps_anchor(self):
+        old = (ROOT / "shopee-gamer/index.html").read_text()
+        self.assertIn('url=/achadinhos-shopee/', old)
+        self.assertIn("location.hash", old)
+        self.assertNotIn("noindex", old)
+        self.assertNotIn("/shopee-gamer/", (ROOT / "sitemap.xml").read_text())
 
     def test_commercial_pages_link_to_selection_without_extra_grids(self):
         entry = (ROOT / "_includes/shopee-entry.html").read_text()
         self.assertIn("site.data.shopee_gamer_publicados.size > 0", entry)
-        self.assertIn("/shopee-gamer/", entry)
+        self.assertIn("/achadinhos-shopee/", entry)
         for name in ("index.html", "catalogo/index.html", "black-friday/index.html", "radar/index.html"):
             with self.subTest(name=name):
                 page = (ROOT / name).read_text()

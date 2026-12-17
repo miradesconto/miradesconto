@@ -62,7 +62,7 @@ Também confirme se o notebook aceita carregamento pela porta escolhida. Para m�
 
 Se você precisa somente copiar fotos de um cartão, um leitor dedicado pode evitar pagar por conexões que não serão usadas. Se a mesa tem vários periféricos, faça a conta do conjunto e verifique espaço para conectar cabos lado a lado.
 
-A [seleção de leitores e adaptadores USB](/shopee-gamer/#leitor-cartao-usb) reúne anúncios cadastrados. Alguns títulos misturam “hub” e “leitor”; confira o desenho das portas e a variante antes de comprar. Não presumimos HDMI ou carregamento em todos eles.
+A [seleção de leitores e adaptadores USB](/achadinhos-shopee/#leitor-cartao-usb) reúne anúncios cadastrados. Alguns títulos misturam “hub” e “leitor”; confira o desenho das portas e a variante antes de comprar. Não presumimos HDMI ou carregamento em todos eles.
 
 ## Checklist para fechar a compra
 

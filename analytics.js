@@ -28,7 +28,7 @@
       if (sponsored && ['shopee.com.br','www.shopee.com.br'].includes(url.hostname) && url.pathname !== '/') return true;
       if (window.MiraAffiliate?.platform(href)) return true;
       if (url.protocol === 'https:' && !url.username && !url.password && !url.port) {
-        if (['amzn.to','a.co','s.shopee.com.br','shope.ee'].includes(url.hostname) && /^\/[A-Za-z0-9]+\/?$/.test(url.pathname)) return true;
+        if (['amzn.to','a.co','link.amazon','s.shopee.com.br','shope.ee'].includes(url.hostname) && /^\/[A-Za-z0-9]+\/?$/.test(url.pathname)) return true;
         if (['amazon.com.br','www.amazon.com.br'].includes(url.hostname) && url.searchParams.get('tag') && /\/(?:dp|gp\/product)\/[A-Z0-9]{10}(?:\/|$)/i.test(url.pathname)) return true;
       }
       return url.protocol === 'https:' && (url.hostname === 'meli.la' ||
@@ -44,7 +44,7 @@
     const host = new URL(href, window.location.href).hostname.toLowerCase();
     if (['meli.la','mercadolivre.com.br','www.mercadolivre.com.br'].includes(host)) return 'mercadolivre';
     if (['shopee.com.br','www.shopee.com.br','s.shopee.com.br','shope.ee'].includes(host)) return 'shopee';
-    if (['amazon.com.br','www.amazon.com.br','amzn.to','a.co'].includes(host)) return 'amazon';
+    if (['amazon.com.br','www.amazon.com.br','amzn.to','a.co','link.amazon'].includes(host)) return 'amazon';
     return 'other';
   }
 
@@ -70,6 +70,10 @@
     if (typeof product?.price === 'number' && Number.isFinite(product.price) && (!window.MiraQuality || window.MiraQuality.usablePrice(product))) {
       params.item_price = product.price;
       params.currency = 'BRL';
+    } else {
+      // Cartões da Shopee informam no próprio link o preço que estava na tela.
+      const shown = Number(link.dataset.itemPrice);
+      if (Number.isFinite(shown) && shown > 0) { params.item_price = shown; params.currency = 'BRL'; }
     }
     window.gtag('event', 'affiliate_click', params);
   }

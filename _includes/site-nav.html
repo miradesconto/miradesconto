@@ -2,11 +2,14 @@
 {% assign nav_section = 'ofertas' %}
 {% if nav_current == '/sobre.html' or nav_current == '/transparencia.html' or nav_current == '/privacidade.html' %}
   {% assign nav_section = 'sobre' %}
+{% elsif nav_current contains '/achadinhos-shopee/' %}
+  {% assign nav_section = 'achadinhos' %}
 {% elsif nav_current contains '/blog/' %}
   {% assign nav_section = 'guias' %}
 {% endif %}
 <nav class="mira-global-nav" aria-label="Navegação principal">
   <a href="{{ '/' | relative_url }}"{% if nav_section == 'ofertas' %} aria-current="{% if nav_current == '/' %}page{% else %}location{% endif %}"{% endif %}>Ofertas</a>
+  <a href="{{ '/achadinhos-shopee/' | relative_url }}"{% if nav_section == 'achadinhos' %} aria-current="page"{% endif %}>Achadinhos</a>
   <a href="{{ '/blog/' | relative_url }}"{% if nav_section == 'guias' %} aria-current="{% if nav_current == '/blog/' %}page{% else %}location{% endif %}"{% endif %}>Guias e Reviews</a>
   <a href="{{ '/sobre.html' | relative_url }}"{% if nav_section == 'sobre' %} aria-current="{% if nav_current == '/sobre.html' %}page{% else %}location{% endif %}"{% endif %}>Sobre</a>
 </nav>

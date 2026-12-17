@@ -25,6 +25,7 @@ body.mira-polished .mira-info-header .logo{flex:none}
 .mira-shop-entry{display:flex;justify-content:space-between;align-items:center;gap:12px 24px;flex-wrap:wrap;margin-block:24px;padding:16px 20px;background:var(--white,#fff);border:1px solid var(--line,#e2e8f0);border-radius:12px}
 .mira-shop-entry.wrap{width:calc(100% - 44px);max-width:1136px}
 .mira-shop-entry p{margin:3px 0 0;color:var(--muted,#475569);font-size:.875rem}
+.mira-shop-entry-links{display:flex;flex-wrap:wrap;gap:4px 14px}.mira-shop-entry-links a{display:inline-flex;align-items:center;min-height:32px}
 .mira-shop-entry a{font-size:.875rem;font-weight:750;color:var(--green2,#166534)}
 body.search-active .mira-shop-entry,body.focused-catalog .mira-shop-entry{display:none}
 .radar-legend summary{cursor:pointer;font-weight:750;padding:10px 0}
@@ -60,3 +61,5 @@ details.radar-legend{display:block;padding:12px 0 18px}
 
 /* Selo de vendas real da Shopee (rodízio da vitrine, 30/11/2026) */
 .sales-badge{display:inline-block;margin:4px 0 2px;padding:2px 8px;border-radius:999px;background:#e8f7ee;color:#0f7a37;font-weight:700;font-size:12px;line-height:1.5}
+@media(max-width:480px){.mira-global-nav,.header-inner .mira-global-nav{gap:0;flex-wrap:nowrap}.mira-global-nav a{padding-inline:9px}}
+@media(min-width:981px) and (max-width:1180px){.header-container{gap:14px}.header-container .mira-global-nav{flex-wrap:nowrap;gap:0}.header-container .mira-global-nav a{padding-inline:9px}.header-container .search{min-width:120px}}

@@ -173,6 +173,24 @@ def feed_product(row, *wanted):
     }
 
 
+def categoria_coerente(keyword, title):
+    """Evita correspondências por palavras isoladas em acessórios e peças."""
+    normalized = unicodedata.normalize("NFKD", title or "").encode("ascii", "ignore").decode().lower().strip()
+    if not tokens(keyword) <= tokens(title):
+        return False
+    if keyword == "headset gamer" and re.match(r"(?:kit\s+)?(?:suporte|gancho|organizador)\b", normalized):
+        return False
+    if keyword == "comedouro pet" and re.match(r"(?:tapete|jogo americano)\b", normalized):
+        return False
+    if keyword == "apoio de pulso" and "pesca" in normalized:
+        return False
+    if keyword == "prateleira decorativa" and not re.match(r"(?:kit\s+(?:de\s+)?)?prateleira", normalized):
+        return False
+    if keyword == "mouse gamer sem fio" and re.search(r"\bcom fio\b", normalized):
+        return False
+    return True
+
+
 def select_candidates(offers, terms, known_ids, maximum):
     """Alternate between terms and return at most one entry per listing."""
     queues = {label: deque() for label in terms}
@@ -180,7 +198,7 @@ def select_candidates(offers, terms, known_ids, maximum):
     for offer in ordered:
         title = tokens(offer["title"])
         for label, term in terms.items():
-            if term <= title:
+            if term <= title and categoria_coerente(label, offer["title"]):
                 queues[label].append(offer)
     matched_counts = {label: len(queue) for label, queue in queues.items()}
     selected_counts = dict.fromkeys(terms, 0)
@@ -348,6 +366,9 @@ def collect(api, args):
     full_feeds = [f for f in feed_entries if f.get("datafeedId") and f.get("feedMode") == "FULL"]
     feed_results = {}
     known_ids = {str(item_id) for _, item_id, _ in rows}
+    published_file = ROOT / "_data/shopee_gamer_publicados.json"
+    if published_file.is_file():
+        known_ids.update(str(row["item_id"]) for row in json.loads(published_file.read_text(encoding="utf-8")))
     if full_feeds:
         total_rows = 0
         has_more = False

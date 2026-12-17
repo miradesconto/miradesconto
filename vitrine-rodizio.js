@@ -16,6 +16,10 @@
 
   const vendas = p => (Number.isInteger(p && p.sales) && p.sales > 0 ? p.sales : 0);
 
+  // Nota comercial (0 a 100) quando a coleta já a calculou; sem ela, vale o total de vendas.
+  const nota = p => (Number.isFinite(p && p.score) ? p.score : -1);
+  const melhorPrimeiro = (a, b) => nota(b) - nota(a) || vendas(b) - vendas(a);
+
   function porVendas(itens, now) {
     const grupos = new Map();
     for (const p of itens) {
@@ -27,7 +31,7 @@
     // O mais vendido lidera a categoria em 2 de cada 3 horas (na outra, o 2º mais vendido);
     // os demais revezam por dia logo atrás, para também aparecerem na frente.
     const filas = nomes.map(g => {
-      const ordem = grupos.get(g).sort((a, b) => vendas(b) - vendas(a));
+      const ordem = grupos.get(g).sort(melhorPrimeiro);
       const lider = ordem.length > 1 && janela(now) % 3 === 2 ? ordem[1] : ordem[0];
       return [lider, ...girar(ordem.filter(p => p !== lider), now, 24)];
     });

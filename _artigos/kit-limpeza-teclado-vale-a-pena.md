@@ -56,7 +56,7 @@ O mesmo cuidado vale para colocar pontas dentro de conectores, grades e saídas 
 
 Compare a mesma quantidade de peças, o conteúdo real e o frete. Se você já tem um pano adequado, talvez precise apenas de uma escova compatível. Se trabalha com vários aparelhos, um estojo pode facilitar guardar os acessórios separados.
 
-Na [seleção de kits de limpeza](/shopee-gamer/#kit-limpeza-teclado), há anúncios com diferentes propostas. Leia a variante antes de pagar: o menor preço pode corresponder a uma escova avulsa. A presença na seleção não é certificação de compatibilidade com todos os eletrônicos.
+Na [seleção de kits de limpeza](/achadinhos-shopee/#kit-limpeza-teclado), há anúncios com diferentes propostas. Leia a variante antes de pagar: o menor preço pode corresponder a uma escova avulsa. A presença na seleção não é certificação de compatibilidade com todos os eletrônicos.
 
 ## Quando a limpeza externa não resolve
 
