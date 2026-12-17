@@ -20,7 +20,7 @@ O comedouro certo é o que fica na altura do seu pet e tem um pote que você con
 
 | Tipo | Faz sentido quando | Atenção |
 |---|---|---|
-| Suporte de MDF com potes removíveis | Você quer um móvel firme, com água e ração lado a lado | MDF não combina com água parada: seque o suporte quando o pote transbordar |
+| Suporte de MDF com dois potes | Você quer um móvel firme, com água e ração lado a lado | MDF não combina com água parada: seque o suporte quando o pote transbordar |
 | Pote plástico elevado, individual | O espaço é pequeno ou há mais de um animal | Confira se o peso segura o pote no lugar enquanto o pet come |
 
 Se o seu animal tem algum problema de saúde ou dificuldade para comer, a altura ideal é uma pergunta para o veterinário, não para o anúncio.
