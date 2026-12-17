@@ -68,9 +68,10 @@ permalink: /shopee-gamer/
                 {% if item.sales %}<p class="radar-evidence">{{ item.sales }} vendas informadas pela Shopee na coleta.</p>{% endif %}
                 {% if item.merchant %}<p class="radar-evidence">Loja {{ item.merchant | escape }}</p>{% endif %}
                 {% assign checked_seconds = item.checked_at | date: "%s" | plus: 0 %}
+                {% assign checked_local_date = checked_seconds | minus: 10800 %}
                 {% assign price_age = site.time | date: "%s" | minus: checked_seconds %}
                 {% if price_age >= 0 and price_age < 129600 %}
-                <p class="radar-evidence">Preço observado em <time datetime="{{ item.checked_at | escape }}">{{ item.checked_at | date: "%d/%m/%Y" }}</time></p>
+                <p class="radar-evidence">Preço observado em <time datetime="{{ item.checked_at | escape }}">{{ checked_local_date | date: "%d/%m/%Y" }}</time></p>
                 <p class="radar-price">R$ {{ item.price_min_brl | replace: ".", "," }}{% if item.price_min_brl != item.price_max_brl %} a R$ {{ item.price_max_brl | replace: ".", "," }}{% endif %}</p>
                 {% else %}<p class="radar-evidence">Consulte o preço na Shopee.</p>{% endif %}
                 <div class="radar-actions">
