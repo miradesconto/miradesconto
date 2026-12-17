@@ -29,7 +29,7 @@
 {% if p.verdict %}<p class="offer-verdict"><strong>{{ p.verdict.label | escape }}</strong> <span>{{ p.verdict.reason | escape }}</span></p>{% endif %}
 {% else %}<p class="offer-price offer-price-muted">Consultar preço na loja</p><p class="offer-checked">Não temos um preço conferido recente para este anúncio.</p>{% endif %}
 </div>
-<a class="offer-cta" href="{{ p.affiliateUrl | escape }}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-item-id="{{ p.id | escape }}" data-item-name="{{ p.shortName | escape }}" data-item-category="{{ p.category | escape }}" data-link-location="offer-main" data-destination-type="product">Ver na {{ p.store | escape }} ↗</a>
+<a class="offer-cta" href="{{ p.affiliateUrl | escape }}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-item-id="{{ p.id | escape }}" data-item-name="{{ p.shortName | escape }}" data-item-category="{{ p.category | escape }}" data-link-location="offer-main" data-destination-type="product">Ver {% if p.store == 'Shopee' %}na{% else %}no{% endif %} {{ p.store | escape }} ↗</a>
 <p class="offer-disclosure">Publicidade · link de afiliado. Podemos receber comissão por compras elegíveis, sem custo extra para você.</p>
 {% endif %}
 <p class="offer-save"><a href="https://www.pinterest.com/pin/create/button/?url={{ offer_url | url_encode }}&amp;media={{ p.imageUrl | url_encode }}&amp;description={{ p.shortName | url_encode }}" target="_blank" rel="noopener noreferrer">Salvar no Pinterest ↗</a></p>
