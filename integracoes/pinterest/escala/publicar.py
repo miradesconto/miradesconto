@@ -28,6 +28,7 @@ from publicar_lote import find_board  # noqa: E402
 ROOT = Path(__file__).resolve().parents[3]
 DADOS = ROOT / "_data/shopee_gamer_publicados.json"
 STATE = ROOT / "integracoes/pinterest/estado_escala.json"
+DESTINOS = ROOT / "docs/pinterest-listas.json"
 SAIDA = ROOT / "saida"
 PASTA = "Ofertas de Tecnologia e Achadinhos | MiraDesconto"
 LIMITE_DIA = 5
@@ -88,14 +89,24 @@ def _dia(texto):
     return quando.astimezone(BRASILIA).date()
 
 
+def confere_lista(url, item_id):
+    """A lista publicada no site precisa já mostrar o cartão do achado antes do pin."""
+    req = Request(url, headers={"User-Agent": "MiraDesconto-Pins/1.0"})
+    with urlopen(req, timeout=25) as resp:
+        body = resp.read(3_000_001).decode("utf-8", "replace")
+    if f'id="p-shopee-{item_id}"' not in body:
+        raise RuntimeError(f"Lista no ar ainda não mostra o achado {item_id}.")
+
+
 def _textos(item):
     titulo = " ".join(x for x in (item["linha1"], item["linha2"]) if x)
-    legenda = f"{titulo}: achado da Shopee com {vendas_txt(item['sales'])}. Veja detalhes e condições no anúncio"
+    legenda = f"{titulo}: achado da Shopee com {vendas_txt(item['sales'])}. Veja este e outros achados na lista do MiraDesconto" if item.get("destino") else f"{titulo}: achado da Shopee com {vendas_txt(item['sales'])}. Veja detalhes e condições no anúncio"
     return titulo[:100], affiliate_description(legenda)
 
 
 def run(rows, state, token, gemini_key, publish=False, save=None, baixar=baixar_foto, render_fn=render,
-        revisar_fn=revisar, agora=None, limite_dia=LIMITE_DIA, api=ApiPinterest, saida_dir=SAIDA):
+        revisar_fn=revisar, agora=None, limite_dia=LIMITE_DIA, api=ApiPinterest, saida_dir=SAIDA,
+        destinos=None, check_live=confere_lista):
     if state.get("schemaVersion") != 1 or not isinstance(state.get("posts"), dict):
         raise ValueError("Estado inválido.")
     posts = state["posts"]
@@ -122,11 +133,20 @@ def run(rows, state, token, gemini_key, publish=False, save=None, baixar=baixar_
     previas = []
     existentes = api.existing_pins(token) if publish else {}
     limite = TENTATIVAS_POR_EXECUCAO if publish else TENTATIVAS_POR_EXECUCAO + PREVIAS
-    for item in candidatos(rows, usados=set(posts))[:limite]:
-        chave, link = item["item_id"], item["affiliate_url"]
-        if normalize(link) in existentes:
-            marcar(chave, {"status": "existing", "pinId": existentes[normalize(link)], "link": link})
+    for item in candidatos(rows, usados=set(posts), destinos=destinos)[:limite]:
+        chave, afiliado = item["item_id"], item["affiliate_url"]
+        link = item.get("destino") or afiliado
+        extra = {"affiliate": afiliado} if link != afiliado else {}
+        repetido = next((existentes[normalize(x)] for x in (link, afiliado) if normalize(x) in existentes), None)
+        if repetido:
+            marcar(chave, {"status": "existing", "pinId": repetido, "link": link, **extra})
             continue
+        if item.get("destino"):
+            try:
+                check_live(link, chave)
+            except Exception as erro:  # página ainda não publicada: tenta numa próxima execução
+                print(f"ADIADO {chave}: {erro}")
+                continue
         try:
             foto = baixar(item["image_url"])
         except Exception:
@@ -160,7 +180,7 @@ def run(rows, state, token, gemini_key, publish=False, save=None, baixar=baixar_
             continue
         board = api.find_board(token, PASTA)
         sha = hashlib.sha256(png).hexdigest()
-        marcar(chave, {"status": "uncertain", "link": link, "sha256": sha}, gravar=True)  # antes do POST
+        marcar(chave, {"status": "uncertain", "link": link, **extra, "sha256": sha}, gravar=True)  # antes do POST
         criado = api.request(token, "/pins", {
             "board_id": board, "title": titulo, "description": descricao, "link": link,
             "alt_text": f"{titulo} — divulgação de afiliado MiraDesconto",
@@ -172,7 +192,7 @@ def run(rows, state, token, gemini_key, publish=False, save=None, baixar=baixar_
         conferido = api.request(token, "/pins/" + pin_id)
         if normalize(conferido.get("link", "")) != normalize(link) or str(conferido.get("board_id")) != str(board):
             raise RuntimeError("Pin criado, mas destino não confirmado; automação pausada.")
-        marcar(chave, {"status": "published", "pinId": pin_id, "link": link, "sha256": sha}, gravar=True)
+        marcar(chave, {"status": "published", "pinId": pin_id, "link": link, **extra, "sha256": sha}, gravar=True)
         print(f"PUBLICADO {chave}: https://www.pinterest.com/pin/{pin_id}/")
         return {"publicado": chave, "motivo": "ok"}
     if publish and alterado:
@@ -191,7 +211,8 @@ def main():
         raise RuntimeError("Publicação restrita ao workflow na main com MIRA_PINTEREST_ESCALA_ENABLED=true.")
     resultado = run(json.loads(DADOS.read_text(encoding="utf-8")), json.loads(STATE.read_text(encoding="utf-8")),
                     os.getenv("PINTEREST_ACCESS_TOKEN", "").strip(), os.getenv("GEMINI_API_KEY", "").strip() or None,
-                    publish=args.publish, save=salvar_estado)
+                    publish=args.publish, save=salvar_estado,
+                    destinos=json.loads(DESTINOS.read_text(encoding="utf-8")))
     print(json.dumps(resultado, ensure_ascii=False))
 
 

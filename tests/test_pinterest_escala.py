@@ -306,6 +306,47 @@ class PublicadorTests(unittest.TestCase):
         self.assertIn("afiliado", post["description"])
         self.assertEqual(len(self.api.posts), 1)
 
+    LISTA1 = "https://miradesconto.com.br/lista/setup-gamer-barato/?item=shopee-1#p-shopee-1"
+    LISTA2 = "https://miradesconto.com.br/lista/organizar-mesa/?item=shopee-2#p-shopee-2"
+
+    def _destinos(self, *ids):
+        urls = {"1": self.LISTA1, "2": self.LISTA2}
+        return {f"shopee-{i}": {"slug": "x", "url": urls[i]} for i in ids}
+
+    def test_link_do_pin_e_a_lista(self):
+        r = self._run(destinos=self._destinos("1", "2"), check_live=lambda url, item: None)
+        self.assertEqual(r["publicado"], "1")
+        self.assertEqual(self.api.posts[0]["link"], self.LISTA1)
+        final = self.saves[-1]["posts"]["1"]
+        self.assertEqual(final["link"], self.LISTA1)
+        self.assertEqual(final["affiliate"], "https://s.shopee.com.br/abc")
+
+    def test_item_fora_das_listas_nao_vira_pin(self):
+        r = self._run(destinos=self._destinos("2"), check_live=lambda url, item: None)
+        self.assertEqual(r["publicado"], "2")
+        self.assertEqual(self.api.posts[0]["link"], self.LISTA2)
+
+    def test_pula_item_se_lista_no_ar_nao_tem_o_cartao(self):
+        def check(url, item):
+            if item == "1":
+                raise RuntimeError("cartão ausente")
+        r = self._run(destinos=self._destinos("1", "2"), check_live=check)
+        self.assertEqual(r["publicado"], "2")
+        self.assertNotIn("1", self.saves[-1]["posts"])
+
+    def test_duplicata_pelo_link_de_afiliado(self):
+        from escala import publicar
+        self.api = ApiFalsa(existentes={publicar.normalize("https://s.shopee.com.br/abc"): "999"})
+        r = self._run(destinos=self._destinos("1"), check_live=lambda url, item: None)
+        self.assertIsNone(r.get("publicado"))
+        self.assertEqual(self.api.posts, [])
+
+    def test_descricao_menciona_lista(self):
+        self._run(destinos=self._destinos("1"), check_live=lambda url, item: None)
+        descricao = self.api.posts[0]["description"]
+        self.assertIn("lista do MiraDesconto", descricao)
+        self.assertIn("afiliad", descricao.lower())
+
     def test_envio_incerto_bloqueia(self):
         estado = {"schemaVersion": 1, "posts": {"9": {"status": "uncertain", "link": "x"}}}
         with self.assertRaises(RuntimeError):
