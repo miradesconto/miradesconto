@@ -1,0 +1,8 @@
+{%- comment -%} Cartão de um anúncio real do catálogo Shopee dentro de um guia. Uso: include achado-shopee.html id="123" {%- endcomment -%}
+{%- assign item = site.data.shopee_gamer_publicados | where: "item_id", include.id | first -%}
+{%- if item -%}
+{%- assign card_local = "guia" -%}{%- assign dep_nome = "" -%}{%- assign grupo_label = "" -%}
+{%- for dep in site.data.shopee_categorias -%}{%- for g in dep.grupos -%}{%- if g.keyword == item.keyword -%}{%- assign dep_nome = dep.nome -%}{%- assign grupo_label = g.label -%}{%- endif -%}{%- endfor -%}{%- endfor -%}
+{%- capture card -%}{% include achado-card.html %}{%- endcapture -%}
+<div class="achado-no-guia">{{ card | strip_newlines }}</div>
+{%- endif -%}

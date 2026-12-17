@@ -11,28 +11,18 @@ function directAffiliate(p) {
     if (['https://meli.la/1NguveN','https://meli.la/1pyBZm8'].includes(link)) return false;
     return p.affiliateLinkType !== 'list' && p.available !== false;
 }
-const shopeeCategories = {
- 'organizador de cabos': 'Setup', 'suporte headset': 'Setup', 'suporte celular mesa': 'Celulares',
- 'suporte notebook': 'Setup', 'apoio de pulso': 'Setup', 'kit limpeza teclado': 'Setup',
- 'hub usb': 'PC e hardware', 'leitor cartao usb': 'PC e hardware', 'luminaria monitor': 'Setup',
- 'fita led usb': 'Setup', 'prateleira decorativa': 'Setup', 'nicho parede': 'Setup',
- 'painel perfurado organizador': 'Setup',
- 'mesa gamer': 'Setup',
- 'cadeira gamer': 'Setup',
- 'suporte para monitor': 'Setup',
- 'microfone usb': 'Áudio',
- 'power bank usb c': 'Celulares',
-};
+// A categoria vem de _data/shopee_categorias.json. Sem cadastro, nunca assume Gaming.
+const SHOPEE_UNMAPPED = 'Outros achados';
 let shopeeProducts = [];
 try {
  const data = JSON.parse(document.getElementById('shopee-offers-data')?.textContent || '[]');
  const ids = new Set();
  if (Array.isArray(data)) shopeeProducts = data.filter(p => p && /^\d+$/.test(p.id || '') && p.name
-   && !/estilingue|pesca|bebe|baba eletronica|shampoo|sabonete/.test(normalize(p.name))
+   && !/\b(?:estilingue|pesca|baba eletronica)\b/.test(normalize(p.name))
    && /^https:\/\/s\.shopee\.com\.br\/[A-Za-z0-9]+$/.test(p.affiliateUrl || '')
    && (String(p.imageUrl || '').startsWith('/assets/ofertas/') || String(p.imageUrl || '').startsWith('https://cf.shopee.com.br/file/'))
    && !ids.has(p.id) && ids.add(p.id))
-   .map(p => ({...p, id:'SHOPEE-'+p.id, price:Number(p.price), priceMax:Number(p.priceMax || p.price), offerGroup:p.category, category:shopeeCategories[p.category] || 'Gaming', store:'Shopee', platform:'shopee'}));
+   .map(p => ({...p, id:'SHOPEE-'+p.id, price:Number(p.price), priceMax:Number(p.priceMax || p.price), offerGroup:p.category, category:p.siteCategory || SHOPEE_UNMAPPED, store:'Shopee', platform:'shopee'}));
 } catch (_) { /* Keep Mercado Livre working if the Shopee feed is invalid. */ }
 const products = (source?.products || []).filter(p => p.name && directAffiliate(p));
 const allOffers = () => products.concat(shopeeProducts);
@@ -74,7 +64,7 @@ function selectCategory(button) {
         b.setAttribute('aria-pressed', String(b === button));
     });
     $('categorySelect').value = selectedCategory;
-    $('sectionTitle').textContent = selectedCategory === 'Seleção da hora' ? 'Ofertas da hora' : selectedCategory === 'Destaques' ? 'Tecnologia em destaque' : selectedCategory === 'Todos' ? 'Todas as ofertas tech' : selectedCategory;
+    $('sectionTitle').textContent = selectedCategory === 'Seleção da hora' ? 'Ofertas da hora' : selectedCategory === 'Destaques' ? 'Tecnologia em destaque' : selectedCategory === 'Todos' ? 'Todas as ofertas' : selectedCategory;
     $('selectionNotice').hidden = selectedCategory !== 'Seleção da hora';
     visibleCount = selectedCategory === 'Seleção da hora' ? MAX_HOME_OFFERS : CATALOG_PAGE_SIZE;
     renderProducts();
@@ -95,6 +85,7 @@ function isAffiliateList(p) {
     if (p.affiliateLinkType === 'product' || p.offerUrl) return false;
     return p.affiliateUrl === 'https://meli.la/1NguveN' || (source?.affiliateSources || []).includes(p.affiliateUrl) || (source?.products || []).filter(item => item.affiliateUrl === p.affiliateUrl).length > 1;
 }
+function shopeeSection(p) { return '/achadinhos-shopee/'+(/^[a-z0-9-]+$/.test(p.groupSlug || '') ? '#'+p.groupSlug : ''); }
 function makeCard(p) {
     const card = element('article','card');
     card.dataset.id = p.id;
@@ -134,6 +125,8 @@ function makeCard(p) {
     const buttons = element('div','buttons');
     const a = element('a','offer-button',p.platform === 'shopee' ? 'VER NA SHOPEE' : (isAffiliateList(p) ? 'ABRIR LISTA NA LOJA' : 'CONFERIR PREÇO NA LOJA'));
     a.dataset.itemId=p.id; a.dataset.itemName=p.name; a.dataset.itemCategory=p.category || '';
+    if (currentPrice(p) !== null) a.dataset.itemPrice=String(currentPrice(p));
+    a.dataset.linkLocation='home-catalog';
     a.dataset.destinationType=p.platform === 'shopee' ? 'product' : (isAffiliateList(p) ? 'affiliate_list' : 'product');
     if (p.platform !== 'shopee' && isAffiliateList(p)) content.append(element('p','store','O link abre uma lista de afiliados. Procure este modelo e confirme a configuração.'));
     a.href = safeUrl(p.offerUrl || p.affiliateUrl);
@@ -141,13 +134,13 @@ function makeCard(p) {
     a.rel = p.affiliateUrl ? 'noopener noreferrer sponsored' : 'noopener noreferrer';
     const share = element('button','share-button','Compartilhar');
     share.type = 'button';
-    const siteLink = new URL(p.platform === 'shopee' ? '/shopee-gamer/' : '/oferta/'+p.id.toLowerCase()+'/', window.location.href);
+    const siteLink = new URL(p.platform === 'shopee' ? shopeeSection(p) : '/oferta/'+p.id.toLowerCase()+'/', window.location.href);
     share.addEventListener('click', () => shareProduct(p.name,siteLink.href));
     const history = element('button','share-button','Ver histórico de preço');
     history.type = 'button'; history.addEventListener('click', () => window.MiraHistory.open(p, history));
     const landing=element('a','product-link','Detalhes e cuidados →');
-    landing.href=p.platform === 'shopee' ? '/shopee-gamer/' : '/oferta/'+p.id.toLowerCase()+'/';
-    if (p.platform === 'shopee') landing.textContent='Ver seleção Shopee →';
+    landing.href=p.platform === 'shopee' ? shopeeSection(p) : '/oferta/'+p.id.toLowerCase()+'/';
+    if (p.platform === 'shopee') landing.textContent=p.groupLabel ? 'Ver mais: '+p.groupLabel+' →' : 'Ver achadinhos da Shopee →';
     content.append(landing);
     const guideSlug = {'MLB4604524838':'asus-vivobook-go-15-ryzen-5','MLB3914161563':'asus-vivobook-go-15-ryzen-5','MLB4329495631':'samsung-essential-s3-24','MLB4196200841':'acer-nitro-v15-rtx-4060'}[p.id];
     if (guideSlug) { const guide=element('a','product-link','Ver análise de compra →'); guide.href='produtos/'+guideSlug+'/'; content.append(guide); }
@@ -209,7 +202,7 @@ function filteredProducts() {
     const filtered = allOffers().filter(p => (p.platform === 'shopee' || (directAffiliate(p) && !MiraQuality.priceReviewReason(p)))
         && (selectedCategory !== 'Seleção da hora' || !featuredIds.includes(p.id))
         && (selectedCategory === 'Todos' || selectedCategory === 'Seleção da hora' || (selectedCategory === 'Destaques' ? p.featured === true : p.category === selectedCategory))
-        && [p.id,p.name,p.store,p.category].some(v=>normalize(v).includes(query)));
+        && [p.id,p.name,p.store,p.category,p.offerGroup,p.groupLabel].some(v=>normalize(v).includes(query)));
     if (selectedCategory === 'Seleção da hora' && !query && $('sortSelect').value === 'default') {
         const shopee = affordableShopee(filtered.filter(p => p.platform === 'shopee'));
         const mercado = rotateOffers(filtered.filter(p => p.platform !== 'shopee' && currentPrice(p) !== null));
@@ -275,7 +268,11 @@ async function shareProduct(name,link) {
 }
 const categoryContainer = document.querySelector('.categories-container');
 const techCategories = ['PC e hardware','Notebooks','Celulares','Setup','Gaming','Áudio','Smart Home','TVs e projetores','Impressoras'];
-const availableCategories = techCategories;
+// Categorias da Shopee aparecem só quando há produto; as de casa, pets, moda e viagem vêm antes.
+const shopeeNames = [...new Set(shopeeProducts.map(p => p.category))];
+const lifestyleOrder = ['Cozinha','Casa e organização','Pets','Moda e acessórios','Viagem','Papelaria','Automotivo'];
+const lifestyleCategories = lifestyleOrder.filter(c => shopeeNames.includes(c));
+const availableCategories = [...lifestyleCategories, ...techCategories, ...shopeeNames.filter(c => !lifestyleOrder.includes(c) && !techCategories.includes(c))];
 const categories = ['Seleção da hora','Todos',...availableCategories];
 categoryContainer.replaceChildren();
 const mobileCategory = element('div','category-mobile');

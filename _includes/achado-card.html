@@ -1,0 +1,17 @@
+{%- assign rank = site.data.shopee_ranking.itens[item.item_id] -%}
+{%- assign photo = site.data.shopee_fotos_locais[item.item_id] | default: item.image_url -%}
+{%- assign checked_seconds = item.checked_at | date: "%s" | plus: 0 -%}
+{%- assign checked_local = checked_seconds | minus: 10800 -%}
+{%- assign price_age = site.time | date: "%s" | minus: checked_seconds -%}
+{%- assign fresh = false -%}{%- if price_age >= 0 and price_age < 129600 -%}{%- assign fresh = true -%}{%- endif -%}
+<article class="achado" data-shopee-item="{{ item.item_id | escape }}" data-busca="{{ item.title | escape }} {{ grupo_label | escape }} {{ dep_nome | escape }}"{% if fresh %} data-preco="{{ item.price_min_brl }}"{% endif %} data-nota="{{ rank.nota | default: 0 }}" data-vendas="{{ item.sales | default: 0 }}">
+<div class="achado-foto"><img src="{{ photo | escape }}" alt="{{ item.title | escape }}" loading="lazy" decoding="async" width="400" height="400"></div>
+<div class="achado-info">
+<h3>{{ item.title | escape }}</h3>
+<p class="achado-sinais">{% if rank.avaliacao %}<span>Nota {{ rank.avaliacao | replace: ".", "," }} na Shopee</span>{% endif %}{% if item.sales and item.sales >= 100 %}<span>{{ item.sales }} vendas informadas</span>{% endif %}{% if rank.oficial %}<span>Loja oficial</span>{% endif %}</p>
+{% if fresh %}<p class="achado-preco">{% if item.price_min_brl != item.price_max_brl %}<small>a partir de</small> {% endif %}R$ {{ item.price_min_brl | replace: ".", "," }}</p>
+<p class="achado-data">Preço visto em <time datetime="{{ item.checked_at | escape }}">{{ checked_local | date: "%d/%m/%Y" }}</time></p>
+{% else %}<p class="achado-preco achado-sem-preco">Consulte o preço na Shopee</p>{% endif %}
+<a class="achado-botao" href="{{ rank.link_site | default: item.affiliate_url | escape }}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-item-id="SHOPEE-{{ item.item_id | escape }}" data-item-name="{{ item.title | escape }}" data-item-category="{{ dep_nome | escape }}"{% if fresh %} data-item-price="{{ item.price_min_brl }}"{% endif %} data-destination-type="product" data-link-location="{{ card_local | default: 'achadinhos' }}">Ver na Shopee <span aria-hidden="true">↗</span></a>
+</div>
+</article>
