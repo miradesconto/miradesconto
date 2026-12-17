@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
     paths:
+      - 'shopee-gamer/index.html'
+      - '_includes/shopee-home.html'
       - '_data/shopee_gamer_publicados.json'
       - '_data/shopee_fotos_locais.json'
       - '.github/workflows/atualizar-vitrine.yml'
