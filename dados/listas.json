@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "lists": [
+    {
+      "slug": "setup-gamer-barato",
+      "title": "Setup gamer barato",
+      "intro": "Headset, mouse, teclado e acessórios gamer que cabem no bolso, com preço conferido na loja.",
+      "seoTitle": "Setup gamer barato: headset, mouse e teclado",
+      "description": "Achados gamer baratos da Shopee: headset, mouse sem fio, teclado mecânico, mousepad e microfone com preço conferido.",
+      "shopeeKeywords": [
+        "headset gamer",
+        "mouse gamer sem fio",
+        "mousepad gamer",
+        "teclado mecanico switch red",
+        "apoio de pulso",
+        "microfone usb",
+        "suporte headset"
+      ],
+      "mlCategories": []
+    },
+    {
+      "slug": "organizar-mesa",
+      "title": "Achados para organizar a mesa",
+      "intro": "Suportes, organizadores de cabos, luminárias e hubs para deixar a mesa de trabalho ou de jogo em ordem.",
+      "seoTitle": "Organizar a mesa: suportes, cabos e luminárias",
+      "description": "Achados para organizar a mesa do computador: suporte de monitor e notebook, organizador de cabos, luminária e hub USB.",
+      "shopeeKeywords": [
+        "organizador de cabos",
+        "suporte para monitor",
+        "suporte notebook",
+        "suporte celular mesa",
+        "luminaria monitor",
+        "fita led usb",
+        "hub usb",
+        "painel perfurado organizador",
+        "leitor cartao usb",
+        "kit limpeza teclado"
+      ],
+      "mlCategories": [
+        "Setup"
+      ]
+    },
+    {
+      "slug": "organizacao-casa",
+      "title": "Achados para organizar a casa",
+      "intro": "Potes, organizadores e utensílios para cozinha, guarda-roupa e limpeza, escolhidos entre os mais procurados.",
+      "seoTitle": "Organização da casa: potes, cozinha e guarda-roupa",
+      "description": "Achados de organização para casa: potes herméticos, organizadores de cozinha e guarda-roupa, nichos e utensílios.",
+      "shopeeKeywords": [
+        "potes hermeticos",
+        "organizador de cozinha",
+        "organizador guarda roupa",
+        "nicho parede",
+        "utensilios silicone",
+        "escova limpeza",
+        "prateleira decorativa"
+      ],
+      "mlCategories": []
+    },
+    {
+      "slug": "achados-pet",
+      "title": "Achados para pets",
+      "intro": "Brinquedos e comedouros para cachorro e gato, com preço conferido na loja.",
+      "seoTitle": "Achados pet: brinquedos e comedouros",
+      "description": "Achados para pets na Shopee: brinquedos, comedouros e acessórios para cachorro e gato com preço conferido.",
+      "shopeeKeywords": [
+        "brinquedo pet",
+        "comedouro pet"
+      ],
+      "mlCategories": []
+    },
+    {
+      "slug": "viagem",
+      "title": "Achados para viagem",
+      "intro": "Necessaires, organizadores de mala e garrafas térmicas para viajar com tudo no lugar.",
+      "seoTitle": "Achados para viagem: necessaire e organizadores",
+      "description": "Achados para viagem: necessaire, organizador de mala e garrafa térmica com preço conferido na loja.",
+      "shopeeKeywords": [
+        "necessaire viagem",
+        "organizador viagem",
+        "garrafa termica"
+      ],
+      "mlCategories": []
+    },
+    {
+      "slug": "volta-as-aulas",
+      "title": "Achados para a volta às aulas",
+      "intro": "Material escolar e organização para o ano letivo, com preço conferido na loja.",
+      "seoTitle": "Volta às aulas: material escolar",
+      "description": "Achados de material escolar na Shopee com preço conferido na loja.",
+      "shopeeKeywords": [
+        "material escolar"
+      ],
+      "mlCategories": []
+    },
+    {
+      "slug": "bolsas-e-acessorios",
+      "title": "Bolsas e acessórios",
+      "intro": "Bolsas e acessórios de cabelo entre os mais procurados, com preço conferido na loja.",
+      "seoTitle": "Bolsas e acessórios de cabelo",
+      "description": "Achados de bolsas femininas e acessórios de cabelo com preço conferido na loja.",
+      "shopeeKeywords": [
+        "bolsa feminina",
+        "acessorios cabelo"
+      ],
+      "mlCategories": []
+    },
+    {
+      "slug": "carro",
+      "title": "Achados para o carro",
+      "intro": "Acessórios para organizar e equipar o carro, com preço conferido na loja.",
+      "seoTitle": "Acessórios para carro",
+      "description": "Achados de acessórios para carro com preço conferido na loja.",
+      "shopeeKeywords": [
+        "acessorios carro"
+      ],
+      "mlCategories": []
+    },
+    {
+      "slug": "celulares",
+      "title": "Celulares e power banks",
+      "intro": "Celulares e carregadores portáteis com preço conferido e histórico de preço quando disponível.",
+      "seoTitle": "Celulares e power banks",
+      "description": "Celulares no Mercado Livre e power banks na Shopee com preço conferido e histórico de preço.",
+      "shopeeKeywords": [
+        "power bank usb c"
+      ],
+      "mlCategories": [
+        "Celulares"
+      ]
+    },
+    {
+      "slug": "fones-e-audio",
+      "title": "Fones e áudio",
+      "intro": "Fones de ouvido, caixas de som e áudio com preço conferido e histórico de preço.",
+      "seoTitle": "Fones de ouvido e caixas de som",
+      "description": "Fones de ouvido, headphones e caixas de som com preço conferido e histórico de preço no MiraDesconto.",
+      "shopeeKeywords": [],
+      "mlCategories": [
+        "Áudio"
+      ]
+    },
+    {
+      "slug": "casa-inteligente",
+      "title": "Casa inteligente",
+      "intro": "Assistentes, lâmpadas, câmeras e tomadas inteligentes com preço conferido e histórico de preço.",
+      "seoTitle": "Casa inteligente: assistentes, câmeras e tomadas",
+      "description": "Produtos para casa inteligente com preço conferido e histórico de preço: assistentes de voz, câmeras e tomadas.",
+      "shopeeKeywords": [],
+      "mlCategories": [
+        "Smart Home"
+      ]
+    },
+    {
+      "slug": "games",
+      "title": "Games: consoles, controles e colecionáveis",
+      "intro": "Consoles, controles e colecionáveis das duas lojas, com preço conferido.",
+      "seoTitle": "Games: consoles, controles e colecionáveis",
+      "description": "Consoles, controles e colecionáveis gamer no Mercado Livre e na Shopee com preço conferido.",
+      "shopeeKeywords": [
+        "controle dualsense",
+        "controle xbox series",
+        "console xbox series",
+        "console playstation 5",
+        "boneco gamer"
+      ],
+      "mlCategories": [
+        "Gaming"
+      ]
+    },
+    {
+      "slug": "pc-e-hardware",
+      "title": "PC, notebooks e hardware",
+      "intro": "Placas de vídeo, monitores, SSDs, notebooks e impressoras com preço conferido.",
+      "seoTitle": "PC e hardware: placa de vídeo, monitor e SSD",
+      "description": "Hardware e periféricos com preço conferido: placa de vídeo, monitor gamer, SSD, notebooks e impressoras.",
+      "shopeeKeywords": [
+        "placa de video rtx",
+        "monitor gamer 144hz",
+        "ssd nvme 1tb"
+      ],
+      "mlCategories": [
+        "PC e hardware",
+        "Notebooks",
+        "Impressoras"
+      ]
+    },
+    {
+      "slug": "tvs-e-projetores",
+      "title": "TVs e projetores",
+      "intro": "Smart TVs e projetores com preço conferido e histórico de preço.",
+      "seoTitle": "TVs e projetores",
+      "description": "Smart TVs e projetores com preço conferido e histórico de preço no MiraDesconto.",
+      "shopeeKeywords": [],
+      "mlCategories": [
+        "TVs e projetores"
+      ]
+    }
+  ]
+}
