@@ -1,0 +1,81 @@
+---
+layout: null
+permalink: /achadinhos-shopee/
+---
+{% assign items = site.data.shopee_gamer_publicados %}{% assign ranking = site.data.shopee_ranking %}
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Achadinhos da Shopee: casa, cozinha, pets e moda | MiraDesconto</title>
+<meta name="description" content="Achadinhos da Shopee por categoria: cozinha, casa, pets, moda, viagem e setup. Veja preço observado, vendas e avaliação antes de escolher.">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website"><meta property="og:site_name" content="MiraDesconto"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Achadinhos da Shopee por categoria"><meta property="og:description" content="Cozinha, casa, pets, moda, viagem e setup, com preço observado, vendas e avaliação.">
+<meta property="og:url" content="{{ page.url | absolute_url }}"><meta property="og:image" content="{{ '/blog/social.png' | absolute_url }}"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"Achadinhos da Shopee","url":{{ page.url | absolute_url | jsonify }},"inLanguage":"pt-BR","isPartOf":{"@id":"https://miradesconto.com.br/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":{{ '/' | absolute_url | jsonify }}},{"@type":"ListItem","position":2,"name":"Achadinhos da Shopee","item":{{ page.url | absolute_url | jsonify }}}]}]}</script>
+<link rel="stylesheet" href="/blog/blog.css?v=20261013audit">
+<link rel="stylesheet" href="/achadinhos.css?v=20261217">
+<link rel="stylesheet" href="/analytics.css">
+<link rel="stylesheet" href="/site-polish.css?v=20261110nav"></head>
+<body class="mira-polished">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="/">Mira<span>Desconto</span></a>
+    {% include site-nav.html current="/achadinhos-shopee/" %}
+  </div>
+</header>
+<main id="conteudo" class="wrap achados-pagina">
+  <header class="achados-topo">
+    <h1>Achadinhos da Shopee</h1>
+    <p>{{ items.size }} produtos separados por categoria. A ordem considera vendas, preço, avaliação e retorno para o site, e o preço só aparece quando foi visto há menos de 36 horas.</p>
+    <p class="achados-aviso">Publicidade: os links são de afiliado e podem gerar comissão. Confirme preço, variante e frete na loja.</p>
+  </header>
+  <div class="achados-filtros" id="filtros" hidden>
+    <label>Buscar <input id="achadosBusca" type="search" placeholder="Ex.: pote, bolsa, comedouro" autocomplete="off"></label>
+    <label>Ordenar <select id="achadosOrdem"><option value="">Recomendados</option><option value="preco">Menor preço</option><option value="vendas">Mais vendidos</option></select></label>
+    <p id="achadosResultado" role="status" aria-live="polite"></p>
+  </div>
+  <nav class="achados-departamentos" aria-label="Categorias de achadinhos"><ul>
+    {% for dep in site.data.shopee_categorias %}{% assign total = 0 %}{% for g in dep.grupos %}{% assign grupo = items | where: "keyword", g.keyword %}{% assign total = total | plus: grupo.size %}{% endfor %}{% if total > 0 %}<li><a href="#{{ dep.slug }}">{{ dep.nome }} <span>{{ total }}</span></a></li>{% endif %}{% endfor %}
+  </ul></nav>
+  <div id="achadosPlano" class="achados-grade" hidden></div>
+  <p id="achadosVazio" class="achados-vazio" hidden>Nenhum achadinho com esse termo. Tente uma palavra mais curta ou <a href="/catalogo/">procure no catálogo de tecnologia</a>.</p>
+  <div id="achadosSecoes">
+  {% if ranking.destaques.size > 0 %}
+  <section class="achados-dep" aria-labelledby="destaques"><div class="achados-dep-topo"><h2 id="destaques">Comece por aqui</h2><p>O melhor colocado de cada grupo, com preço recente.</p></div>
+    <div class="achados-grade">{% for id in ranking.destaques limit: 8 %}{% assign item = items | where: "item_id", id | first %}{% if item %}{% assign dep_nome = "" %}{% assign grupo_label = "" %}{% for dep in site.data.shopee_categorias %}{% for g in dep.grupos %}{% if g.keyword == item.keyword %}{% assign dep_nome = dep.nome %}{% assign grupo_label = g.label %}{% endif %}{% endfor %}{% endfor %}{% assign card_local = "achadinhos-destaque" %}{% include achado-card.html %}{% endif %}{% endfor %}</div>
+  </section>
+  {% endif %}
+  {% assign card_local = "achadinhos" %}
+  {% for dep in site.data.shopee_categorias %}{% assign dep_nome = dep.nome %}{% assign total = 0 %}{% for g in dep.grupos %}{% assign grupo = items | where: "keyword", g.keyword %}{% assign total = total | plus: grupo.size %}{% endfor %}
+  {% if total > 0 %}
+  <section class="achados-dep" aria-labelledby="{{ dep.slug }}">
+    <div class="achados-dep-topo"><h2 id="{{ dep.slug }}">{{ dep.nome }}</h2><p>{{ dep.resumo }}</p>
+    {% if dep.guias %}<p class="achados-guias">Antes de comprar: {% for guia in dep.guias %}<a href="{{ guia.url }}">{{ guia.texto }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</p>{% endif %}</div>
+    {% for g in dep.grupos %}{% assign grupo_label = g.label %}{% assign grupo = items | where: "keyword", g.keyword %}{% if grupo.size > 0 %}{% assign ids = ranking.ordem[g.keyword] %}{% assign vistos = ids | join: "|" | prepend: "|" | append: "|" %}
+    <section class="achados-grupo" aria-labelledby="{{ g.slug }}"><h3 id="{{ g.slug }}" class="achados-grupo-titulo">{{ g.label }}</h3>
+      <div class="achados-grade" data-limite="4">
+      {% for id in ids %}{% assign item = grupo | where: "item_id", id | first %}{% if item %}{% include achado-card.html %}{% endif %}{% endfor %}
+      {% for item in grupo %}{% assign marca = item.item_id | prepend: "|" | append: "|" %}{% unless vistos contains marca %}{% include achado-card.html %}{% endunless %}{% endfor %}
+      </div></section>
+    {% endif %}{% endfor %}
+  </section>
+  {% endif %}{% endfor %}
+  </div>
+</main>
+<footer>
+  <div class="wrap footer-inner">
+    <div><a class="logo" href="/">Mira<span>Desconto</span></a><p>Informação para escolher melhor.</p></div>
+    <nav aria-label="Informações institucionais"><a href="/catalogo/">Catálogo de tecnologia</a><a href="/blog/">Guias</a><a href="/sobre.html">Sobre</a><a href="/transparencia.html">Transparência</a><a href="/privacidade.html">Privacidade</a></nav>
+  </div>
+</footer>
+<script src="/blog/blog.js?v=20261013audit" defer></script>
+<script src="/achadinhos.js?v=20261217" defer></script>
+<script src="/afiliados.js"></script><script src="/analytics-config.js"></script><script src="/analytics.js?v=20261217shopee"></script>
+</body>
+</html>

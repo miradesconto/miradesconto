@@ -4,6 +4,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "integracoes/shopee"))
 from afiliados import categoria_coerente
+from publicar_candidatos import boa_reputacao
 
 
 class CategoriasTest(unittest.TestCase):
@@ -17,6 +18,11 @@ class CategoriasTest(unittest.TestCase):
         self.assertTrue(categoria_coerente("headset gamer", "Headset gamer USB"))
         self.assertTrue(categoria_coerente("comedouro pet", "Comedouro pet duplo"))
         self.assertTrue(categoria_coerente("prateleira decorativa", "Prateleira decorativa MDF"))
+
+    def test_anuncio_novo_exige_vendas_e_avaliacao(self):
+        self.assertTrue(boa_reputacao({"sales": 50, "ratingStar": "4.5"}))
+        for ruim in ({"sales": 5, "ratingStar": "5"}, {"sales": 900, "ratingStar": "4.1"}, {}):
+            self.assertFalse(boa_reputacao(ruim))
 
 
 if __name__ == "__main__":
