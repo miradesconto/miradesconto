@@ -110,7 +110,7 @@ def render(root=ROOT):
     missing=set(cfg['selectedIds'])-mapping.keys()
     if missing:raise ValueError('Produto da campanha sem destino válido: '+', '.join(sorted(missing)))
     files['_data/ofertas_site.json']=catalogo.dumps(mapping,pretty=True)+'\n'
-    files['docs/pins-pausados.json']=catalogo.dumps(oferta_dados.paused_pins(root,mapping),pretty=True)+'\n'
+    files['docs/pins-pausados.json']=catalogo.dumps(oferta_dados.paused_pins(root,mapping,pin_rows),pretty=True)+'\n'
     files['produtos-extras.js']='// Gerado por integracoes/campanha.py; links confirmados pelo proprietário.\nwindow.MIRA_EXTRA_PRODUCTS = '+catalogo.dumps(extras)+';\nif (window.MIRA_DATA && window.MiraAffiliate) window.MIRA_DATA.products = window.MiraAffiliate.merge(window.MIRA_DATA.products);\n'
     files['docs/pinterest-destinos.json']=catalogo.dumps(pin_rows,pretty=True)+'\n'
     return files

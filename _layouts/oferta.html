@@ -20,7 +20,7 @@
 <p class="offer-eyebrow">{{ p.category | escape }} · {{ p.store | escape }}</p>
 <h1 class="offer-title">{{ p.shortName | escape }}</h1>
 {% if paused %}
-<div class="offer-paused" role="status"><strong>Este anúncio está pausado na loja.</strong> {% if p.related.size > 0 %}Veja abaixo opções parecidas que estão disponíveis.{% else %}<a href="/catalogo/">Ver todo o catálogo →</a>{% endif %}</div>
+<div class="offer-paused" role="status"><strong>{% if p.availability == 'paused' %}Este anúncio está pausado na loja.{% else %}Este anúncio não está disponível no momento.{% endif %}</strong> {% if p.related.size > 0 %}Veja abaixo opções parecidas que estão disponíveis.{% else %}<a href="/catalogo/">Ver todo o catálogo →</a>{% endif %}</div>
 {% else %}
 <div class="offer-pricebox">
 {% if show_price %}{% if p.oldPriceText %}<p class="offer-old"><s>{{ p.oldPriceText }}</s> <span>preço anterior informado pela loja</span></p>{% endif %}

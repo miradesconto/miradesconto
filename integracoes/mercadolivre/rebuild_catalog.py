@@ -87,7 +87,9 @@ def refresh_one(old: dict[str, Any], collected_at: str) -> tuple[dict[str, Any] 
     previous = old.get("price")
     if isinstance(previous, (int, float)) and not isinstance(previous, bool) and previous > 0:
         if abs(price / previous - 1) > 0.5:
-            return None, {"id": item_id, "reason": "price_jump_requires_review"}
+            # The card is live again: report it so a previous "paused" status is cleared.
+            return None, {"id": item_id, "reason": "price_jump_requires_review",
+                          "listingStatus": "active", "listingStatusCheckedAt": stamp}
     old_price = observation["oldPrice"]
     discount = round((1 - price / old_price) * 100, 4) if old_price else None
     checked = datetime.fromisoformat(collected_at)

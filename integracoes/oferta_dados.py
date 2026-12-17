@@ -67,15 +67,17 @@ def history_summary(observations: list[dict]) -> dict | None:
     if len(daily) < 2:
         return None
     prices = [daily[day] for day in sorted(daily)]
-    low, high = min(prices), max(prices)
+    observed = [price for _, price in window]
+    low, high = min(observed), max(observed)
     avg = round(sum(price for _, price in window) / len(window), 2)
     count = len(prices)
     if count > MAX_POINTS:
         picks = sorted({round(i * (count - 1) / (MAX_POINTS - 1)) for i in range(MAX_POINTS)})
         prices = [prices[i] for i in picks]
     span = len(prices) - 1
+    top, bottom = max(prices), min(prices)
     points = [{'x': round(100 * i / span, 2),
-               'y': 50 if high == low else round(100 * (high - price) / (high - low), 2)}
+               'y': 50 if top == bottom else round(100 * (top - price) / (top - bottom), 2)}
               for i, price in enumerate(prices)]
     return {'days': count, 'observations': len(window),
             'min': low, 'avg': avg, 'max': high,
@@ -118,24 +120,33 @@ def _strings(value):
             yield from _strings(inner)
 
 
-def paused_pins(root: Path, offers: dict[str, dict]) -> list[dict]:
+def paused_pins(root: Path, offers: dict[str, dict], destinations: list | None = None) -> list[dict]:
     by_link = {o.get('affiliateUrl'): key for key, o in offers.items() if o.get('affiliateUrl')}
-    files = [root / 'docs/pinterest-destinos.json']
+    # The destinations file is an output of the same generation run: use the
+    # current rows when given, so the report never lags one run behind.
+    sources = []
+    if destinations is not None:
+        sources.append(('docs/pinterest-destinos.json', destinations))
+    else:
+        sources.append(('docs/pinterest-destinos.json', root / 'docs/pinterest-destinos.json'))
     folder = root / 'integracoes/pinterest'
     if folder.is_dir():
-        files += sorted(folder.rglob('*.json'))
+        sources += [(path.relative_to(root).as_posix(), path) for path in sorted(folder.rglob('*.json'))]
     rows = set()
-    for path in files:
-        if not path.is_file():
-            continue
-        try:
-            data = json.loads(path.read_text(encoding='utf-8'))
-        except (ValueError, UnicodeDecodeError):
-            continue
+    for name, source in sources:
+        if isinstance(source, Path):
+            if not source.is_file():
+                continue
+            try:
+                data = json.loads(source.read_text(encoding='utf-8'))
+            except (ValueError, UnicodeDecodeError):
+                continue
+        else:
+            data = source
         for text in _strings(data):
             match = OFFER_PATH.search(text)
             key = match.group(1).upper() if match else by_link.get(text)
             offer = offers.get(key) if key else None
             if offer and offer.get('availability') in ('paused', 'unavailable'):
-                rows.add((key, path.relative_to(root).as_posix(), text, offer.get('name', ''), offer['availability']))
+                rows.add((key, name, text, offer.get('name', ''), offer['availability']))
     return [{'id': i, 'file': f, 'url': u, 'name': n, 'status': s} for i, f, u, n, s in sorted(rows)]

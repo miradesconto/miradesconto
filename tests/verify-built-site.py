@@ -226,6 +226,8 @@ for file in sorted((source / '_ofertas').glob('*.md')):
     if item['availability'] != 'available':
         assert 'data-link-location="offer-main"' not in html, key
         assert offer.get('availability', '').endswith('OutOfStock'), key
+        if item['availability'] == 'unavailable':
+            assert 'pausado na loja' not in html, key
     else:
         assert 'data-link-location="offer-main"' in html, key
     crumbs = re.search(r'<nav class="offer-crumbs".*?</nav>', html, re.S)

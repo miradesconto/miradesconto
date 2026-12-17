@@ -56,6 +56,15 @@ class ListingStatusTests(unittest.TestCase):
         self.assertEqual(result['listingStatus'], 'active')
         self.assertEqual(result['listingStatusCheckedAt'], result['priceCheck']['checkedAt'])
 
+    def test_resumed_listing_with_price_jump_clears_pause(self):
+        old = {'id': 'MLB5174506341', 'price': 100.0, 'affiliateUrl': 'https://meli.la/x', 'productUrl': URL,
+               'listingStatus': 'paused', 'listingStatusCheckedAt': '2026-12-15T10:00:00+00:00'}
+        with patch.object(rebuild_catalog, 'fetch_affiliate_page', return_value=('u', card(False))):
+            result, error = rebuild_catalog.refresh_one(dict(old), '2026-12-16T22:00:00+00:00')
+        self.assertIsNone(result)
+        self.assertEqual(error['listingStatus'], 'active')
+        self.assertEqual(error['listingStatusCheckedAt'], '2026-12-16T22:00:00+00:00')
+
     def test_catalog_accepts_listing_status(self):
         catalog = catalogo.read_json(ROOT / 'dados/catalogo.json')
         target = catalog['products'][0]

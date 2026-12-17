@@ -38,12 +38,18 @@ class OfertaDadosTests(unittest.TestCase):
     def test_history_summary(self):
         h = history_summary([obs(0, 100), obs(1, 130, 8), obs(1, 120, 20), obs(2, 80)])
         self.assertEqual((h['days'], h['observations']), (3, 4))
-        self.assertEqual((h['min'], h['max']), (80, 120))
+        self.assertEqual((h['min'], h['max']), (80, 130))
         self.assertEqual(h['minText'], 'R$ 80,00')
         self.assertEqual(len(h['points']), 3)
         self.assertEqual((h['points'][0]['x'], h['points'][-1]['x']), (0, 100))
         self.assertEqual(h['points'][1]['y'], 0)
         self.assertEqual(h['points'][2]['y'], 100)
+
+    def test_history_range_uses_all_observations(self):
+        h = history_summary([obs(0, 100, 8), obs(0, 200, 20), obs(1, 200)])
+        self.assertEqual((h['min'], h['max']), (100, 200))
+        self.assertLessEqual(h['min'], h['avg'])
+        self.assertLessEqual(h['avg'], h['max'])
 
     def test_history_none_when_insufficient(self):
         self.assertIsNone(history_summary([obs(0, 10), obs(0, 11, 18)]))
@@ -91,6 +97,17 @@ class OfertaDadosTests(unittest.TestCase):
         self.assertEqual([(r['id'], r['file'], r['status']) for r in rows],
                          [('MLB1', 'docs/pinterest-destinos.json', 'paused'),
                           ('MLB2', 'integracoes/pinterest/fila.json', 'unavailable')])
+
+    def test_paused_pins_prefers_current_destinations(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'docs').mkdir()
+            (root / 'docs/pinterest-destinos.json').write_text(json.dumps([
+                {'destination': 'https://miradesconto.com.br/oferta/mlb9/?utm_campaign=velho'}]), encoding='utf-8')
+            offers = {'MLB1': {'name': 'Um', 'availability': 'paused'},
+                      'MLB9': {'name': 'Nove', 'availability': 'paused'}}
+            rows = paused_pins(root, offers, [{'destination': 'https://miradesconto.com.br/oferta/mlb1/?utm_campaign=oferta'}])
+        self.assertEqual([(r['id'], r['file']) for r in rows], [('MLB1', 'docs/pinterest-destinos.json')])
 
     def test_paused_pins_without_folders(self):
         with tempfile.TemporaryDirectory() as tmp:

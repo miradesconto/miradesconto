@@ -67,7 +67,7 @@ jobs:
         run: |
           python integracoes/catalogo.py generate
           python integracoes/campanha.py
-          git diff --exit-code -- produtos.js catalogo _data/produtos.json _ofertas _data/ofertas_site.json produtos-extras.js docs/pinterest-destinos.json
+          git diff --exit-code -- produtos.js catalogo _data/produtos.json _ofertas _data/ofertas_site.json produtos-extras.js docs/pinterest-destinos.json docs/pins-pausados.json
       - name: Construir prévia estática
         uses: actions/jekyll-build-pages@v1
         with:
