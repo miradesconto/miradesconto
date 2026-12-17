@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 
-from afiliados import ApiError, Shopee, brl, quoted, short_link, tokens
+from afiliados import ApiError, Shopee, brl, quoted, short_link, tokens, categoria_coerente
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "_data/shopee_gamer_publicados.json"
@@ -64,7 +64,7 @@ def prepare(preview, bundle):
                 raise ValueError("anúncio não confirmado")
             title = node.get("productName") or ""
             keyword = candidate["matched_keyword"]
-            if not tokens(keyword) or not tokens(keyword) <= tokens(title):
+            if not tokens(keyword) or not categoria_coerente(keyword, title):
                 raise ValueError("categoria divergente")
             low, high = brl(node.get("priceMin")), brl(node.get("priceMax"))
             if not low or not high or float(low) > float(high) or not title.strip():
