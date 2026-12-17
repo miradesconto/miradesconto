@@ -107,6 +107,9 @@
   }
 
   document.addEventListener('click', track, {capture:true});
+  document.addEventListener('auxclick', event => {
+    if (event.button === 1) track(event);
+  }, {capture:true});
   document.addEventListener('click', event => {
     if (event.target?.closest?.('[data-analytics-preferences]')) showBanner();
   });

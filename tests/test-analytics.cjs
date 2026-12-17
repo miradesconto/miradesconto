@@ -86,3 +86,19 @@ console.log('OK: consent, exact product attribution, editorial metadata and shar
   assert.equal(state.window.dataLayer.at(-1)[2].affiliate_platform, 'shopee');
   console.log('OK: plataforma e links patrocinados Shopee');
 }
+
+{
+  const state = run('G-ABCDE12345', 'granted');
+  const link = {href:'https://meli.la/abc',dataset:{},closest:()=>null,textContent:'Oferta'};
+  const event = {target:{closest:()=>link}};
+  const count = state.window.dataLayer.length;
+  state.listeners.auxclick[0]({...event,button:2});
+  assert.equal(state.window.dataLayer.length,count,'Right click must not count');
+  state.listeners.auxclick[0]({...event,button:1});
+  assert.equal(state.window.dataLayer.length,count+1);
+  assert.equal(state.window.dataLayer.at(-1)[1],'affiliate_click');
+  const denied = run('G-ABCDE12345','denied');
+  denied.listeners.auxclick[0]({...event,button:1});
+  assert.equal(denied.window.dataLayer,undefined);
+  console.log('OK: clique do meio e consentimento');
+}

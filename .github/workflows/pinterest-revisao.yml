@@ -1,0 +1,52 @@
+name: Revisão visual de Pin MiraDesconto — identidade geral
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/pinterest-revisao.yml]
+permissions:
+  contents: write
+concurrency:
+  group: pinterest-revisao
+  cancel-in-progress: false
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'pillow>=10,<12' 'playwright>=1.45,<2'
+      - run: python -m playwright install --with-deps chromium
+      - name: Renderizar para revisão sem publicar
+        run: |
+          python - <<'PY'
+          import json, sys
+          from pathlib import Path
+          from urllib.request import urlopen
+          sys.path.insert(0, 'integracoes/pinterest')
+          from escala.arte import render, imagem_ok
+          rows = json.loads(Path('_data/shopee_gamer_publicados.json').read_text())
+          row = next(r for r in rows if r['item_id'] == '58267485793')
+          assert row['affiliate_url'] == 'https://s.shopee.com.br/6L6pzvSm7v'
+          with urlopen(row['image_url'], timeout=30) as response:
+              photo = response.read(8 * 1024 * 1024 + 1)
+          if len(photo) > 8 * 1024 * 1024 or not imagem_ok(photo):
+              raise ValueError('Foto original insuficiente para o padrão visual')
+          item = {'linha1':'Potes de vidro', 'linha2':'com tampa de bambu',
+                  'subtitulo':'Organização de mantimentos', 'pilulas':['Vidro', 'Tampa de bambu']}
+          render(item, photo, 'assets/pinterest/revisao/potes-vidro-58267485793.png')
+          PY
+      - name: Registrar arte para inspeção
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/pinterest/revisao/potes-vidro-58267485793.png
+          if ! git diff --cached --quiet; then
+            git commit -m 'Disponibiliza arte de potes para revisão visual'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
