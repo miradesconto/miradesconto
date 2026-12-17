@@ -13,7 +13,19 @@
       "sha256": "beaabfb7e8352bd3d52c0fbd9f3ae7737de996c4a311b6b9bdd5b135306ea79c",
       "confirmed_channel": true,
       "approved": true
+    },
+    {
+      "key": "potes-vidro-bambu-58267485793",
+      "merchant": "shopee",
+      "affiliate": "https://s.shopee.com.br/6L6pzvSm7v",
+      "link": "https://s.shopee.com.br/6L6pzvSm7v",
+      "title": "Potes de vidro com tampa de bambu para mantimentos",
+      "description": "Conheça o kit de potes de vidro com tampa de bambu para organizar mantimentos. Confira as medidas e a quantidade na opção escolhida na Shopee. Publicidade, link de afiliado.",
+      "image": "assets/pinterest/revisao/potes-vidro-58267485793.png",
+      "sha256": "418d9c3c389ae7ffb653282a3c2e1871e3047a60a752e1b6297c51487b5f278b",
+      "confirmed_channel": true,
+      "approved": true
     }
   ],
-  "reviewedAt": "2026-11-20"
+  "reviewedAt": "2026-12-16"
 }
