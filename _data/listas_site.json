@@ -1201,6 +1201,30 @@
         "priceCheckedText": "17/12/2026 às 13h53"
       },
       {
+        "id": "shopee-8215108170",
+        "itemId": "8215108170",
+        "shortName": "Nécessaire Frasqueira Transparente WashBag Necessaires Estojo Grande",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/LpeEumpKK",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvaoysxtzo0h9f",
+        "price": 17.99,
+        "priceText": "R$ 17,99",
+        "priceCheckedAt": "2026-12-17T17:16:47.493848+00:00",
+        "priceCheckedText": "17/12/2026 às 14h16"
+      },
+      {
+        "id": "shopee-22495017208",
+        "itemId": "22495017208",
+        "shortName": "ANA1108 Kit Mini Rosa Frascos para Viagem Organizador Shampoo",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/9KkSw3ipN9",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mpf5le3f25muab",
+        "price": 12.99,
+        "priceText": "a partir de R$ 12,99",
+        "priceCheckedAt": "2026-12-17T17:16:40.922783+00:00",
+        "priceCheckedText": "17/12/2026 às 14h16"
+      },
+      {
         "id": "shopee-58217160954",
         "itemId": "58217160954",
         "shortName": "Necessaire Feminina de couro Personalizada com Inicial Box Porta",
@@ -1273,7 +1297,7 @@
         "priceCheckedText": "17/12/2026 às 13h53"
       }
     ],
-    "count": 18,
+    "count": 20,
     "thin": false
   },
   "volta-as-aulas": {
@@ -2272,6 +2296,42 @@
     ],
     "items": [
       {
+        "id": "shopee-43985198558",
+        "itemId": "43985198558",
+        "shortName": "Monitor Gamer LG 24\" IPS FHD 144Hz 1ms - 24U411B-B",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/1BOlD3rrEa",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82590-muchi6jlkr9f11",
+        "price": 629.9,
+        "priceText": "R$ 629,90",
+        "priceCheckedAt": "2026-12-17T17:16:42.804658+00:00",
+        "priceCheckedText": "17/12/2026 às 14h16"
+      },
+      {
+        "id": "shopee-58213922919",
+        "itemId": "58213922919",
+        "shortName": "PC Gamer Forge, AMD Ryzen 5 5500F, RX 580 8GB, 16GB DDR4, SSD 480GB",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/9pgjWwdoSa",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258y-mqf3uikftogd20",
+        "price": 5226.9,
+        "priceText": "R$ 5.226,90",
+        "priceCheckedAt": "2026-12-17T17:16:33.649899+00:00",
+        "priceCheckedText": "17/12/2026 às 14h16"
+      },
+      {
+        "id": "shopee-58257535348",
+        "itemId": "58257535348",
+        "shortName": "Placa de Vídeo Mancer GeForce RTX 2060 Super Heimdall X, 8GB, GDDR6",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/40iwbeHCUg",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8262u-mm7v8phfa1agc8",
+        "price": 2818.68,
+        "priceText": "R$ 2.818,68",
+        "priceCheckedAt": "2026-12-17T17:16:43.472376+00:00",
+        "priceCheckedText": "17/12/2026 às 14h16"
+      },
+      {
         "id": "shopee-58203395564",
         "itemId": "58203395564",
         "shortName": "Placa de Video MSI GeForce RTX 3050 LP OC Edition, 6GB, GDDR6, 96-bit",
@@ -2522,42 +2582,6 @@
         "priceText": "R$ 3.776,00",
         "priceCheckedAt": "2026-12-16T14:52:26+00:00",
         "priceCheckedText": "16/12/2026 às 11h52"
-      },
-      {
-        "id": "MLB4604524838",
-        "shortName": "Notebook ASUS VivoBook Go 15, AMD Ryzen 5 7520U, 8GB RAM, 512GB SSD",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/2Dqkc89",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_737034-MLU75570682760_042024-T.webp",
-        "detailUrl": "/oferta/mlb4604524838/",
-        "price": 3311.0,
-        "priceText": "R$ 3.311,00",
-        "priceCheckedAt": "2026-12-17T02:48:58+00:00",
-        "priceCheckedText": "16/12/2026 às 23h48"
-      },
-      {
-        "id": "MLB4196187967",
-        "shortName": "Notebook Gamer 15.6\" Acer Nitro V 15 Processador Intel Core i7 de 13ª",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/2UH9rtz",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_903344-MLA99495653410_112025-T.webp",
-        "detailUrl": "/oferta/mlb4196187967/",
-        "price": 9935.0,
-        "priceText": "R$ 9.935,00",
-        "priceCheckedAt": "2026-12-11T09:42:30+00:00",
-        "priceCheckedText": "11/12/2026 às 06h42"
-      },
-      {
-        "id": "MLB5772874118",
-        "shortName": "Notebook Acer Aspire Go 15 i7-13620H 16 GB 512 GB SSD Full HD",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/2HFXYWD",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_707936-MLA116704651852_092026-T.webp",
-        "detailUrl": "/oferta/mlb5772874118/",
-        "price": 5299.0,
-        "priceText": "R$ 5.299,00",
-        "priceCheckedAt": "2026-11-19T08:45:29+00:00",
-        "priceCheckedText": "19/11/2026 às 05h45"
       }
     ],
     "count": 24,
