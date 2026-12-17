@@ -8,6 +8,7 @@ import argparse
 import json
 import re
 import sys
+from datetime import datetime
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from urllib.parse import urlencode
@@ -21,6 +22,8 @@ LIMIT = 24
 MIN_ITEMS = 3
 SITE = 'https://miradesconto.com.br'
 LIST_LINK = re.compile(r'/lista/([a-z0-9-]+)/')
+PINNED_STATUS = {'published', 'existing', 'uncertain'}
+TAGS = re.compile(r'[<>]')
 PRIVATE = ('sales', 'rank')
 
 
@@ -36,7 +39,7 @@ def shopee_item(row: dict) -> dict | None:
     item_id = str(row.get('item_id') or '')
     if not item_id or not row.get('title') or not row.get('image_url') or not row.get('affiliate_url'):
         return None
-    item = {'id': 'shopee-' + item_id, 'itemId': item_id, 'shortName': oferta_dados.short_name(row['title']),
+    item = {'id': 'shopee-' + item_id, 'itemId': item_id, 'shortName': TAGS.sub('', oferta_dados.short_name(row['title'])),
             'store': 'Shopee', 'affiliateUrl': row['affiliate_url'], 'imageUrl': row['image_url'],
             'sales': row.get('sales') if isinstance(row.get('sales'), int) else 0}
     low, high = _price(row.get('price_min_brl')), _price(row.get('price_max_brl'))
@@ -55,7 +58,7 @@ def shopee_item(row: dict) -> dict | None:
 def ml_item(offer: dict) -> dict | None:
     if offer.get('availability') != 'available':
         return None
-    item = {'id': offer['id'], 'shortName': offer.get('shortName') or offer['name'], 'store': offer.get('store') or 'Mercado Livre',
+    item = {'id': offer['id'], 'shortName': TAGS.sub('', offer.get('shortName') or offer['name']), 'store': offer.get('store') or 'Mercado Livre',
             'affiliateUrl': offer['affiliateUrl'], 'imageUrl': offer.get('imageUrl'), 'detailUrl': offer.get('landingUrl'),
             'rank': offer.get('rank') if isinstance(offer.get('rank'), int) else 10 ** 6}
     if offer.get('priceVerified') and offer.get('priceText'):
@@ -68,13 +71,15 @@ def pinned_items(state: dict) -> dict[str, str]:
     pinned = {}
     for key, post in sorted((state or {}).get('posts', {}).items()):
         match = LIST_LINK.search(str(post.get('link') or ''))
-        if post.get('status') == 'published' and match:
+        if post.get('status') in PINNED_STATUS and match:
             pinned[str(key)] = match.group(1)
     return pinned
 
 
 def _order(item):
-    day = int(item['priceCheckedAt'][:10].replace('-', '')) if 'price' in item else 0
+    day = 0
+    if 'price' in item:  # dia de Brasília, como as datas mostradas no site
+        day = int(datetime.fromisoformat(item['priceCheckedAt']).astimezone(oferta_dados.BRASILIA).strftime('%Y%m%d'))
     tie = -item['sales'] if 'sales' in item else item.get('rank', 10 ** 6)
     return (0 if 'price' in item else 1, -day, tie, item['id'])
 

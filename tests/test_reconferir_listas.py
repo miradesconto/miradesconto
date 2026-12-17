@@ -61,6 +61,17 @@ class ReconferirTests(unittest.TestCase):
         self.assertEqual(len(api.chamadas), 3)
         self.assertEqual(resumo['atualizados'], 3)
 
+    def test_aplicar_reaplica_por_item_id(self):
+        novos = {'2': {'price_min_brl': '7.00', 'price_max_brl': '7.00', 'checked_at': AGORA.isoformat()}}
+        rows = rl.aplicar([row(1), row(2), row(3)], novos)
+        self.assertEqual(rows[1]['price_min_brl'], '7.00')
+        self.assertEqual(rows[1]['sales'], 5)
+        self.assertEqual(rows[0], row(1))
+
+    def test_resumo_traz_os_novos_precos(self):
+        _, resumo = rl.refresh([row(1)], {'shopee-1'}, ApiFalsa(precos={'1': '3.00'}), AGORA, pause=0)
+        self.assertEqual(resumo['novos']['1']['price_min_brl'], '3.00')
+
     def test_preco_invalido_tira_o_preco(self):
         api = ApiFalsa(precos={'1': '0'})
         rows, _ = rl.refresh([row(1)], {'shopee-1'}, api, AGORA, pause=0)

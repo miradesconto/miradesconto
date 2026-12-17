@@ -60,13 +60,28 @@ def _git(*args, raiz=ROOT):
     return r.stdout.strip()
 
 
-def salvar_estado(state, path=STATE, git=None, raiz=ROOT, tentativas=3):
-    """Grava, commita e envia o estado. Se a main andou, refaz sobre ela só se ninguém mexeu neste arquivo."""
+def gerar_listas(raiz):
+    """Regenera as listas do site (o achado fixado pelo pin vai no mesmo commit do estado)."""
+    if not (raiz / "dados/listas.json").exists():
+        return []
+    sys.path.insert(0, str(raiz / "integracoes"))
+    import listas
+    listas.generate(root=raiz)
+    return ["_data/listas_site.json", "_listas", "docs/pinterest-listas.json"]
+
+
+def salvar_estado(state, path=STATE, git=None, raiz=ROOT, tentativas=3, gerar=gerar_listas):
+    """Grava estado e listas num só commit e envia. Se a main andou, refaz sobre ela só se ninguém mexeu no estado."""
     git = git or (lambda *a: _git(*a, raiz=raiz))
-    path.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     rel = path.relative_to(raiz).as_posix()
-    git("add", "--", rel)
-    git("commit", "-m", "Pinterest escala: registra estado da publicação", "--", rel)
+
+    def gravar():
+        path.write_bytes((json.dumps(state, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
+        arquivos = [rel, *gerar(raiz)]
+        git("add", "--", *arquivos)
+        git("commit", "-m", "Pinterest escala: registra estado da publicação", "--", *arquivos)
+
+    gravar()
     for _ in range(tentativas):
         try:
             git("push", "origin", "HEAD:main")
@@ -75,7 +90,9 @@ def salvar_estado(state, path=STATE, git=None, raiz=ROOT, tentativas=3):
             git("fetch", "origin", "main")
             if git("rev-parse", f"origin/main:{rel}") != git("rev-parse", f"HEAD~1:{rel}"):
                 raise RuntimeError("Outro processo alterou o estado do Pinterest; automação pausada.")
-            git("rebase", "origin/main")
+            # Listas são geradas: em vez de rebase (conflito certo), alinha com a main e gera de novo.
+            git("reset", "--hard", "origin/main")
+            gravar()
     raise RuntimeError("Não foi possível enviar o estado do Pinterest.")
 
 

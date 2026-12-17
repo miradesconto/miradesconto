@@ -110,7 +110,19 @@ class ListasTests(unittest.TestCase):
             '1': {'status': 'published', 'link': 'https://miradesconto.com.br/lista/achados-pet/?item=shopee-1#p-shopee-1'},
             '2': {'status': 'existing', 'link': 'https://miradesconto.com.br/lista/viagem/?item=shopee-2'},
             '3': {'status': 'published', 'link': 'https://s.shopee.com.br/abc'}}}
-        self.assertEqual(listas.pinned_items(state), {'1': 'achados-pet'})
+        self.assertEqual(listas.pinned_items(state), {'1': 'achados-pet', '2': 'viagem'})
+
+    def test_nome_sem_tags(self):
+        item = listas.shopee_item({**row(1), 'title': 'Fone </script><script>alert(1)</script> Bom'})
+        self.assertNotIn('<', item['shortName'])
+        self.assertNotIn('>', item['shortName'])
+
+    def test_dia_de_brasilia_na_ordem(self):
+        # 01h UTC do dia 16 ainda é dia 15 em Brasília: empata com o das 20h UTC do dia 15 e desempata pelas vendas.
+        madrugada = row(1, at='2026-12-16T01:00:00+00:00', sales=1)
+        noite = row(2, at='2026-12-15T20:00:00+00:00', sales=50)
+        a, _ = listas.build_lists(DEFS, [madrugada, noite], {}, {})
+        self.assertEqual([x['id'] for x in a['items']], ['shopee-2', 'shopee-1'])
 
     def test_thin_list(self):
         a, _ = listas.build_lists(DEFS, [row(1), row(2)], {}, {})

@@ -469,10 +469,18 @@ class PublicadorTests(unittest.TestCase):
                 return "blob-igual"
             return ""
         caminho = Path(self.tmp.name) / "estado.json"
-        self.publicar.salvar_estado({"schemaVersion": 1, "posts": {}}, path=caminho, git=git, raiz=Path(self.tmp.name))
+        geracoes = []
+        gerar = lambda raiz: geracoes.append(raiz) or ["_data/listas_site.json"]
+        self.publicar.salvar_estado({"schemaVersion": 1, "posts": {}}, path=caminho, git=git, raiz=Path(self.tmp.name),
+                                    gerar=gerar)
         nomes = [c[0] for c in chamadas]
         self.assertEqual(nomes.count("push"), 2)
-        self.assertIn("rebase", nomes)
+        self.assertNotIn("rebase", nomes)
+        self.assertIn(("reset", "--hard", "origin/main"), chamadas)
+        self.assertEqual(len(geracoes), 2)  # lista regenerada também depois de alinhar com a main
+        commits = [c for c in chamadas if c[0] == "commit"]
+        self.assertEqual(len(commits), 2)
+        self.assertTrue(all("_data/listas_site.json" in c and "estado.json" in c for c in commits))
 
     def test_salvar_estado_desiste_se_outro_mexeu_no_estado(self):
         blobs = iter(["blob-novo", "blob-antigo"])

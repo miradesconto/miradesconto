@@ -263,7 +263,7 @@ for slug, lst in lists_data.items():
     assert ('noindex' in re.search(r'<meta name="robots" content="([^"]+)"', html)[1]) == bool(lst['thin']), key
     for tag in re.findall(r'<a [^>]*data-link-location="list-item"[^>]*>', html):
         assert 'sponsored' in tag and 'data-item-id=' in tag, (key, tag)
-    assert 'vendid' not in html.lower(), key
+    assert not re.search(r'\d[\d.,]*\s*(mil\s+)?vendid', html, re.I), (key, 'contagem de vendas na página')
     for href in p.links:
         u = urlsplit(href)
         if u.scheme or u.netloc:

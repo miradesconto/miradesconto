@@ -6,6 +6,7 @@ título e foto continuam vindo da coleta diária.
 """
 from __future__ import annotations
 
+import argparse
 import json
 import os
 import sys
@@ -41,19 +42,36 @@ def refresh(rows, listed_ids, api, now, pause=0.5, limit=250):
                                       'checked_at': now.isoformat()}
     if alvos and len(erros) == len(alvos):
         raise SystemExit(f'API da Shopee falhou em todas as {len(alvos)} consultas; nada foi gravado.')
-    saida = [{**r, **novos[str(r.get('item_id'))]} if str(r.get('item_id')) in novos else r for r in rows]
-    return saida, {'consultados': len(alvos), 'atualizados': len(novos),
-                   'nao_encontrados': nao_encontrados, 'erros': erros}
+    return aplicar(rows, novos), {'consultados': len(alvos), 'atualizados': len(novos),
+                                  'nao_encontrados': nao_encontrados, 'erros': erros, 'novos': novos}
+
+
+def aplicar(rows, novos):
+    """Põe os preços reconferidos nas linhas, pelo item_id (serve também para refazer sobre uma main mais nova)."""
+    return [{**r, **novos[str(r.get('item_id'))]} if str(r.get('item_id')) in novos else r for r in rows]
+
+
+def gravar(rows):
+    DADOS.write_bytes((json.dumps(rows, ensure_ascii=False, indent=2) + '\n').encode('utf-8'))
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--novos', help='arquivo onde guardar os preços reconferidos')
+    parser.add_argument('--aplicar', help='reaplica preços guardados com --novos, sem consultar a API')
+    args = parser.parse_args()
     rows = json.loads(DADOS.read_text(encoding='utf-8'))
+    if args.aplicar:
+        gravar(aplicar(rows, json.loads(Path(args.aplicar).read_text(encoding='utf-8'))))
+        return
     listas = json.loads(LISTAS.read_text(encoding='utf-8'))
     ids = {item['id'] for lista in listas.values() for item in lista['items'] if not item.get('missing')}
     api = Shopee(os.getenv('SHOPEE_APP_ID', ''), os.getenv('SHOPEE_APP_SECRET', ''))
     saida, resumo = refresh(rows, ids, api, datetime.now(timezone.utc).replace(microsecond=0))
-    DADOS.write_bytes((json.dumps(saida, ensure_ascii=False, indent=2) + '\n').encode('utf-8'))
-    print(json.dumps(resumo, ensure_ascii=False))
+    gravar(saida)
+    if args.novos:
+        Path(args.novos).write_text(json.dumps(resumo['novos'], ensure_ascii=False), encoding='utf-8')
+    print(json.dumps({k: v for k, v in resumo.items() if k != 'novos'}, ensure_ascii=False))
 
 
 if __name__ == '__main__':

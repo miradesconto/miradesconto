@@ -17,78 +17,6 @@
     "mlCategories": [],
     "items": [
       {
-        "id": "shopee-58221873600",
-        "itemId": "58221873600",
-        "shortName": "Mouse Gamer sem Fio Attack Shark X11 com Base de Carregamento",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/115JtHY3z7",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258f-muxgu63quqkk86",
-        "price": 166.66,
-        "priceText": "R$ 166,66",
-        "priceCheckedAt": "2026-12-17T00:04:59.769412+00:00",
-        "priceCheckedText": "16/12/2026 às 21h04"
-      },
-      {
-        "id": "shopee-58202227716",
-        "itemId": "58202227716",
-        "shortName": "Headset Gamer Redragon Zeus Lite, Com fio, Drivers 53mm, Preto",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/4fycG3fIOZ",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zuj-mifyfx5pv9q894",
-        "price": 211.9,
-        "priceText": "R$ 211,90",
-        "priceCheckedAt": "2026-12-17T00:05:33.248378+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
-        "id": "shopee-48662428455",
-        "itemId": "48662428455",
-        "shortName": "Kivee X Basike Teclado Mecânico Switch Vermelho Estrutura em Alumínio",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/4VfC3iTx0W",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mvecq6jwdts0ce",
-        "price": 149.0,
-        "priceText": "R$ 149,00",
-        "priceCheckedAt": "2026-12-17T00:05:02.011400+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
-        "id": "shopee-26337456532",
-        "itemId": "26337456532",
-        "shortName": "ATTACK SHARK X3 Wireless Gaming Mouse Ergonomic PAW3395 26K DPI 200h",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/qlth136HA",
-        "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mhk9qm5yal8g10",
-        "price": 172.99,
-        "priceText": "R$ 172,99",
-        "priceCheckedAt": "2026-12-17T00:05:34.550046+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
-        "id": "shopee-58214867939",
-        "itemId": "58214867939",
-        "shortName": "Fone Headset Gamer Fortrek H2 PRO Conexão P2 / Com LED / Cor Azul e",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/2Vu7g74kMi",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mr0kw4xm2ih21d",
-        "price": 79.0,
-        "priceText": "R$ 79,00",
-        "priceCheckedAt": "2026-12-17T00:06:04.612042+00:00",
-        "priceCheckedText": "16/12/2026 às 21h06"
-      },
-      {
-        "id": "shopee-53360710986",
-        "itemId": "53360710986",
-        "shortName": "Teclado Mecanico Gamer Clanm Snow Walker TK76, RGB, Switch Red",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/9AR1cKbMZq",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-822x3-modhlsrn36rl09",
-        "price": 149.0,
-        "priceText": "R$ 149,00",
-        "priceCheckedAt": "2026-12-17T00:05:36.070107+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
         "id": "shopee-22393975400",
         "itemId": "22393975400",
         "shortName": "MousePad Grande Rosa Desk Pad Couro Gamer Office",
@@ -281,6 +209,18 @@
         "priceCheckedText": "16/12/2026 às 17h24"
       },
       {
+        "id": "shopee-58221873600",
+        "itemId": "58221873600",
+        "shortName": "Mouse Gamer sem Fio Attack Shark X11 com Base de Carregamento",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/115JtHY3z7",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258f-muxgu63quqkk86",
+        "price": 166.66,
+        "priceText": "R$ 166,66",
+        "priceCheckedAt": "2026-12-17T00:04:59.769412+00:00",
+        "priceCheckedText": "16/12/2026 às 21h04"
+      },
+      {
         "id": "shopee-22394833120",
         "itemId": "22394833120",
         "shortName": "Microfone Gamer Fifine SuperFrame Edition SFM1 RGB USB Black Com Braço",
@@ -293,6 +233,18 @@
         "priceCheckedText": "16/12/2026 às 17h24"
       },
       {
+        "id": "shopee-58202227716",
+        "itemId": "58202227716",
+        "shortName": "Headset Gamer Redragon Zeus Lite, Com fio, Drivers 53mm, Preto",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/4fycG3fIOZ",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zuj-mifyfx5pv9q894",
+        "price": 211.9,
+        "priceText": "R$ 211,90",
+        "priceCheckedAt": "2026-12-17T00:05:33.248378+00:00",
+        "priceCheckedText": "16/12/2026 às 21h05"
+      },
+      {
         "id": "shopee-23094807799",
         "itemId": "23094807799",
         "shortName": "Microfone Gamer Condensador Fifine SuperFrame Edition SFM2 USB RGB",
@@ -303,6 +255,54 @@
         "priceText": "R$ 144,99",
         "priceCheckedAt": "2026-12-16T20:24:06+00:00",
         "priceCheckedText": "16/12/2026 às 17h24"
+      },
+      {
+        "id": "shopee-48662428455",
+        "itemId": "48662428455",
+        "shortName": "Kivee X Basike Teclado Mecânico Switch Vermelho Estrutura em Alumínio",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/4VfC3iTx0W",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mvecq6jwdts0ce",
+        "price": 149.0,
+        "priceText": "R$ 149,00",
+        "priceCheckedAt": "2026-12-17T00:05:02.011400+00:00",
+        "priceCheckedText": "16/12/2026 às 21h05"
+      },
+      {
+        "id": "shopee-22498753835",
+        "itemId": "22498753835",
+        "shortName": "Teclado Mecanico Mancer Zarion, Rainbow, ABNT2, Switch Vermelho",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/1gL0fwoXnk",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcw4i2abwegie6",
+        "price": 129.9,
+        "priceText": "R$ 129,90",
+        "priceCheckedAt": "2026-12-16T23:56:50.547212+00:00",
+        "priceCheckedText": "16/12/2026 às 20h56"
+      },
+      {
+        "id": "shopee-26337456532",
+        "itemId": "26337456532",
+        "shortName": "ATTACK SHARK X3 Wireless Gaming Mouse Ergonomic PAW3395 26K DPI 200h",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/qlth136HA",
+        "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mhk9qm5yal8g10",
+        "price": 172.99,
+        "priceText": "R$ 172,99",
+        "priceCheckedAt": "2026-12-17T00:05:34.550046+00:00",
+        "priceCheckedText": "16/12/2026 às 21h05"
+      },
+      {
+        "id": "shopee-58214867939",
+        "itemId": "58214867939",
+        "shortName": "Fone Headset Gamer Fortrek H2 PRO Conexão P2 / Com LED / Cor Azul e",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/2Vu7g74kMi",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mr0kw4xm2ih21d",
+        "price": 79.0,
+        "priceText": "R$ 79,00",
+        "priceCheckedAt": "2026-12-17T00:06:04.612042+00:00",
+        "priceCheckedText": "16/12/2026 às 21h06"
       }
     ],
     "count": 24,
@@ -640,138 +640,6 @@
     "mlCategories": [],
     "items": [
       {
-        "id": "shopee-58261646544",
-        "itemId": "58261646544",
-        "shortName": "Kit Utensílios de Cozinha Silicone com Cabo de Madeira 12 Peças Porta",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/4VfC3lX8hR",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823pe-mou258bitdl8d9",
-        "price": 31.8,
-        "priceText": "R$ 31,80",
-        "priceCheckedAt": "2026-12-17T00:05:44.695181+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
-        "id": "shopee-58207368060",
-        "itemId": "58207368060",
-        "shortName": "Suporte Organizador de Bonés para Guarda-Roupa | Porta Bonés de Parede",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/7pve1r3FHp",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mm3nykc4035z02",
-        "price": 18.0,
-        "priceText": "R$ 18,00",
-        "priceCheckedAt": "2026-12-17T00:05:13.631551+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
-        "id": "shopee-23997605015",
-        "itemId": "23997605015",
-        "shortName": "Escova De Limpeza Mop Rodo Vassoura 2 Em 1 Gap Esfregão Limpa Casa",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/6AnQ2nnX0q",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf2r3pbfh62s3f",
-        "price": 27.95,
-        "priceText": "R$ 27,95",
-        "priceCheckedAt": "2026-12-17T00:05:21.739351+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
-        "id": "shopee-13467855648",
-        "itemId": "13467855648",
-        "shortName": "Kit Organizador de Gaveta Guarda Roupa closet Clean premium para Casa",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/2qWy4hhx7f",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhjptmxwmner40",
-        "price": 35.9,
-        "priceText": "a partir de R$ 35,90",
-        "priceCheckedAt": "2026-12-17T00:05:46.469229+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
-        "id": "shopee-22394380664",
-        "itemId": "22394380664",
-        "shortName": "Escova Elétrica de Limpeza 9 em 1 Recarregável USB-C com Cabo",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/8VBKp7vVaS",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-me6mo7surrwge3",
-        "price": 75.6,
-        "priceText": "R$ 75,60",
-        "priceCheckedAt": "2026-12-17T00:05:53.744925+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
-        "id": "shopee-58264303637",
-        "itemId": "58264303637",
-        "shortName": "Jogo De Cozinha Kit Organizador c/ 5, 11 ou 16 Peças Potes Plásticos +",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/9AR1cIgum8",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m5-mui5917e7ls39b",
-        "price": 17.9,
-        "priceText": "a partir de R$ 17,90",
-        "priceCheckedAt": "2026-12-17T00:05:09.514712+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
-        "id": "shopee-58213881783",
-        "itemId": "58213881783",
-        "shortName": "Kit Organizador De Pia Preto 3 Peças Lixeira Porta Detergente Porta",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/1BOk5dSIZq",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lt-mqe75pxiavi820",
-        "price": 15.99,
-        "priceText": "R$ 15,99",
-        "priceCheckedAt": "2026-12-17T00:05:41.578997+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
-        "id": "shopee-23194446722",
-        "itemId": "23194446722",
-        "shortName": "Escova Sanitária Limpeza Vaso Sanitário Banheiro Com Cabo Suporte Inox",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/6L6qF49lPy",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lq-mr0ahse73pqcd5",
-        "price": 33.96,
-        "priceText": "a partir de R$ 33,96",
-        "priceCheckedAt": "2026-12-17T00:04:45.138163+00:00",
-        "priceCheckedText": "16/12/2026 às 21h04"
-      },
-      {
-        "id": "shopee-58222072212",
-        "itemId": "58222072212",
-        "shortName": "Multiuso Organizador de Cozinha com Rodinhas Armário de Canto Dobrável",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/W93IN0qYl",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mv1khlkwrev79d",
-        "price": 325.9,
-        "priceText": "a partir de R$ 325,90",
-        "priceCheckedAt": "2026-12-17T00:05:07.210158+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
-        "id": "shopee-58201329511",
-        "itemId": "58201329511",
-        "shortName": "Lumai Kit Cozinha 5 Facas Inox Utensílios Silicone Tábua Corte Dupla",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/6AnQ2n18QU",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhriqkhoinlv25",
-        "price": 299.9,
-        "priceText": "a partir de R$ 299,90",
-        "priceCheckedAt": "2026-12-17T00:05:11.353349+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
-        "id": "shopee-58274051564",
-        "itemId": "58274051564",
-        "shortName": "Kit Conjunto 5 Potes Herméticos Aço Inox com Tampa Tigela Bowl Porta",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/BWCtneQLP",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825av-mw04ow1nrzlzcb",
-        "price": 24.88,
-        "priceText": "R$ 24,88",
-        "priceCheckedAt": "2026-12-17T00:05:43.528913+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
         "id": "shopee-58265157481",
         "itemId": "58265157481",
         "shortName": "Escova de Limpeza de Cozinha 2 em 1 com Dispenser de Sabão Lava Louça",
@@ -926,6 +794,138 @@
         "priceText": "a partir de R$ 11,80",
         "priceCheckedAt": "2026-12-16T14:07:35+00:00",
         "priceCheckedText": "16/12/2026 às 11h07"
+      },
+      {
+        "id": "shopee-58258562285",
+        "itemId": "58258562285",
+        "shortName": "Suporte Organizador De Ovos Dispenser Para Geladeira Prático",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/1gL01UGNGp",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zvu-mmvetjba5xq9cb",
+        "price": 15.99,
+        "priceText": "a partir de R$ 15,99",
+        "priceCheckedAt": "2026-12-16T14:07:35+00:00",
+        "priceCheckedText": "16/12/2026 às 11h07"
+      },
+      {
+        "id": "shopee-20197726295",
+        "itemId": "20197726295",
+        "shortName": "Caixa Saco Organizador Cobertor Casaco Guarda Roupa Ecológico",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/BWCebPNcW",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rd3t-m7np9ti1i0ar99",
+        "price": 15.99,
+        "priceText": "a partir de R$ 15,99",
+        "priceCheckedAt": "2026-12-16T20:24:06+00:00",
+        "priceCheckedText": "16/12/2026 às 17h24"
+      },
+      {
+        "id": "shopee-19699867711",
+        "itemId": "19699867711",
+        "shortName": "Nicho de Parede Sobrepor 28x40cm Banheiro Porta Shampoo Sem Obra",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/9V3pPH1vCi",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l8-mqp420kc308z12",
+        "price": 49.9,
+        "priceText": "a partir de R$ 49,90",
+        "priceCheckedAt": "2026-12-16T20:24:06+00:00",
+        "priceCheckedText": "16/12/2026 às 17h24"
+      },
+      {
+        "id": "shopee-22291501948",
+        "itemId": "22291501948",
+        "shortName": "Nicho Para Banheiro E Cozinha Parede Shampoo Sobrepor 30x40cm",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/1BOhTxXe74",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lq-mvhd6q9ixfr7b1",
+        "price": 39.87,
+        "priceText": "a partir de R$ 39,87",
+        "priceCheckedAt": "2026-12-16T20:24:06+00:00",
+        "priceCheckedText": "16/12/2026 às 17h24"
+      },
+      {
+        "id": "shopee-23398869556",
+        "itemId": "23398869556",
+        "shortName": "Nicho De Parede Sobrepor ABS Premium Organizador para",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/9pgfnt0eWo",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mwhau9s4g5j78c",
+        "price": 49.99,
+        "priceText": "a partir de R$ 49,99",
+        "priceCheckedAt": "2026-12-16T20:24:06+00:00",
+        "priceCheckedText": "16/12/2026 às 17h24"
+      },
+      {
+        "id": "shopee-58269705881",
+        "itemId": "58269705881",
+        "shortName": "Painel Ripado Nairóbi Tv até 60 Polegadas Com Nicho Inferior",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/9KkPCy2YXh",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-muiix0jhtczlc9",
+        "price": 249.0,
+        "priceText": "R$ 249,00",
+        "priceCheckedAt": "2026-12-16T20:24:06+00:00",
+        "priceCheckedText": "16/12/2026 às 17h24"
+      },
+      {
+        "id": "shopee-58261646544",
+        "itemId": "58261646544",
+        "shortName": "Kit Utensílios de Cozinha Silicone com Cabo de Madeira 12 Peças Porta",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/4VfC3lX8hR",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823pe-mou258bitdl8d9",
+        "price": 31.8,
+        "priceText": "R$ 31,80",
+        "priceCheckedAt": "2026-12-17T00:05:44.695181+00:00",
+        "priceCheckedText": "16/12/2026 às 21h05"
+      },
+      {
+        "id": "shopee-58260324775",
+        "itemId": "58260324775",
+        "shortName": "KIT 3/6 Sacos de Armazenamento | Organizador de Guarda-Roupa Roupas",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/50bSe5WyxY",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820md-mtg10x5pnx1d9b",
+        "price": 44.79,
+        "priceText": "a partir de R$ 44,79",
+        "priceCheckedAt": "2026-12-16T23:57:03.254996+00:00",
+        "priceCheckedText": "16/12/2026 às 20h57"
+      },
+      {
+        "id": "shopee-58204327343",
+        "itemId": "58204327343",
+        "shortName": "Kit Potes Retangulares Herméticos Transparente – Vedação Total",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/1qeQsGMcua",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mc-mvlri1mzprsxef",
+        "price": 22.9,
+        "priceText": "a partir de R$ 22,90",
+        "priceCheckedAt": "2026-12-16T23:56:59.717903+00:00",
+        "priceCheckedText": "16/12/2026 às 20h56"
+      },
+      {
+        "id": "shopee-58207368060",
+        "itemId": "58207368060",
+        "shortName": "Suporte Organizador de Bonés para Guarda-Roupa | Porta Bonés de Parede",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/7pve1r3FHp",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mm3nykc4035z02",
+        "price": 18.0,
+        "priceText": "R$ 18,00",
+        "priceCheckedAt": "2026-12-17T00:05:13.631551+00:00",
+        "priceCheckedText": "16/12/2026 às 21h05"
+      },
+      {
+        "id": "shopee-23997605015",
+        "itemId": "23997605015",
+        "shortName": "Escova De Limpeza Mop Rodo Vassoura 2 Em 1 Gap Esfregão Limpa Casa",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/6AnQ2nnX0q",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf2r3pbfh62s3f",
+        "price": 27.95,
+        "priceText": "R$ 27,95",
+        "priceCheckedAt": "2026-12-17T00:05:21.739351+00:00",
+        "priceCheckedText": "16/12/2026 às 21h05"
       }
     ],
     "count": 24,
@@ -943,66 +943,6 @@
     ],
     "mlCategories": [],
     "items": [
-      {
-        "id": "shopee-18898672231",
-        "itemId": "18898672231",
-        "shortName": "Comedouro PERSONALIZADO Elevado Com TAMPAS Pet Cão/Gato Duplo Pet",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/40ivSp4iZ4",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m6-muxdo0v73ugyad",
-        "price": 29.45,
-        "priceText": "a partir de R$ 29,45",
-        "priceCheckedAt": "2026-12-17T00:05:25.835559+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
-        "id": "shopee-22198397755",
-        "itemId": "22198397755",
-        "shortName": "Brinquedo de Pelúcia Burrinho de Corda para Cachorro Cães Pet com Som",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/8fUl1M9gFI",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7reqa-m85b60ply5rda5",
-        "price": 19.96,
-        "priceText": "R$ 19,96",
-        "priceCheckedAt": "2026-12-17T00:04:46.813744+00:00",
-        "priceCheckedText": "16/12/2026 às 21h04"
-      },
-      {
-        "id": "shopee-9778158253",
-        "itemId": "9778158253",
-        "shortName": "Brinquedo Petshop Atacado Bolinha Pet Cachorro Bolinha Pelúcia",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/gSTUhCryu",
-        "imageUrl": "https://cf.shopee.com.br/file/e70a2674b0d26904d5c45fee7866c51b",
-        "price": 13.99,
-        "priceText": "R$ 13,99",
-        "priceCheckedAt": "2026-12-17T00:05:22.422346+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
-        "id": "shopee-22994962209",
-        "itemId": "22994962209",
-        "shortName": "Brinquedo Ovo Maluco Mec Pet para Cães e Gatos Interativo Plástico",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/9pgiPZupgD",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l5-mtv3bjhhhjwg30",
-        "price": 21.99,
-        "priceText": "a partir de R$ 21,99",
-        "priceCheckedAt": "2026-12-17T00:05:55.987542+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
-        "id": "shopee-22093934132",
-        "itemId": "22093934132",
-        "shortName": "Suporte Comedouro Bebedouro Elevado TRIPLO GATO Pet MDF",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/115JtLfFMD",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mli55lpobpxg39",
-        "price": 119.89,
-        "priceText": "a partir de R$ 119,89",
-        "priceCheckedAt": "2026-12-17T00:05:57.972730+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
       {
         "id": "shopee-58208398435",
         "itemId": "58208398435",
@@ -1098,6 +1038,66 @@
         "priceText": "a partir de R$ 16,69",
         "priceCheckedAt": "2026-12-16T20:24:06+00:00",
         "priceCheckedText": "16/12/2026 às 17h24"
+      },
+      {
+        "id": "shopee-18898672231",
+        "itemId": "18898672231",
+        "shortName": "Comedouro PERSONALIZADO Elevado Com TAMPAS Pet Cão/Gato Duplo Pet",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/40ivSp4iZ4",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m6-muxdo0v73ugyad",
+        "price": 29.45,
+        "priceText": "a partir de R$ 29,45",
+        "priceCheckedAt": "2026-12-17T00:05:25.835559+00:00",
+        "priceCheckedText": "16/12/2026 às 21h05"
+      },
+      {
+        "id": "shopee-22198397755",
+        "itemId": "22198397755",
+        "shortName": "Brinquedo de Pelúcia Burrinho de Corda para Cachorro Cães Pet com Som",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/8fUl1M9gFI",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7reqa-m85b60ply5rda5",
+        "price": 19.96,
+        "priceText": "R$ 19,96",
+        "priceCheckedAt": "2026-12-17T00:04:46.813744+00:00",
+        "priceCheckedText": "16/12/2026 às 21h04"
+      },
+      {
+        "id": "shopee-9778158253",
+        "itemId": "9778158253",
+        "shortName": "Brinquedo Petshop Atacado Bolinha Pet Cachorro Bolinha Pelúcia",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/gSTUhCryu",
+        "imageUrl": "https://cf.shopee.com.br/file/e70a2674b0d26904d5c45fee7866c51b",
+        "price": 13.99,
+        "priceText": "R$ 13,99",
+        "priceCheckedAt": "2026-12-17T00:05:22.422346+00:00",
+        "priceCheckedText": "16/12/2026 às 21h05"
+      },
+      {
+        "id": "shopee-22994962209",
+        "itemId": "22994962209",
+        "shortName": "Brinquedo Ovo Maluco Mec Pet para Cães e Gatos Interativo Plástico",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/9pgiPZupgD",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l5-mtv3bjhhhjwg30",
+        "price": 21.99,
+        "priceText": "a partir de R$ 21,99",
+        "priceCheckedAt": "2026-12-17T00:05:55.987542+00:00",
+        "priceCheckedText": "16/12/2026 às 21h05"
+      },
+      {
+        "id": "shopee-22093934132",
+        "itemId": "22093934132",
+        "shortName": "Suporte Comedouro Bebedouro Elevado TRIPLO GATO Pet MDF",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/115JtLfFMD",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mli55lpobpxg39",
+        "price": 119.89,
+        "priceText": "a partir de R$ 119,89",
+        "priceCheckedAt": "2026-12-17T00:05:57.972730+00:00",
+        "priceCheckedText": "16/12/2026 às 21h05"
       }
     ],
     "count": 13,
@@ -1116,102 +1116,6 @@
     ],
     "mlCategories": [],
     "items": [
-      {
-        "id": "shopee-58220540280",
-        "itemId": "58220540280",
-        "shortName": "Kit 10 unidades Garrafa Térmica Inteligente Em Aço Inox Com Termômetro",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/80F4EB75Vt",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8257w-muye68fj4u106b",
-        "price": 179.99,
-        "priceText": "a partir de R$ 179,99",
-        "priceCheckedAt": "2026-12-17T00:05:27.499030+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
-        "id": "shopee-58217160954",
-        "itemId": "58217160954",
-        "shortName": "Necessaire Feminina de couro Personalizada com Inicial Box Porta",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/3Vmertg9Yh",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-msfu80v3efbb57",
-        "price": 17.9,
-        "priceText": "R$ 17,90",
-        "priceCheckedAt": "2026-12-17T00:05:17.923140+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
-        "id": "shopee-20699865848",
-        "itemId": "20699865848",
-        "shortName": "Necessaire Estojo Organizador Viagem Branco Preto ou Cinza",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/gSTUk2zoj",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824ge-melrqgzwxoud15",
-        "price": 12.9,
-        "priceText": "a partir de R$ 12,90",
-        "priceCheckedAt": "2026-12-17T00:06:03.026890+00:00",
-        "priceCheckedText": "16/12/2026 às 21h06"
-      },
-      {
-        "id": "shopee-22799481436",
-        "itemId": "22799481436",
-        "shortName": "🔥 Necessaire de Viagem Transparente Organizadora de Maquiagem com",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/7AfxEfj3Qt",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mozppg8xmbd202",
-        "price": 25.99,
-        "priceText": "a partir de R$ 25,99",
-        "priceCheckedAt": "2026-12-17T00:05:49.871086+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
-        "id": "shopee-23199557737",
-        "itemId": "23199557737",
-        "shortName": "OFERTA KIT 5 Saco Organizador A Vácuo Para Viagem Ou Bomba De Ar Ou",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/7VIndGM7cW",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-821f5-mh9bhm7ddn9m8b",
-        "price": 19.99,
-        "priceText": "a partir de R$ 19,99",
-        "priceCheckedAt": "2026-12-17T00:05:31.105731+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
-        "id": "shopee-23118946881",
-        "itemId": "23118946881",
-        "shortName": "Necessaire Bolsa Masculino Viagem Academia Organizador Com Alça",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/40ivSmwaXh",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lte37xuy52d491",
-        "price": 17.1,
-        "priceText": "a partir de R$ 17,10",
-        "priceCheckedAt": "2026-12-17T00:04:54.918205+00:00",
-        "priceCheckedText": "16/12/2026 às 21h04"
-      },
-      {
-        "id": "shopee-53618516323",
-        "itemId": "53618516323",
-        "shortName": "Garrafa Térmica de Aço Inoxidável com Estampa do Estampa de Poá Preto",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/8KruckSxcv",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b4-mtnkg5g8wvm2bf",
-        "price": 79.0,
-        "priceText": "R$ 79,00",
-        "priceCheckedAt": "2026-12-17T00:04:50.997294+00:00",
-        "priceCheckedText": "16/12/2026 às 21h04"
-      },
-      {
-        "id": "shopee-58220332612",
-        "itemId": "58220332612",
-        "shortName": "Garrafa Térmica De Água Inoxidável 304 Com Alça Portátil, Mantém Frio",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/AUwPCoEIDk",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825a4-mu8vmcun04xyd1",
-        "price": 79.99,
-        "priceText": "R$ 79,99",
-        "priceCheckedAt": "2026-12-17T00:05:59.301320+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
       {
         "id": "shopee-22192647025",
         "itemId": "22192647025",
@@ -1357,6 +1261,66 @@
         "priceCheckedText": "16/12/2026 às 11h07"
       },
       {
+        "id": "shopee-58220540280",
+        "itemId": "58220540280",
+        "shortName": "Kit 10 unidades Garrafa Térmica Inteligente Em Aço Inox Com Termômetro",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/80F4EB75Vt",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8257w-muye68fj4u106b",
+        "price": 179.99,
+        "priceText": "a partir de R$ 179,99",
+        "priceCheckedAt": "2026-12-17T00:05:27.499030+00:00",
+        "priceCheckedText": "16/12/2026 às 21h05"
+      },
+      {
+        "id": "shopee-58217160954",
+        "itemId": "58217160954",
+        "shortName": "Necessaire Feminina de couro Personalizada com Inicial Box Porta",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/3Vmertg9Yh",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-msfu80v3efbb57",
+        "price": 17.9,
+        "priceText": "R$ 17,90",
+        "priceCheckedAt": "2026-12-17T00:05:17.923140+00:00",
+        "priceCheckedText": "16/12/2026 às 21h05"
+      },
+      {
+        "id": "shopee-20699865848",
+        "itemId": "20699865848",
+        "shortName": "Necessaire Estojo Organizador Viagem Branco Preto ou Cinza",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/gSTUk2zoj",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824ge-melrqgzwxoud15",
+        "price": 12.9,
+        "priceText": "a partir de R$ 12,90",
+        "priceCheckedAt": "2026-12-17T00:06:03.026890+00:00",
+        "priceCheckedText": "16/12/2026 às 21h06"
+      },
+      {
+        "id": "shopee-22799481436",
+        "itemId": "22799481436",
+        "shortName": "🔥 Necessaire de Viagem Transparente Organizadora de Maquiagem com",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/7AfxEfj3Qt",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lf-mozppg8xmbd202",
+        "price": 25.99,
+        "priceText": "a partir de R$ 25,99",
+        "priceCheckedAt": "2026-12-17T00:05:49.871086+00:00",
+        "priceCheckedText": "16/12/2026 às 21h05"
+      },
+      {
+        "id": "shopee-23199557737",
+        "itemId": "23199557737",
+        "shortName": "OFERTA KIT 5 Saco Organizador A Vácuo Para Viagem Ou Bomba De Ar Ou",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/7VIndGM7cW",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-821f5-mh9bhm7ddn9m8b",
+        "price": 19.99,
+        "priceText": "a partir de R$ 19,99",
+        "priceCheckedAt": "2026-12-17T00:05:31.105731+00:00",
+        "priceCheckedText": "16/12/2026 às 21h05"
+      },
+      {
         "id": "shopee-22094476233",
         "itemId": "22094476233",
         "shortName": "Bolsa Necessaire Grande e Espaçosa para Maquiagem Cosméticos",
@@ -1367,6 +1331,42 @@
         "priceText": "R$ 26,27",
         "priceCheckedAt": "2026-12-16T23:57:04.673268+00:00",
         "priceCheckedText": "16/12/2026 às 20h57"
+      },
+      {
+        "id": "shopee-23118946881",
+        "itemId": "23118946881",
+        "shortName": "Necessaire Bolsa Masculino Viagem Academia Organizador Com Alça",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/40ivSmwaXh",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lte37xuy52d491",
+        "price": 17.1,
+        "priceText": "a partir de R$ 17,10",
+        "priceCheckedAt": "2026-12-17T00:04:54.918205+00:00",
+        "priceCheckedText": "16/12/2026 às 21h04"
+      },
+      {
+        "id": "shopee-53618516323",
+        "itemId": "53618516323",
+        "shortName": "Garrafa Térmica de Aço Inoxidável com Estampa do Estampa de Poá Preto",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/8KruckSxcv",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b4-mtnkg5g8wvm2bf",
+        "price": 79.0,
+        "priceText": "R$ 79,00",
+        "priceCheckedAt": "2026-12-17T00:04:50.997294+00:00",
+        "priceCheckedText": "16/12/2026 às 21h04"
+      },
+      {
+        "id": "shopee-58220332612",
+        "itemId": "58220332612",
+        "shortName": "Garrafa Térmica De Água Inoxidável 304 Com Alça Portátil, Mantém Frio",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/AUwPCoEIDk",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825a4-mu8vmcun04xyd1",
+        "price": 79.99,
+        "priceText": "R$ 79,99",
+        "priceCheckedAt": "2026-12-17T00:05:59.301320+00:00",
+        "priceCheckedText": "16/12/2026 às 21h05"
       }
     ],
     "count": 21,
@@ -1383,42 +1383,6 @@
     ],
     "mlCategories": [],
     "items": [
-      {
-        "id": "shopee-16278567800",
-        "itemId": "16278567800",
-        "shortName": "✅ ETIQUETA TRANSPARENTE INFANTIL ⚠️ CABE NOME E SÉRIE 🌟PARA MATERIAL",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/4fycG5epaJ",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mir78ue7m5fmf1",
-        "price": 34.27,
-        "priceText": "R$ 34,27",
-        "priceCheckedAt": "2026-12-17T00:06:01.202523+00:00",
-        "priceCheckedText": "16/12/2026 às 21h06"
-      },
-      {
-        "id": "shopee-22894433614",
-        "itemId": "22894433614",
-        "shortName": "Tesoura sem Ponta Class Neon Cores Material Escolar Papelaria Fofa e",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/AUwPCjT6E0",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mmho6izpwnie7c",
-        "price": 12.0,
-        "priceText": "R$ 12,00",
-        "priceCheckedAt": "2026-12-17T00:04:52.642727+00:00",
-        "priceCheckedText": "16/12/2026 às 21h04"
-      },
-      {
-        "id": "shopee-42758287895",
-        "itemId": "42758287895",
-        "shortName": "Conjunto De 24 Peças De Caneta De Gel De Plástico Com Chave Vintage",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/30qOGzUWSw",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdxk-mc3bbff7d2j215",
-        "price": 46.0,
-        "priceText": "R$ 46,00",
-        "priceCheckedAt": "2026-12-17T00:05:29.316739+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
       {
         "id": "shopee-23693567950",
         "itemId": "23693567950",
@@ -1466,6 +1430,42 @@
         "priceText": "a partir de R$ 7,98",
         "priceCheckedAt": "2026-12-16T20:24:06+00:00",
         "priceCheckedText": "16/12/2026 às 17h24"
+      },
+      {
+        "id": "shopee-16278567800",
+        "itemId": "16278567800",
+        "shortName": "✅ ETIQUETA TRANSPARENTE INFANTIL ⚠️ CABE NOME E SÉRIE 🌟PARA MATERIAL",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/4fycG5epaJ",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mir78ue7m5fmf1",
+        "price": 34.27,
+        "priceText": "R$ 34,27",
+        "priceCheckedAt": "2026-12-17T00:06:01.202523+00:00",
+        "priceCheckedText": "16/12/2026 às 21h06"
+      },
+      {
+        "id": "shopee-22894433614",
+        "itemId": "22894433614",
+        "shortName": "Tesoura sem Ponta Class Neon Cores Material Escolar Papelaria Fofa e",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/AUwPCjT6E0",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mmho6izpwnie7c",
+        "price": 12.0,
+        "priceText": "R$ 12,00",
+        "priceCheckedAt": "2026-12-17T00:04:52.642727+00:00",
+        "priceCheckedText": "16/12/2026 às 21h04"
+      },
+      {
+        "id": "shopee-42758287895",
+        "itemId": "42758287895",
+        "shortName": "Conjunto De 24 Peças De Caneta De Gel De Plástico Com Chave Vintage",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/30qOGzUWSw",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdxk-mc3bbff7d2j215",
+        "price": 46.0,
+        "priceText": "R$ 46,00",
+        "priceCheckedAt": "2026-12-17T00:05:29.316739+00:00",
+        "priceCheckedText": "16/12/2026 às 21h05"
       }
     ],
     "count": 7,
@@ -1483,66 +1483,6 @@
     ],
     "mlCategories": [],
     "items": [
-      {
-        "id": "shopee-43681243683",
-        "itemId": "43681243683",
-        "shortName": "Bolsa Mala bordo Grande Esportiva Masculina Feminina Bolsa de Viagem",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/8VBKp59v5s",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m3-msk3tqoez2843b",
-        "price": 89.9,
-        "priceText": "R$ 89,90",
-        "priceCheckedAt": "2026-12-17T00:05:15.944346+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
-        "id": "shopee-23498985844",
-        "itemId": "23498985844",
-        "shortName": "KIT 6/12/24Elástico de cabelo Com Pérolas branco acessorios xuxinha",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/4fycG0C3MM",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824ig-mfnf40i681lb0f",
-        "price": 11.99,
-        "priceText": "a partir de R$ 11,99",
-        "priceCheckedAt": "2026-12-17T00:04:43.507977+00:00",
-        "priceCheckedText": "16/12/2026 às 21h04"
-      },
-      {
-        "id": "shopee-22292406897",
-        "itemId": "22292406897",
-        "shortName": "Faixa de Cabelo Gringa PREMIUM Ribana Malha Canelada Elástica",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/2gDXsP8z7E",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mdwi4a87gnwh00",
-        "price": 14.99,
-        "priceText": "a partir de R$ 14,99",
-        "priceCheckedAt": "2026-12-17T00:05:51.825711+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
-        "id": "shopee-58217673161",
-        "itemId": "58217673161",
-        "shortName": "Bolsa Feminina Social Estruturada com Alça Tiracolo Removível Lenço",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/8VBKp7VBA7",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258k-msto333vkm4i73",
-        "price": 69.99,
-        "priceText": "a partir de R$ 69,99",
-        "priceCheckedAt": "2026-12-17T00:05:47.931608+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
-        "id": "shopee-47367153189",
-        "itemId": "47367153189",
-        "shortName": "1 Conjunto De Acessórios De Cabelo Infantis Com Laço Fofo , Grampos",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/3g654CnuDw",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258w-msl03ky1vqbqdd",
-        "price": 11.25,
-        "priceText": "a partir de R$ 11,25",
-        "priceCheckedAt": "2026-12-17T00:05:19.792644+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
       {
         "id": "shopee-23699864355",
         "itemId": "23699864355",
@@ -1640,6 +1580,54 @@
         "priceCheckedText": "16/12/2026 às 17h24"
       },
       {
+        "id": "shopee-43681243683",
+        "itemId": "43681243683",
+        "shortName": "Bolsa Mala bordo Grande Esportiva Masculina Feminina Bolsa de Viagem",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/8VBKp59v5s",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m3-msk3tqoez2843b",
+        "price": 89.9,
+        "priceText": "R$ 89,90",
+        "priceCheckedAt": "2026-12-17T00:05:15.944346+00:00",
+        "priceCheckedText": "16/12/2026 às 21h05"
+      },
+      {
+        "id": "shopee-23498985844",
+        "itemId": "23498985844",
+        "shortName": "KIT 6/12/24Elástico de cabelo Com Pérolas branco acessorios xuxinha",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/4fycG0C3MM",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824ig-mfnf40i681lb0f",
+        "price": 11.99,
+        "priceText": "a partir de R$ 11,99",
+        "priceCheckedAt": "2026-12-17T00:04:43.507977+00:00",
+        "priceCheckedText": "16/12/2026 às 21h04"
+      },
+      {
+        "id": "shopee-22292406897",
+        "itemId": "22292406897",
+        "shortName": "Faixa de Cabelo Gringa PREMIUM Ribana Malha Canelada Elástica",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/2gDXsP8z7E",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mdwi4a87gnwh00",
+        "price": 14.99,
+        "priceText": "a partir de R$ 14,99",
+        "priceCheckedAt": "2026-12-17T00:05:51.825711+00:00",
+        "priceCheckedText": "16/12/2026 às 21h05"
+      },
+      {
+        "id": "shopee-58217673161",
+        "itemId": "58217673161",
+        "shortName": "Bolsa Feminina Social Estruturada com Alça Tiracolo Removível Lenço",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/8VBKp7VBA7",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258k-msto333vkm4i73",
+        "price": 69.99,
+        "priceText": "a partir de R$ 69,99",
+        "priceCheckedAt": "2026-12-17T00:05:47.931608+00:00",
+        "priceCheckedText": "16/12/2026 às 21h05"
+      },
+      {
         "id": "shopee-22794787308",
         "itemId": "22794787308",
         "shortName": "Mochila Bolsa Escolar De Grande Capacidade Nylon Estudante Feminina",
@@ -1650,6 +1638,18 @@
         "priceText": "a partir de R$ 48,29",
         "priceCheckedAt": "2026-12-16T23:57:03.978516+00:00",
         "priceCheckedText": "16/12/2026 às 20h57"
+      },
+      {
+        "id": "shopee-47367153189",
+        "itemId": "47367153189",
+        "shortName": "1 Conjunto De Acessórios De Cabelo Infantis Com Laço Fofo , Grampos",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/3g654CnuDw",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258w-msl03ky1vqbqdd",
+        "price": 11.25,
+        "priceText": "a partir de R$ 11,25",
+        "priceCheckedAt": "2026-12-17T00:05:19.792644+00:00",
+        "priceCheckedText": "16/12/2026 às 21h05"
       }
     ],
     "count": 14,
@@ -1666,30 +1666,6 @@
     ],
     "mlCategories": [],
     "items": [
-      {
-        "id": "shopee-22397139613",
-        "itemId": "22397139613",
-        "shortName": "Enfeite de Pato com Capacete para Carro Moto Bicicleta Decorativo",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/5VXjFacbVQ",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvoow9wp4k4m26",
-        "price": 18.99,
-        "priceText": "R$ 18,99",
-        "priceCheckedAt": "2026-12-17T00:05:31.771370+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
-        "id": "shopee-29470466575",
-        "itemId": "29470466575",
-        "shortName": "Suporte De Fixação Do Sensor De Estacionamento Carro 89348-33010 Para",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/AUwPCjl6vE",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rffk-m3omyfp5d7wrcb",
-        "price": 11.69,
-        "priceText": "R$ 11,69",
-        "priceCheckedAt": "2026-12-17T00:04:56.618078+00:00",
-        "priceCheckedText": "16/12/2026 às 21h04"
-      },
       {
         "id": "shopee-22193197244",
         "itemId": "22193197244",
@@ -1713,6 +1689,30 @@
         "priceText": "a partir de R$ 21,89",
         "priceCheckedAt": "2026-12-16T14:07:35+00:00",
         "priceCheckedText": "16/12/2026 às 11h07"
+      },
+      {
+        "id": "shopee-22397139613",
+        "itemId": "22397139613",
+        "shortName": "Enfeite de Pato com Capacete para Carro Moto Bicicleta Decorativo",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/5VXjFacbVQ",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvoow9wp4k4m26",
+        "price": 18.99,
+        "priceText": "R$ 18,99",
+        "priceCheckedAt": "2026-12-17T00:05:31.771370+00:00",
+        "priceCheckedText": "16/12/2026 às 21h05"
+      },
+      {
+        "id": "shopee-29470466575",
+        "itemId": "29470466575",
+        "shortName": "Suporte De Fixação Do Sensor De Estacionamento Carro 89348-33010 Para",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/AUwPCjl6vE",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rffk-m3omyfp5d7wrcb",
+        "price": 11.69,
+        "priceText": "R$ 11,69",
+        "priceCheckedAt": "2026-12-17T00:04:56.618078+00:00",
+        "priceCheckedText": "16/12/2026 às 21h04"
       }
     ],
     "count": 4,
@@ -2488,18 +2488,6 @@
         "priceCheckedText": "16/12/2026 às 21h05"
       },
       {
-        "id": "shopee-58216807296",
-        "itemId": "58216807296",
-        "shortName": "Monitor Gamer AOC Agon G50, 27 Pol, IPS, FHD, 0.5ms, 144Hz, G-Sync",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/9pgiPWIRnK",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825a6-ms9wj98942rs93",
-        "price": 1229.9,
-        "priceText": "R$ 1.229,90",
-        "priceCheckedAt": "2026-12-17T00:05:02.980104+00:00",
-        "priceCheckedText": "16/12/2026 às 21h05"
-      },
-      {
         "id": "shopee-54309290782",
         "itemId": "54309290782",
         "shortName": "Placa de Vídeo Zotac RTX 5060 Twin Edge OC, 8GB, GDDR7, 128-bit",
@@ -2522,6 +2510,18 @@
         "priceText": "R$ 759,00",
         "priceCheckedAt": "2026-12-16T23:56:53.819265+00:00",
         "priceCheckedText": "16/12/2026 às 20h56"
+      },
+      {
+        "id": "shopee-58216807296",
+        "itemId": "58216807296",
+        "shortName": "Monitor Gamer AOC Agon G50, 27 Pol, IPS, FHD, 0.5ms, 144Hz, G-Sync",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/9pgiPWIRnK",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825a6-ms9wj98942rs93",
+        "price": 1229.9,
+        "priceText": "R$ 1.229,90",
+        "priceCheckedAt": "2026-12-17T00:05:02.980104+00:00",
+        "priceCheckedText": "16/12/2026 às 21h05"
       },
       {
         "id": "MLB5339791448",
