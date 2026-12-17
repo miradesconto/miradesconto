@@ -68,6 +68,7 @@ def history_summary(observations: list[dict]) -> dict | None:
         return None
     prices = [daily[day] for day in sorted(daily)]
     observed = [price for _, price in window]
+    top, bottom = max(prices), min(prices)  # escala do gráfico: série diária completa
     low, high = min(observed), max(observed)
     avg = round(sum(price for _, price in window) / len(window), 2)
     count = len(prices)
@@ -75,7 +76,6 @@ def history_summary(observations: list[dict]) -> dict | None:
         picks = sorted({round(i * (count - 1) / (MAX_POINTS - 1)) for i in range(MAX_POINTS)})
         prices = [prices[i] for i in picks]
     span = len(prices) - 1
-    top, bottom = max(prices), min(prices)
     points = [{'x': round(100 * i / span, 2),
                'y': 50 if top == bottom else round(100 * (top - price) / (top - bottom), 2)}
               for i, price in enumerate(prices)]
