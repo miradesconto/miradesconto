@@ -144,8 +144,9 @@ def extract(body, item_id, reference_url):
             try: old = amount(previous[0])
             except Unconfirmed: pass
         if old is not None and old <= price: old = None
-        results.append((price, old, variation))
+        paused = bool(card.find('poly-component__paused'))
+        results.append((price, old, variation, paused))
     if not results: raise Unconfirmed('exact_product_card_not_found')
     if len(set(results)) != 1: raise Unconfirmed('conflicting_product_cards')
-    price, old, variation = results[0]
-    return {'price':price, 'oldPrice':old, 'variationId':variation, 'currency':'BRL'}
+    price, old, variation, paused = results[0]
+    return {'price':price, 'oldPrice':old, 'variationId':variation, 'currency':'BRL', 'paused':paused}

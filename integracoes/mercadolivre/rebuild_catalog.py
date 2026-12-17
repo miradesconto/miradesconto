@@ -76,6 +76,13 @@ def refresh_one(old: dict[str, Any], collected_at: str) -> tuple[dict[str, Any] 
         observation = extract(body, item_id, reference_url)
     except (Unconfirmed, ValueError) as exc:
         return None, {"id": item_id, "reason": str(exc)}
+    checked_at = datetime.fromisoformat(collected_at)
+    if checked_at.tzinfo is None:
+        raise ValueError("checkedAt exige fuso horário")
+    stamp = checked_at.isoformat(timespec="seconds")
+    if observation.get("paused"):
+        # Paused listing: keep the previous price evidence, record only the status.
+        return dict(old, listingStatus="paused", listingStatusCheckedAt=stamp), None
     price = observation["price"]
     previous = old.get("price")
     if isinstance(previous, (int, float)) and not isinstance(previous, bool) and previous > 0:
@@ -104,6 +111,8 @@ def refresh_one(old: dict[str, Any], collected_at: str) -> tuple[dict[str, Any] 
             "currency": "BRL", "checkedAt": checked.isoformat(timespec="seconds"),
             "price": price, "oldPrice": old_price,
         },
+        "listingStatus": "active",
+        "listingStatusCheckedAt": checked.isoformat(timespec="seconds"),
     })
     return result, None
 

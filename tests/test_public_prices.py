@@ -40,6 +40,23 @@ class PublicPricesTest(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, 'Nenhum preço confirmado'):
                 public_prices.update(original, datetime.now(timezone.utc), workers=1)
 
+    def test_paused_product_not_confirmed_nor_rotated(self):
+        a = {'id': 'MLB1234567890', 'price': 100, 'affiliateUrl': 'https://meli.la/a', 'rank': 1}
+        b = {'id': 'MLB1234567891', 'price': 200, 'affiliateUrl': 'https://meli.la/b', 'rank': 2}
+        original = {'products': [a, b], 'publishedIds': [a['id'], b['id']], 'metadata': {}}
+
+        def refresh(product, timestamp):
+            if product['id'] == a['id']:
+                return dict(product, listingStatus='paused', listingStatusCheckedAt=timestamp), None
+            return dict(product, price=150, priceCheck={'checkedAt': timestamp}), None
+
+        with patch.object(public_prices, 'refresh_one', side_effect=refresh):
+            updated, changed = public_prices.update(original, datetime(2026, 12, 16, tzinfo=timezone.utc), workers=2)
+        self.assertEqual(updated['products'][0]['listingStatus'], 'paused')
+        self.assertEqual(updated['products'][0]['price'], 100)
+        self.assertEqual(updated['metadata']['apiSync']['pricesConfirmed'], 1)
+        self.assertEqual(changed, 2)
+
     def test_weekly_rotation_only_uses_verified_registered_products(self):
         rows = [{'id': f'MLB{1000000000 + i}', 'price': 20, 'rank': i + 1,
                  'featured': i < 12, 'affiliateUrl': f'https://meli.la/{i}',

@@ -51,6 +51,12 @@ def update(current, timestamp, workers=10, rotate=False):
             if fresh is None:
                 failures[(error or {}).get('reason', 'unconfirmed')] += 1
                 continue
+            if fresh.get('listingStatus') == 'paused':
+                # Paused listings are recorded but never count as a confirmed price.
+                changed += fresh != products[index]
+                result['products'][index] = fresh
+                failures['listing_paused'] += 1
+                continue
             confirmed += 1
             fresh_ids.add(fresh['id'])
             changed += fresh != products[index]
