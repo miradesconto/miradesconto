@@ -1,0 +1,22 @@
+{%- comment -%}
+Define tema_slug e tema_nome para include.entry. Um campo "tema" no artigo tem
+prioridade; sem ele, a primeira palavra-chave de _data/blog_temas.json presente
+no slug decide. Artigos novos entram sozinhos no assunto certo.
+{%- endcomment -%}
+{%- assign tema_slug = 'outros' -%}{%- assign tema_nome = 'Outros assuntos' -%}
+{%- assign tema_entry_slug = include.entry.slug | default: include.entry.url | downcase -%}
+{%- for tema in site.data.blog_temas -%}
+  {%- if include.entry.tema == tema.slug -%}{%- assign tema_slug = tema.slug -%}{%- assign tema_nome = tema.nome -%}{%- break -%}{%- endif -%}
+{%- endfor -%}
+{%- if tema_slug == 'outros' -%}
+  {%- for tema in site.data.blog_temas -%}
+    {%- assign tema_achou = false -%}
+    {%- for chave in tema.chaves -%}{%- if tema_entry_slug contains chave -%}{%- assign tema_achou = true -%}{%- break -%}{%- endif -%}{%- endfor -%}
+    {%- if tema_achou -%}{%- assign tema_slug = tema.slug -%}{%- assign tema_nome = tema.nome -%}{%- break -%}{%- endif -%}
+  {%- endfor -%}
+{%- endif -%}
+{%- case include.entry.categoria -%}
+  {%- when 'reviews' -%}{%- assign tipo_nome = 'Review' -%}
+  {%- when 'comparativos' -%}{%- assign tipo_nome = 'Comparativo' -%}
+  {%- else -%}{%- assign tipo_nome = 'Guia' -%}
+{%- endcase -%}

@@ -2,7 +2,7 @@
 layout: null
 ---
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://miradesconto.com.br/</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://miradesconto.com.br/"/>
@@ -15,7 +15,8 @@ layout: null
     <loc>https://miradesconto.com.br/blog/</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://miradesconto.com.br/blog/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://miradesconto.com.br/en/blog/"/>
-    <changefreq>weekly</changefreq>
+{% assign blog_lastmod = '' %}{% for entry in site.artigos %}{% if entry.status == 'publicado' %}{% assign entry_mod = entry.atualizado | default: entry.data %}{% if entry_mod > blog_lastmod %}{% assign blog_lastmod = entry_mod %}{% endif %}{% endif %}{% endfor %}{% if blog_lastmod != '' %}    <lastmod>{{ blog_lastmod | date: "%Y-%m-%d" }}</lastmod>
+{% endif %}    <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url><loc>https://miradesconto.com.br/en/</loc><xhtml:link rel="alternate" hreflang="pt-BR" href="https://miradesconto.com.br/"/><xhtml:link rel="alternate" hreflang="en" href="https://miradesconto.com.br/en/"/></url>
@@ -38,7 +39,7 @@ layout: null
   <url><loc>https://miradesconto.com.br/sobre.html</loc></url>
   <url><loc>https://miradesconto.com.br/transparencia.html</loc></url>
   <url><loc>https://miradesconto.com.br/privacidade.html</loc></url>
-{% for entry in site.artigos %}{% assign words = entry.content | markdownify | strip_html | strip %}{% if entry.status == 'publicado' and words != '' %}<url><loc>{{ entry.url | absolute_url | xml_escape }}</loc>{% if entry.atualizado and entry.atualizado != '' %}<lastmod>{{ entry.atualizado | date: "%Y-%m-%d" }}</lastmod>{% elsif entry.data and entry.data != '' %}<lastmod>{{ entry.data | date: "%Y-%m-%d" }}</lastmod>{% endif %}</url>{% endif %}{% endfor %}
+{% for entry in site.artigos %}{% assign words = entry.content | markdownify | strip_html | strip %}{% if entry.status == 'publicado' and words != '' %}<url><loc>{{ entry.url | absolute_url | xml_escape }}</loc>{% if entry.atualizado and entry.atualizado != '' %}<lastmod>{{ entry.atualizado | date: "%Y-%m-%d" }}</lastmod>{% elsif entry.data and entry.data != '' %}<lastmod>{{ entry.data | date: "%Y-%m-%d" }}</lastmod>{% endif %}{% include blog-capa.html entry=entry %}{% if capa_src %}<image:image><image:loc>{{ capa_abs | xml_escape }}</image:loc></image:image>{% endif %}</url>{% endif %}{% endfor %}
 {% for entry in site.compras %}<url><loc>{{ entry.url | absolute_url | xml_escape }}</loc></url>{% endfor %}
   <url><loc>https://miradesconto.com.br/black-friday/</loc><changefreq>daily</changefreq></url>
 {% for entry in site.ofertas %}<url><loc>{{ entry.url | absolute_url | xml_escape }}</loc></url>{% endfor %}
