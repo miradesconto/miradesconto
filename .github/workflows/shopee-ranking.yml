@@ -40,7 +40,9 @@ jobs:
           for tentativa in 1 2 3; do
             git fetch origin main && git reset --hard origin/main
             python3 integracoes/shopee/ranking.py --aplicar "$RUNNER_TEMP/ranking.json"
+            python3 integracoes/listas.py
             git add _data/shopee_gamer_publicados.json _data/shopee_ranking.json
+            git add _listas _data/listas_site.json docs/pinterest-listas.json
             git diff --cached --quiet && exit 0
             git commit -m 'Atualiza preços e ranking comercial da Shopee'
             if git push origin HEAD:main; then

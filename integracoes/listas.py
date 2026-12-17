@@ -155,6 +155,11 @@ def _public(lst):
 def render(root: Path = ROOT) -> dict[str, str]:
     definitions = catalogo.read_json(root / 'dados/listas.json')['lists']
     shopee = catalogo.read_json(root / '_data/shopee_gamer_publicados.json')
+    ranking_file = root / '_data/shopee_ranking.json'
+    ranking = catalogo.read_json(ranking_file).get('itens', {}) if ranking_file.exists() else {}
+    # Link oficial com sub_id "site": permite saber, no relatório da Shopee, que a venda veio daqui.
+    shopee = [{**row, 'affiliate_url': ranking.get(str(row.get('item_id')), {}).get('link_site') or row.get('affiliate_url')}
+              for row in shopee]
     offers = catalogo.read_json(root / '_data/ofertas_site.json')
     state_file = root / 'integracoes/pinterest/estado_escala.json'
     state = catalogo.read_json(state_file) if state_file.exists() else {}
