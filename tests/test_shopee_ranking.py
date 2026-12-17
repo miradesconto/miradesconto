@@ -84,6 +84,7 @@ class RankingTest(unittest.TestCase):
         for item in dados["itens"].values():
             self.assertLessEqual(set(item), {"nota", "avaliacao", "oficial", "link_site"})
             self.assertTrue(0 <= item["nota"] <= 100)
+            self.assertNotEqual(item.get("avaliacao"), 0, "produto sem avaliações não pode exibir nota zero")
 
 
 class CategoriasTest(unittest.TestCase):

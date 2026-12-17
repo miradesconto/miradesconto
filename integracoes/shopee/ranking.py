@@ -145,7 +145,7 @@ def coletar(api, linhas, links_prontos, pausa=0.25):
             comissao = numero(no.get("commissionRate")) * float(baixo)
         vistos[item] = {
             "price_min_brl": baixo, "price_max_brl": alto, "checked_at": agora.isoformat(),
-            "sales": int(numero(no.get("sales")) or 0), "avaliacao": numero(no.get("ratingStar")),
+            "sales": int(numero(no.get("sales")) or 0), "avaliacao": numero(no.get("ratingStar")) or None,  # zero = ainda sem avaliações
             "oficial": 1 in (no.get("shopType") or []), "_comissao": comissao,
             "_conversoes": None if conversoes is None else conversoes.get(item, 0),
             "link_site": links_prontos.get(item),
