@@ -196,3 +196,46 @@ for guide in ('laptop-buying-guide', 'monitor-buying-guide', 'gaming-setup'):
     assert f'/en/blog/{guide}/' in en_html
     assert (root / 'en' / 'blog' / guide / 'index.html').exists()
 print('OK: English observed-price cards and three full guides')
+
+# Offer pages (Pinterest traffic): Product schema, price only when checked within 24h, valid links.
+from datetime import datetime
+offers_data = json.loads((source / '_data/ofertas_site.json').read_text(encoding='utf-8'))
+home = next(u for u in sitemap.findall('./{*}url') if u.find('{*}loc').text == origin + '/')
+built_at = datetime.fromisoformat(home.find('{*}lastmod').text)
+with_price = without_price = 0
+for file in sorted((source / '_ofertas').glob('*.md')):
+    front = file.read_text(encoding='utf-8').split('---')[1]
+    meta = {k: json.loads(v) for k, v in (line.split(': ', 1) for line in front.strip().splitlines())}
+    key = meta['permalink'].lstrip('/') + 'index.html'
+    p, html, item = pages[key], (root / key).read_text(encoding='utf-8'), offers_data[meta['product_id']]
+    assert p.h1 == 1 and p.canonical == [origin + meta['permalink']] and len(p.description) == 1 and p.description[0], key
+    types = {s['@type'] for s in p.schema}
+    assert types >= {'Product', 'BreadcrumbList'}, key
+    product = next(s for s in p.schema if s['@type'] == 'Product')
+    offer = product.get('offers') or {}
+    og_price = re.search(r'<meta property="og:price:amount" content="([^"]+)"', html)
+    if 'price' in offer:
+        with_price += 1
+        assert item['priceVerified'] and offer['price'] == item['price'], key
+        assert og_price and float(og_price[1]) == item['price'], key
+        age = (built_at - datetime.fromisoformat(item['priceCheckedAt'])).total_seconds()
+        assert age <= 86400, (key, 'preço com mais de 24 horas')
+    else:
+        without_price += 1
+        assert not og_price, key
+    if item['availability'] != 'available':
+        assert 'data-link-location="offer-main"' not in html, key
+        assert offer.get('availability', '').endswith('OutOfStock'), key
+    else:
+        assert 'data-link-location="offer-main"' in html, key
+    crumbs = re.search(r'<nav class="offer-crumbs".*?</nav>', html, re.S)
+    assert crumbs and 'Black Friday' not in crumbs[0], key
+    for href in p.links:
+        u = urlsplit(href)
+        if u.scheme or u.netloc:
+            continue
+        local = unquote(u.path).lstrip('/')
+        if not local or local.endswith('/'):
+            local += 'index.html'
+        assert (root / local).exists(), (key, href)
+print(f'OK: {with_price + without_price} ofertas com Product e links válidos ({with_price} com preço, {without_price} sem)')
