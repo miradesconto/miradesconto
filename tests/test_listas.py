@@ -87,8 +87,15 @@ class ListasTests(unittest.TestCase):
         self.assertIn('shopee-29', [x['id'] for x in b['items']])
         rows2 = [row(i, sales=1000 - i) for i in range(30)]
         a2, _ = listas.build_lists(DEFS, rows2, {}, {'29': 'a'})
-        self.assertEqual(a2['count'], 25)
+        self.assertEqual(a2['count'], 24)
         self.assertEqual(a2['items'][-1]['id'], 'shopee-29')
+        self.assertNotIn('shopee-23', [x['id'] for x in a2['items']])
+
+    def test_registrar_pin_nao_muda_a_lista(self):
+        rows = [row(i, sales=1000 - i) for i in range(30)]
+        antes, _ = listas.build_lists(DEFS, rows, {}, {})
+        depois, _ = listas.build_lists(DEFS, rows, {}, {'7': 'a'})
+        self.assertEqual(antes['items'], depois['items'])
 
     def test_pinned_missing_item_kept(self):
         a, _ = listas.build_lists(DEFS, [row(1), row(2), row(3)], {}, {'77': 'a'})

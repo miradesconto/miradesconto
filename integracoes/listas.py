@@ -112,8 +112,11 @@ def build_lists(definitions: list, shopee_rows: list, offers: dict, pinned: dict
     for definition in definitions:
         slug = definition['slug']
         fixed = sorted(pinned_pool[slug], key=_order)
-        free = sorted(pools[slug], key=_order)[:LIMIT]
-        items = sorted(free + [i for i in fixed if not i.get('missing')], key=_order)
+        # Os fixados ocupam vagas do limite: o item já estava entre os 24 quando virou pin,
+        # então registrar o pin não muda a lista gerada (o CI confere a geração com --check).
+        kept = [i for i in fixed if not i.get('missing')]
+        free = sorted(pools[slug], key=_order)[:max(LIMIT - len(kept), 0)]
+        items = sorted(free + kept, key=_order)
         items += [i for i in fixed if i.get('missing')]
         result.append({**definition, 'items': items, 'count': len(items), 'thin': len(items) < MIN_ITEMS})
     return result

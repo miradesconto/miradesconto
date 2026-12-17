@@ -86,7 +86,9 @@ jobs:
       - name: Atualizar Radar de Preços
         run: python integracoes/automacao/gerar_radar.py
       - name: Atualizar destinos permanentes e cadastro de campanha
-        run: python integracoes/campanha.py
+        run: |
+          python integracoes/campanha.py
+          python integracoes/listas.py
       - name: Validar integridade antes de publicar
         run: |
           python integracoes/automacao/site_health.py
@@ -114,6 +116,7 @@ jobs:
           git add historico dados/catalogo.json links-afiliados.json produtos.js catalogo _data/produtos.json _data/radar.json index.html
           git add integracoes/social/pauta-do-dia.json integracoes/social/pauta-do-dia.md
           git add _ofertas _data/ofertas_site.json produtos-extras.js docs/pinterest-destinos.json docs/pins-pausados.json
+          git add _listas _data/listas_site.json docs/pinterest-listas.json
           git diff --cached --quiet && exit 0
           git commit -m 'Atualiza preços confirmados dos links de afiliado'
           # Never force-push or merge a stale catalog over concurrent edits.

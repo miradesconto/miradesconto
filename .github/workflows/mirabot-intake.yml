@@ -78,6 +78,7 @@ jobs:
           python integracoes/catalogo.py check
           node test-catalogo.cjs
           python integracoes/automacao/site_health.py
+          python integracoes/listas.py
       - name: Criar solicitação de revisão sem publicar
         if: ${{ inputs.aplicar }}
         env:
@@ -85,7 +86,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          git add dados/catalogo.json links-afiliados.json produtos.js catalogo _data/produtos.json _ofertas _data/ofertas_site.json produtos-extras.js docs/pinterest-destinos.json docs/pins-pausados.json
+          git add dados/catalogo.json links-afiliados.json produtos.js catalogo _data/produtos.json _ofertas _data/ofertas_site.json produtos-extras.js docs/pinterest-destinos.json docs/pins-pausados.json _listas _data/listas_site.json docs/pinterest-listas.json
           if git diff --cached --quiet; then
             echo 'Nenhuma alteração de catálogo: links já cadastrados ou sem novas ofertas.' >> "$GITHUB_STEP_SUMMARY"
             exit 0

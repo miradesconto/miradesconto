@@ -129,7 +129,9 @@ jobs:
         run: |
           test -s preview/shopee-precos.json
           cp preview/shopee-precos.json _data/shopee_api_prices.json
+          python3 integracoes/listas.py
           git add _data/shopee_api_prices.json _data/shopee_gamer_publicados.json _data/shopee_fotos_locais.json assets/ofertas
+          git add _listas _data/listas_site.json docs/pinterest-listas.json
           if ! git diff --cached --quiet; then
             git -c user.name='github-actions[bot]' \
                 -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
