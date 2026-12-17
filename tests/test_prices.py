@@ -31,7 +31,7 @@ class PriceTests(unittest.TestCase):
 
     def test_real_card_price_and_variation(self):
         observed = extract(self.body, ID, URL)
-        self.assertEqual(observed, {'price':49.99,'oldPrice':135.41,'variationId':'186408020315','currency':'BRL'})
+        self.assertEqual(observed, {'price':49.99,'oldPrice':135.41,'variationId':'186408020315','currency':'BRL','paused':False})
 
     def test_other_real_card_shapes(self):
         for pid, price in [('MLB3616720913',49.99), ('MLB2766771378',68.9)]:
