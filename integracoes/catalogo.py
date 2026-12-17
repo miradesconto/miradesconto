@@ -65,6 +65,14 @@ def validate(catalog, root=ROOT):
             raise ValueError('ID inválido no cadastro')
         if not isinstance(p.get('name'), str) or not p['name'].strip():
             raise ValueError(f"Nome ausente: {p['id']}")
+        if 'listingStatus' in p:
+            from datetime import datetime
+            try:
+                ok = p['listingStatus'] in ('active', 'paused') and datetime.fromisoformat(str(p.get('listingStatusCheckedAt')).replace('Z', '+00:00')).tzinfo is not None
+            except ValueError:
+                ok = False
+            if not ok:
+                raise ValueError(f'Status de anúncio inválido: {p['id']}')
         ids.append(p['id'])
     if len(ids) != len(set(ids)) or len(published) != len(set(published)):
         raise ValueError('IDs duplicados')

@@ -9,6 +9,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'integracoes'))
 import catalogo
+import oferta_dados
 
 def platform(value):
     if not isinstance(value,str): return None
@@ -37,6 +38,40 @@ def validate_extras(entries, existing):
         if any(k in p for k in ('price','oldPrice','discount','priceCheck')): raise ValueError('Não inserir preços sem integração de verificação; estes anúncios usam consulta na loja')
         ids.add(p['id']);links.add(p['affiliateUrl'])
     return entries
+
+STORES={'mercadolivre':'Mercado Livre','shopee':'Shopee','amazon':'Amazon'}
+
+def enrich_offers(mapping,root):
+    """Campos derivados das páginas de oferta; sem relógio, para manter a geração reproduzível."""
+    from datetime import datetime
+    from qualidade import usable_price
+    radar=catalogo.read_json(root/'_data/radar.json').get('byId',{}) if (root/'_data/radar.json').exists() else {}
+    for id,item in mapping.items():
+        for key in ('rating','salesText'): item.pop(key,None)
+        item['shortName']=oferta_dados.short_name(item['name'])
+        if not item.get('store'): item['store']=STORES.get(platform(item.get('affiliateUrl')),'Mercado Livre')
+        checked=(item.get('priceCheck') or {}).get('checkedAt')
+        verified=False
+        if checked:
+            try: verified=usable_price(item,datetime.fromisoformat(checked.replace('Z','+00:00')))
+            except ValueError: verified=False
+        item['priceVerified']=bool(verified)
+        if verified:
+            item['priceCheckedAt']=checked
+            item['priceCheckedText']=oferta_dados.checked_text(checked)
+            item['priceValidUntil']=oferta_dados.valid_until(checked)
+            item['priceText']=oferta_dados.brl(item['price'])
+            if isinstance(item.get('oldPrice'),(int,float)) and item['oldPrice']>item['price']:
+                item['oldPriceText']=oferta_dados.brl(item['oldPrice'])
+        source=root/'historico'/(id+'.json')
+        if source.exists():
+            summary=oferta_dados.history_summary(catalogo.read_json(source).get('observations',[]))
+            if summary: item['history']=summary
+        if id in radar and radar[id].get('label'):
+            item['verdict']={'label':radar[id]['label'],'reason':radar[id].get('reason','')}
+        item['availability']=oferta_dados.availability(item)
+    for id,item in mapping.items():
+        item['related']=oferta_dados.related_ids(id,mapping)
 
 def render(root=ROOT):
     source=catalogo.read_json(root/'dados/catalogo.json')
@@ -68,12 +103,14 @@ def render(root=ROOT):
         mapping[p['id']]=item
         front={'layout':'oferta','permalink':item['landingUrl'],'product_id':p['id'],'title':p['name'],'description':'Confira '+p['name'][:130]+': detalhes do anúncio, loja e condições de compra no MiraDesconto.'}
         files['_ofertas/'+p['id'].lower()+'.md']='---\n'+'\n'.join(k+': '+json.dumps(v,ensure_ascii=False) for k,v in front.items())+'\n---\n'
-        pin_rows.append({'id':p['id'],'title':p['name'][:100],'destination':'https://miradesconto.com.br'+item['landingUrl']+'?'+urlencode({'utm_source':'pinterest','utm_medium':'organic_social','utm_campaign':'black_friday_2026','utm_content':p['id'].lower()}),'image':p['imageUrl'],'affiliateDisclosure':'Publicidade · Link de afiliado','status':'rascunho — imagem e oferta devem ser conferidas antes de publicar'})
+        pin_rows.append({'id':p['id'],'title':p['name'][:100],'destination':'https://miradesconto.com.br'+item['landingUrl']+'?'+urlencode({'utm_source':'pinterest','utm_medium':'organic_social','utm_campaign':'oferta','utm_content':p['id'].lower()}),'image':p['imageUrl'],'affiliateDisclosure':'Publicidade · Link de afiliado','status':'rascunho — imagem e oferta devem ser conferidas antes de publicar'})
+    enrich_offers(mapping,root)
     cfg=catalogo.read_json(root/'_data/black_friday.json')
     if len(cfg['selectedIds'])!=len(set(cfg['selectedIds'])):raise ValueError('Seleção da campanha repetida')
     missing=set(cfg['selectedIds'])-mapping.keys()
     if missing:raise ValueError('Produto da campanha sem destino válido: '+', '.join(sorted(missing)))
     files['_data/ofertas_site.json']=catalogo.dumps(mapping,pretty=True)+'\n'
+    files['docs/pins-pausados.json']=catalogo.dumps(oferta_dados.paused_pins(root,mapping,pin_rows),pretty=True)+'\n'
     files['produtos-extras.js']='// Gerado por integracoes/campanha.py; links confirmados pelo proprietário.\nwindow.MIRA_EXTRA_PRODUCTS = '+catalogo.dumps(extras)+';\nif (window.MIRA_DATA && window.MiraAffiliate) window.MIRA_DATA.products = window.MiraAffiliate.merge(window.MIRA_DATA.products);\n'
     files['docs/pinterest-destinos.json']=catalogo.dumps(pin_rows,pretty=True)+'\n'
     return files

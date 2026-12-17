@@ -33,3 +33,22 @@ class CampaignTests(unittest.TestCase):
             before={p.name:p.read_bytes() for p in (target/'catalogo').glob('produtos-*.json')}
             generate(root=target)
             self.assertEqual(before,{p.name:p.read_bytes() for p in (target/'catalogo').glob('produtos-*.json')})
+
+
+class OfferFieldsTests(unittest.TestCase):
+    def test_offer_fields_and_reproducible(self):
+        import json
+        files = render(ROOT)
+        offers = json.loads(files['_data/ofertas_site.json'])
+        for item in offers.values():
+            self.assertTrue(item['shortName'])
+            self.assertIn(item['availability'], ('available', 'paused', 'unavailable'))
+            self.assertIsInstance(item['related'], list)
+            self.assertNotIn(item['id'], item['related'])
+            self.assertNotIn('rating', item)
+            self.assertNotIn('salesText', item)
+            self.assertTrue(item['store'])
+        pins = json.loads(files['docs/pinterest-destinos.json'])
+        self.assertTrue(all('utm_campaign=oferta' in p['destination'] for p in pins))
+        self.assertIn('docs/pins-pausados.json', files)
+        self.assertEqual(files, render(ROOT))

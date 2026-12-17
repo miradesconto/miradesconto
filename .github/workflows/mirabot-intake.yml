@@ -85,7 +85,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          git add dados/catalogo.json links-afiliados.json produtos.js catalogo _data/produtos.json _ofertas _data/ofertas_site.json produtos-extras.js docs/pinterest-destinos.json
+          git add dados/catalogo.json links-afiliados.json produtos.js catalogo _data/produtos.json _ofertas _data/ofertas_site.json produtos-extras.js docs/pinterest-destinos.json docs/pins-pausados.json
           if git diff --cached --quiet; then
             echo 'Nenhuma alteração de catálogo: links já cadastrados ou sem novas ofertas.' >> "$GITHUB_STEP_SUMMARY"
             exit 0

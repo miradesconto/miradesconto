@@ -113,7 +113,7 @@ jobs:
           done
           git add historico dados/catalogo.json links-afiliados.json produtos.js catalogo _data/produtos.json _data/radar.json index.html
           git add integracoes/social/pauta-do-dia.json integracoes/social/pauta-do-dia.md
-          git add _ofertas _data/ofertas_site.json produtos-extras.js docs/pinterest-destinos.json
+          git add _ofertas _data/ofertas_site.json produtos-extras.js docs/pinterest-destinos.json docs/pins-pausados.json
           git diff --cached --quiet && exit 0
           git commit -m 'Atualiza preços confirmados dos links de afiliado'
           # Never force-push or merge a stale catalog over concurrent edits.

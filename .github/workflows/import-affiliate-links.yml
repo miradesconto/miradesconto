@@ -55,7 +55,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add dados/catalogo.json links-afiliados.json produtos.js catalogo _data/produtos.json index.html
-          git add _ofertas _data/ofertas_site.json _data/black_friday.json produtos-extras.js docs/pinterest-destinos.json
+          git add _ofertas _data/ofertas_site.json _data/black_friday.json produtos-extras.js docs/pinterest-destinos.json docs/pins-pausados.json
           if git diff --cached --quiet; then
             echo 'changed=false' >> "$GITHUB_OUTPUT"
             echo 'Nenhuma mudança real no cadastro; sem commit nem publicação.'

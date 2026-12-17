@@ -1,22 +1,48 @@
-{% assign p = site.data.ofertas_site[page.product_id] %}
+{% assign p = site.data.ofertas_site[page.product_id] %}{% assign now_s = site.time | date: '%s' | plus: 0 %}{% assign show_price = false %}{% if p.priceVerified and p.availability == 'available' and p.priceCheckedAt %}{% assign age = p.priceCheckedAt | date: '%s' | plus: 0 %}{% assign age = now_s | minus: age %}{% if age <= 86400 %}{% assign show_price = true %}{% endif %}{% endif %}{% assign paused = false %}{% if p.availability != 'available' %}{% assign paused = true %}{% endif %}{% assign offer_url = page.url | absolute_url %}{% assign seo_title = p.shortName | append: ' — preço e histórico' %}{% if show_price %}{% capture seo_desc %}{{ p.shortName }} por {{ p.priceText }} (conferido em {{ p.priceCheckedText }}). Veja o histórico de preço e opções parecidas antes de comprar.{% endcapture %}{% else %}{% assign seo_desc = page.description %}{% endif %}
 <!doctype html><html lang="pt-BR"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{{ page.title | escape }} | MiraDesconto</title><meta name="description" content="{{ page.description | escape }}">
-<link rel="canonical" href="{{ page.url | absolute_url }}"><meta property="og:type" content="website"><meta property="og:title" content="{{ page.title | escape }}"><meta property="og:description" content="{{ page.description | escape }}"><meta property="og:url" content="{{ page.url | absolute_url }}"><meta property="og:image" content="{{ p.imageUrl | escape }}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{{ p.imageUrl | escape }}">
-<link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/blog/blog.css"><link rel="stylesheet" href="/blog/artigo.css"><link rel="stylesheet" href="/campanha.css?v=20261023"><link rel="stylesheet" href="/analytics.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"url":{{ page.url | absolute_url | jsonify }},"image":{{ p.imageUrl | jsonify }}}</script>
-<link rel="stylesheet" href="/site-polish.css?v=20261110nav"></head><body><a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<title>{{ seo_title | escape }} | MiraDesconto</title><meta name="description" content="{{ seo_desc | strip | escape }}">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="{{ offer_url }}">
+<meta property="og:site_name" content="MiraDesconto"><meta property="og:title" content="{{ seo_title | escape }}"><meta property="og:description" content="{{ seo_desc | strip | escape }}"><meta property="og:url" content="{{ offer_url }}"><meta property="og:image" content="{{ p.imageUrl | escape }}">
+{% if show_price %}<meta property="og:type" content="product"><meta property="og:price:amount" content="{{ p.price }}"><meta property="og:price:currency" content="BRL"><meta property="og:availability" content="instock"><meta property="product:availability" content="instock">{% else %}<meta property="og:type" content="website">{% endif %}
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{{ p.imageUrl | escape }}">
+<link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/blog/blog.css"><link rel="stylesheet" href="/site-polish.css?v=20261110nav"><link rel="stylesheet" href="/analytics.css"><link rel="stylesheet" href="/oferta.css?v=20261216">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":{{ '/' | absolute_url | jsonify }}},{"@type":"ListItem","position":2,"name":"Ofertas","item":{{ '/' | absolute_url | jsonify }}},{"@type":"ListItem","position":3,"name":{{ p.category | jsonify }}},{"@type":"ListItem","position":4,"name":{{ p.shortName | jsonify }},"item":{{ offer_url | jsonify }}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":{{ p.shortName | jsonify }},"image":[{{ p.imageUrl | jsonify }}],"category":{{ p.category | jsonify }},"url":{{ offer_url | jsonify }},"sku":{{ p.id | jsonify }}{% if show_price %},"offers":{"@type":"Offer","price":{{ p.price | jsonify }},"priceCurrency":"BRL","availability":"https://schema.org/InStock","url":{{ offer_url | jsonify }},"priceValidUntil":{{ p.priceValidUntil | jsonify }}}{% elsif paused %},"offers":{"@type":"Offer","availability":"https://schema.org/OutOfStock","url":{{ offer_url | jsonify }}}{% endif %}}</script>
+</head><body class="offer-body{% if paused %} is-paused{% endif %}"><a class="skip" href="#conteudo">Pular para o conteúdo</a>
 {% include campanha-nav.html %}
-<main class="wrap article-page" id="conteudo"><nav class="breadcrumbs" aria-label="Caminho"><a href="/">Início</a> / <a href="/black-friday/">Black Friday</a> / {{ p.category | escape }}</nav>
-<article class="offer-detail" data-offer-id="{{ page.product_id | escape }}"><div class="offer-photo"><img src="{{ p.imageUrl | escape }}" alt="{{ p.name | escape }}" width="600" height="450" fetchpriority="high"></div><div>
-<p class="eyebrow">{{ p.category | escape }} · {{ p.store | default: 'Mercado Livre' | escape }}</p><h1>{{ p.name | escape }}</h1><p>Confira a configuração e as condições do anúncio antes de comprar.</p>
-<p class="campaign-price" data-offer-price>Consultar preço na loja</p><p class="campaign-checked" data-offer-checked>Preço e disponibilidade devem ser confirmados no anúncio.</p>
-{% if p.available == false %}<p>Este anúncio está fora da seleção atual. <a href="/black-friday/">Ver outras opções →</a></p>{% else %}<a class="campaign-button" href="{{ p.affiliateUrl | escape }}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-item-id="{{ page.product_id | escape }}" data-item-name="{{ p.name | escape }}" data-item-category="{{ p.category | escape }}" data-link-location="product-landing" data-destination-type="product">Conferir oferta ↗</a>{% endif %}
-<p class="campaign-disclosure">Publicidade · Podemos receber comissão por compras elegíveis, sem custo adicional pelo vínculo.</p>
-{% if p.guideUrl %}<p><a class="text-link" href="{{ p.guideUrl }}">Ler análise e cuidados antes de comprar →</a></p>{% endif %}
-<a class="text-link" href="https://www.pinterest.com/pin/create/button/?url={{ page.url | absolute_url | url_encode }}&amp;media={{ p.imageUrl | url_encode }}&amp;description={{ p.name | url_encode }}" target="_blank" rel="noopener noreferrer">Salvar no Pinterest ↗</a>
-</div></article>
-<section class="campaign-checklist"><h2>Confira antes de fechar a compra</h2><ul><li>Modelo, versão e acessórios incluídos no anúncio.</li><li>Preço final no Pix ou parcelado, frete e validade de cupons.</li><li>Vendedor, prazo de entrega, garantia e política de devolução.</li></ul><p>As informações vêm do cadastro do anúncio. Não representam teste prático do produto. O percentual de desconto da loja não comprova o menor preço histórico.</p></section>
-<p><a href="/black-friday/">Ver seleção da Black Friday →</a> · <a href="/catalogo/">Explorar todo o catálogo →</a></p></main>
+<main class="wrap offer-page" id="conteudo">
+<nav class="offer-crumbs" aria-label="Caminho"><a href="/">Início</a><span aria-hidden="true">›</span><a href="/">Ofertas</a><span aria-hidden="true">›</span><span>{{ p.category | escape }}</span></nav>
+<article class="offer-main" data-offer-id="{{ page.product_id | escape }}">
+<div class="offer-photo"><img src="{{ p.imageUrl | escape }}" alt="{{ p.shortName | escape }}" width="600" height="600" fetchpriority="high"></div>
+<div class="offer-buy">
+<p class="offer-eyebrow">{{ p.category | escape }} · {{ p.store | escape }}</p>
+<h1 class="offer-title">{{ p.shortName | escape }}</h1>
+{% if paused %}
+<div class="offer-paused" role="status"><strong>{% if p.availability == 'paused' %}Este anúncio está pausado na loja.{% else %}Este anúncio não está disponível no momento.{% endif %}</strong> {% if p.related.size > 0 %}Veja abaixo opções parecidas que estão disponíveis.{% else %}<a href="/catalogo/">Ver todo o catálogo →</a>{% endif %}</div>
+{% else %}
+<div class="offer-pricebox">
+{% if show_price %}{% if p.oldPriceText %}<p class="offer-old"><s>{{ p.oldPriceText }}</s> <span>preço anterior informado pela loja</span></p>{% endif %}
+<p class="offer-price" data-offer-price data-checked-at="{{ p.priceCheckedAt }}">{{ p.priceText }}</p>
+<p class="offer-checked" data-offer-checked>Conferido em {{ p.priceCheckedText }}. O preço pode mudar na loja.</p>
+{% if p.verdict %}<p class="offer-verdict"><strong>{{ p.verdict.label | escape }}</strong> <span>{{ p.verdict.reason | escape }}</span></p>{% endif %}
+{% else %}<p class="offer-price offer-price-muted">Consultar preço na loja</p><p class="offer-checked">Não temos um preço conferido recente para este anúncio.</p>{% endif %}
+</div>
+<a class="offer-cta" href="{{ p.affiliateUrl | escape }}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-item-id="{{ p.id | escape }}" data-item-name="{{ p.shortName | escape }}" data-item-category="{{ p.category | escape }}" data-link-location="offer-main" data-destination-type="product">Ver {% if p.store == 'Shopee' %}na{% else %}no{% endif %} {{ p.store | escape }} ↗</a>
+<p class="offer-disclosure">Publicidade · link de afiliado. Podemos receber comissão por compras elegíveis, sem custo extra para você.</p>
+{% endif %}
+<p class="offer-save"><a href="https://www.pinterest.com/pin/create/button/?url={{ offer_url | url_encode }}&amp;media={{ p.imageUrl | url_encode }}&amp;description={{ p.shortName | url_encode }}" target="_blank" rel="noopener noreferrer">Salvar no Pinterest ↗</a></p>
+</div>
+</article>
+{% capture related %}{% if p.related.size > 0 %}<section class="offer-related" id="parecidos" aria-labelledby="parecidos-titulo"><div class="offer-section-head"><h2 id="parecidos-titulo">{% if paused %}Opções parecidas disponíveis{% else %}Parecidos para comparar{% endif %}</h2><a href="/catalogo/">Ver todo o catálogo →</a></div><div class="offer-grid">{% for rid in p.related %}{% assign r = site.data.ofertas_site[rid] %}{% include oferta-card.html r=r now_s=now_s %}{% endfor %}</div></section>{% endif %}{% endcapture %}
+{% if paused %}{{ related }}{% endif %}
+{% if p.history %}{% assign h = p.history %}<section class="offer-history" aria-labelledby="historico-titulo"><h2 id="historico-titulo">Histórico de preço</h2><p class="offer-history-note">{{ h.observations }} conferências em {{ h.days }} dias.</p>
+<svg class="offer-chart" viewBox="0 0 100 40" preserveAspectRatio="none" role="img" aria-label="Menor {{ h.minText }}, média {{ h.avgText }}, maior {{ h.maxText }} em {{ h.days }} dias"><polyline fill="none" stroke="currentColor" stroke-width="1.4" vector-effect="non-scaling-stroke" stroke-linejoin="round" points="{% for pt in h.points %}{{ pt.x }},{{ pt.y | times: 0.36 | plus: 2 }} {% endfor %}"/></svg>
+<dl class="offer-stats"><div><dt>Menor</dt><dd>{{ h.minText }}</dd></div><div><dt>Média</dt><dd>{{ h.avgText }}</dd></div><div><dt>Maior</dt><dd>{{ h.maxText }}</dd></div></dl></section>{% endif %}
+<section class="offer-checklist" aria-labelledby="antes-titulo"><h2 id="antes-titulo">Antes de comprar</h2><ul><li>Modelo, versão e acessórios incluídos no anúncio.</li><li>Preço final no Pix ou parcelado, frete e validade de cupons.</li><li>Vendedor, prazo de entrega, garantia e política de devolução.</li></ul>{% if p.guideUrl %}<p><a class="offer-guide" href="{{ p.guideUrl }}">Ler o guia antes de comprar →</a></p>{% endif %}<p class="offer-fineprint">Dados do anúncio e preços observados pelo MiraDesconto; não representam teste prático do produto. O desconto anunciado pela loja não comprova o menor preço histórico.</p></section>
+{% unless paused %}{{ related }}{% endunless %}
+</main>
+{% unless paused %}<div class="offer-sticky" hidden><div class="offer-sticky-text"><strong>{{ p.shortName | truncate: 42 | escape }}</strong>{% if show_price %}<span data-sticky-price>{{ p.priceText }}</span>{% endif %}</div><a href="{{ p.affiliateUrl | escape }}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-item-id="{{ p.id | escape }}" data-item-name="{{ p.shortName | escape }}" data-item-category="{{ p.category | escape }}" data-link-location="offer-sticky" data-destination-type="product">Ver na loja ↗</a></div>{% endunless %}
 {% include campanha-footer.html %}
-<script src="/afiliados.js"></script><script src="/qualidade.js"></script><script src="/produtos.js"></script><script src="/produtos-extras.js"></script><script src="/campanha.js?v=20261023"></script><script src="/analytics-config.js"></script><script src="/analytics.js?v=20261216affiliates2"></script></body></html>
+<script src="/oferta.js?v=20261216" defer></script><script src="/analytics-config.js"></script><script src="/analytics.js?v=20261216affiliates2"></script></body></html>

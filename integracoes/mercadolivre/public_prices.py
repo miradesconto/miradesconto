@@ -50,6 +50,17 @@ def update(current, timestamp, workers=10, rotate=False):
                 fresh, error = None, {'reason': type(exc).__name__}
             if fresh is None:
                 failures[(error or {}).get('reason', 'unconfirmed')] += 1
+                before = products[index]
+                if (error or {}).get('listingStatus') == 'active' and before.get("listingStatus") == "paused":
+                    result["products"][index] = dict(before, listingStatus='active',
+                                                     listingStatusCheckedAt=error['listingStatusCheckedAt'])
+                    changed += 1
+                continue
+            if fresh.get('listingStatus') == 'paused':
+                # Paused listings are recorded but never count as a confirmed price.
+                changed += fresh != products[index]
+                result['products'][index] = fresh
+                failures['listing_paused'] += 1
                 continue
             confirmed += 1
             fresh_ids.add(fresh['id'])
