@@ -1,0 +1,16 @@
+{%- comment -%}
+Define capa_src (caminho relativo ou URL) e capa_abs (URL absoluta) para include.entry,
+na mesma ordem de prioridade de editorial-cover.html.
+{%- endcomment -%}
+{%- assign capa_src = include.entry.custom_image | default: include.entry.cover | default: include.entry.image | default: site.data.editorial_covers[include.entry.slug] -%}
+{%- unless capa_src -%}
+  {%- for capa_id in include.entry.produtos -%}
+    {%- assign capa_produto = site.data.editorial_products[capa_id] | default: site.data.produtos[capa_id] -%}
+    {%- if capa_produto.imageUrl and capa_produto.imageVerifiedOnReview != false -%}{%- assign capa_src = capa_produto.imageUrl -%}{%- break -%}{%- endif -%}
+  {%- endfor -%}
+{%- endunless -%}
+{%- if capa_src -%}
+  {%- if capa_src contains '://' -%}{%- assign capa_abs = capa_src -%}{%- else -%}{%- assign capa_abs = capa_src | absolute_url -%}{%- endif -%}
+{%- else -%}
+  {%- assign capa_abs = '/blog/social.png' | absolute_url -%}
+{%- endif -%}

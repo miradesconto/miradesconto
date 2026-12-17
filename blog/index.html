@@ -5,28 +5,37 @@ layout: null
 {% assign guides = entries | where: "categoria", "guias" %}
 {% assign comparisons = entries | where: "categoria", "comparativos" %}
 {% assign reviews = entries | where: "categoria", "reviews" %}
+{% assign destaque = entries | first %}
+{% assign ultima_data = destaque.atualizado | default: destaque.data %}
+{% for entry in entries %}{% assign entry_data = entry.atualizado | default: entry.data %}{% if entry_data > ultima_data %}{% assign ultima_data = entry_data %}{% endif %}{% endfor %}
+{% include blog-capa.html entry=destaque %}{% assign destaque_capa = capa_src %}
 <!doctype html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Guias de compra e reviews | MiraDesconto</title>
-<meta name="description" content="Guias de compra, comparativos e análises do MiraDesconto para escolher produtos de casa, moda, tecnologia e outras categorias.">
-<meta name="theme-color" content="#ffffff"><link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<title>Guias de compra, comparativos e reviews | MiraDesconto</title>
+<meta name="description" content="{{ entries.size }} guias de compra, comparativos e reviews independentes para escolher notebook, celular, fone, games, casa e mais antes de aproveitar uma promoção.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#ffffff"><link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="canonical" href="https://miradesconto.com.br/blog/">
 <link rel="alternate" hreflang="pt-BR" href="https://miradesconto.com.br/blog/">
 <link rel="alternate" hreflang="en" href="https://miradesconto.com.br/en/blog/">
+<link rel="alternate" hreflang="x-default" href="https://miradesconto.com.br/blog/">
 <meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="MiraDesconto"><meta property="og:type" content="website">
-<meta property="og:title" content="MiraDesconto Editorial | Informação para comprar melhor">
+<meta property="og:title" content="Guias de compra, comparativos e reviews | MiraDesconto">
 <meta property="og:description" content="Guias, comparativos e análises para separar uma boa compra de uma promoção que só parece boa.">
 <meta property="og:url" content="https://miradesconto.com.br/blog/">
-<meta property="og:image" content="https://miradesconto.com.br/blog/social.png">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="MiraDesconto Editorial"><meta name="twitter:description" content="Guias, comparativos e reviews para comprar tecnologia com mais clareza."><meta name="twitter:image" content="https://miradesconto.com.br/blog/social.png">
+<meta property="og:image" content="https://miradesconto.com.br/blog/social.png"><meta property="og:image:alt" content="MiraDesconto Editorial: guias de compra e reviews">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Guias de compra, comparativos e reviews | MiraDesconto"><meta name="twitter:description" content="Guias, comparativos e análises para comprar com mais clareza."><meta name="twitter:image" content="https://miradesconto.com.br/blog/social.png">
+{% if destaque_capa %}<link rel="preload" as="image" href="{{ destaque_capa | relative_url }}" fetchpriority="high">{% endif %}
 <link rel="stylesheet" href="../idiomas.css">
 <link rel="stylesheet" href="blog.css?v=20261013audit"><link rel="stylesheet" href="artigo.css?v=20261013audit">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://miradesconto.com.br/#organization","name":"MiraDesconto","url":"https://miradesconto.com.br/"},{"@type":"CollectionPage","@id":"https://miradesconto.com.br/blog/#page","url":"https://miradesconto.com.br/blog/","name":"MiraDesconto Editorial","description":"Guias de compra, comparativos e reviews de tecnologia.","inLanguage":"pt-BR","publisher":{"@id":"https://miradesconto.com.br/#organization"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://miradesconto.com.br/#organization","name":"MiraDesconto","url":"https://miradesconto.com.br/"},{"@type":"WebSite","@id":"https://miradesconto.com.br/#website","url":"https://miradesconto.com.br/","name":"MiraDesconto","inLanguage":"pt-BR","publisher":{"@id":"https://miradesconto.com.br/#organization"}},{"@type":"Blog","@id":"https://miradesconto.com.br/blog/#blog","url":"https://miradesconto.com.br/blog/","name":"MiraDesconto Editorial","inLanguage":"pt-BR","isPartOf":{"@id":"https://miradesconto.com.br/#website"},"publisher":{"@id":"https://miradesconto.com.br/#organization"}},{"@type":"CollectionPage","@id":"https://miradesconto.com.br/blog/#page","url":"https://miradesconto.com.br/blog/","name":"Guias de compra, comparativos e reviews","description":"Guias de compra, comparativos e reviews independentes do MiraDesconto.","inLanguage":"pt-BR","isPartOf":{"@id":"https://miradesconto.com.br/#website"},"about":{"@id":"https://miradesconto.com.br/blog/#blog"},"publisher":{"@id":"https://miradesconto.com.br/#organization"}{% if ultima_data %},"dateModified":{{ ultima_data | date: '%Y-%m-%d' | jsonify }}{% endif %},"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://miradesconto.com.br/"},{"@type":"ListItem","position":2,"name":"Guias e Reviews","item":"https://miradesconto.com.br/blog/"}]},"mainEntity":{"@type":"ItemList","numberOfItems":{{ entries.size }},"itemListElement":[{% for entry in entries %}{"@type":"ListItem","position":{{ forloop.index }},"url":{{ entry.url | absolute_url | jsonify }},"name":{{ entry.title | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]}}]}</script>
 <link rel="stylesheet" href="../compra.css"><link rel="stylesheet" href="../analytics.css">
-<link rel="stylesheet" href="/site-polish.css?v=20261110nav"></head>
-<body class="mira-polished">
+<link rel="stylesheet" href="/site-polish.css?v=20261110nav">
+<link rel="stylesheet" href="editorial-v2.css?v=20261216">
+</head>
+<body class="mira-polished blog-hub">
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <header class="site-header">
   <div class="wrap header-inner">
@@ -37,158 +46,101 @@ layout: null
 </header>
 
 <main id="conteudo">
-  <section class="editorial-hero">
-    <div class="wrap editorial-hero-inner">
+  <section class="bh-hero">
+    <div class="wrap bh-hero-inner">
+      <nav class="bh-breadcrumbs" aria-label="Caminho de navegação"><a href="/">Início</a><span aria-hidden="true">›</span><span aria-current="page">Guias e Reviews</span></nav>
       <p class="eyebrow">MiraDesconto Editorial</p>
-      <h1>Informação para comprar melhor.</h1>
-      <p class="editorial-hero-lead">Guias, comparativos e análises que ajudam você a entender o produto antes de olhar apenas para o desconto.</p>
-      
+      <h1>Guias de compra, comparativos e reviews</h1>
+      <p class="bh-lead">Entenda o produto antes de olhar o desconto. Conteúdo independente, com fontes e critérios explicados, para você escolher com calma.</p>
+      <form class="bh-search" role="search" action="/blog/" method="get" data-bh-search>
+        <label class="sr-only" for="bh-q">Buscar nos guias e reviews</label>
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="bh-q" name="q" type="search" placeholder="Busque por produto, marca ou assunto" autocomplete="off" enterkeyhint="search">
+        <button type="submit">Buscar</button>
+      </form>
+      <ul class="bh-stats" aria-label="Conteúdos publicados">
+        <li><strong>{{ guides.size }}</strong> guias de compra</li>
+        <li><strong>{{ comparisons.size }}</strong> comparativos</li>
+        <li><strong>{{ reviews.size }}</strong> reviews</li>
+        {% if ultima_data %}<li>Atualizado em <time datetime="{{ ultima_data | date: '%Y-%m-%d' }}">{{ ultima_data | date: '%d/%m/%Y' }}</time></li>{% endif %}
+      </ul>
     </div>
   </section>
 
-
-  <section class="wrap editorial-lane" aria-labelledby="recentes-title">
-    <header class="editorial-lane-head">
-      <div><p class="eyebrow">Novidades do blog</p><h2 id="recentes-title">Publicações mais recentes</h2></div>
-      <p>Os últimos guias, comparativos e análises publicados.</p>
-    </header>
-    <div class="editorial-grid-clean">
-      {% for entry in entries limit: 3 %}
-      <article class="editorial-card-clean">
-        <a class="editorial-card-media" href="{{ entry.url | relative_url }}" aria-label="Abrir {{ entry.title | escape }}">
-          {% include editorial-cover.html entry=entry %}
+  {% if destaque %}
+  {% include blog-tema.html entry=destaque %}
+  <section class="wrap bh-featured" aria-labelledby="recentes-title" data-bh-featured>
+    <h2 id="recentes-title" class="bh-section-title">Publicados recentemente</h2>
+    <div class="bh-featured-grid">
+      <article class="bh-lead-card">
+        <a class="editorial-card-media bh-lead-media" href="{{ destaque.url | relative_url }}" tabindex="-1" aria-hidden="true">
+          {% if destaque_capa %}<img src="{{ destaque_capa | relative_url | escape }}" alt="" width="720" height="450" fetchpriority="high" decoding="async">{% else %}{% include editorial-cover.html entry=destaque %}{% endif %}
         </a>
-        <div class="editorial-card-body">
-          <span class="editorial-category"><time datetime="{{ entry.data | escape }}">{{ entry.data | date: "%d/%m/%Y" }}</time></span>
-          <h3><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></h3>
-          <p>{{ entry.resumo | escape }}</p>
-          <a class="editorial-read" href="{{ entry.url | relative_url }}">Ler conteúdo <span aria-hidden="true">→</span></a>
+        <div class="bh-lead-body">
+          <p class="bh-tags"><span class="bh-tipo bh-tipo--{{ destaque.categoria | default: 'guias' }}">{{ tipo_nome }}</span><span class="bh-tema">{{ tema_nome }}</span></p>
+          <h3><a href="{{ destaque.url | relative_url }}">{{ destaque.title | escape }}</a></h3>
+          <p class="bh-resumo">{{ destaque.resumo | escape }}</p>
+          <a class="bh-cta" href="{{ destaque.url | relative_url }}">Ler {{ tipo_nome | downcase }} <span aria-hidden="true">→</span></a>
         </div>
       </article>
+      <ol class="bh-recent-list">
+        {% for entry in entries offset: 1 limit: 4 %}
+        {% include blog-tema.html entry=entry %}{% include blog-capa.html entry=entry %}
+        <li>
+          <a href="{{ entry.url | relative_url }}">
+            <span class="bh-recent-thumb editorial-card-media">{% if capa_src %}<img src="{{ capa_src | relative_url | escape }}" alt="" width="96" height="72" loading="lazy" decoding="async">{% endif %}</span>
+            <span class="bh-recent-text"><span class="bh-tags"><span class="bh-tipo bh-tipo--{{ entry.categoria | default: 'guias' }}">{{ tipo_nome }}</span></span><strong>{{ entry.title | escape }}</strong><time datetime="{{ entry.data | date: '%Y-%m-%d' }}">{{ entry.data | date: '%d/%m/%Y' }}</time></span>
+          </a>
+        </li>
+        {% endfor %}
+      </ol>
+    </div>
+  </section>
+  {% endif %}
+
+  <section class="wrap bh-library" aria-labelledby="biblioteca-title">
+    <span id="guias" class="bh-anchor"></span><span id="comparativos" class="bh-anchor"></span><span id="reviews" class="bh-anchor"></span>
+    <header class="bh-library-head">
+      <h2 id="biblioteca-title" class="bh-section-title">Todos os conteúdos</h2>
+      <p class="bh-status" aria-live="polite" data-bh-status></p>
+    </header>
+    <div class="bh-filters">
+      <nav class="bh-tabs" aria-label="Tipo de conteúdo">
+        <a href="/blog/" class="bh-tab" data-bh-tipo="todos" aria-current="true">Todos <span>{{ entries.size }}</span></a>
+        <a href="/blog/#guias" class="bh-tab" data-bh-tipo="guias">Guias de compra <span>{{ guides.size }}</span></a>
+        <a href="/blog/#comparativos" class="bh-tab" data-bh-tipo="comparativos">Comparativos <span>{{ comparisons.size }}</span></a>
+        <a href="/blog/#reviews" class="bh-tab" data-bh-tipo="reviews">Reviews <span>{{ reviews.size }}</span></a>
+      </nav>
+      <div class="bh-topics" role="group" aria-label="Filtrar por assunto" hidden data-bh-topics>
+        <button type="button" class="bh-chip" data-bh-tema="todos" aria-pressed="true">Todos os assuntos</button>
+        {% for tema in site.data.blog_temas %}{% assign tema_total = 0 %}{% for entry in entries %}{% include blog-tema.html entry=entry %}{% if tema_slug == tema.slug %}{% assign tema_total = tema_total | plus: 1 %}{% endif %}{% endfor %}{% if tema_total > 0 %}<button type="button" class="bh-chip" data-bh-tema="{{ tema.slug }}" aria-pressed="false">{{ tema.nome }} <span>{{ tema_total }}</span></button>{% endif %}
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="bh-grid" data-bh-grid>
+      {% for entry in entries %}
+        {% if forloop.index <= 5 %}{% include blog-card.html entry=entry recente=true %}{% else %}{% include blog-card.html entry=entry %}{% endif %}
       {% endfor %}
     </div>
-  </section>
-
-  <section class="wrap editorial-entry" aria-labelledby="explorar-title">
-    <div class="editorial-entry-heading">
-      <p class="eyebrow">Escolha como pesquisar</p>
-      <h2 id="explorar-title">O que você quer encontrar?</h2>
+    <div class="bh-empty" hidden data-bh-empty>
+      <p><strong>Nenhum conteúdo encontrado.</strong> Tente outro termo ou veja todos os guias.</p>
+      <button type="button" class="bh-chip" data-bh-reset>Limpar filtros</button>
     </div>
-
-    <nav class="editorial-section-nav" aria-label="Categorias editoriais">
-      <a class="section-nav-card section-nav-guides" href="#guias">
-        <span class="section-nav-index">01</span>
-        <strong>Guias de compra</strong>
-        <small>Para descobrir o que analisar e qual tipo de produto combina com seu uso.</small>
-      </a>
-      <a class="section-nav-card section-nav-comparisons" href="#comparativos">
-        <span class="section-nav-index">02</span>
-        <strong>Comparativos</strong>
-        <small>Para colocar modelos e configurações lado a lado antes de decidir.</small>
-      </a>
-      <a class="section-nav-card section-nav-reviews" href="#reviews">
-        <span class="section-nav-index">03</span>
-        <strong>Reviews e análises</strong>
-        <small>Para entender pontos fortes, limitações e o que realmente vale observar.</small>
-      </a>
-    </nav>
+    <div class="bh-more" hidden data-bh-more-wrap><button type="button" class="bh-more-btn" data-bh-more>Mostrar mais conteúdos</button></div>
   </section>
 
-  <div class="wrap editorial-lanes">
-
-    {% if guides.size > 0 %}
-    <section id="guias" class="editorial-lane lane-guides" aria-labelledby="guias-title">
-      <header class="editorial-lane-head">
-        <div>
-          <p class="eyebrow">Guias de compra</p>
-          <h2 id="guias-title">Entenda antes de escolher.</h2>
-        </div>
-        <p>Conteúdos para definir prioridades, comparar configurações e evitar comprar mais — ou menos — do que você precisa.</p>
-      </header>
-      <div class="editorial-grid-clean">
-        {% for entry in guides %}
-
-        <article class="editorial-card-clean">
-          <a class="editorial-card-media" href="{{ entry.url | relative_url }}" aria-label="Abrir {{ entry.title | escape }}">
-            {% include editorial-cover.html entry=entry %}
-          </a>
-          <div class="editorial-card-body">
-            <span class="editorial-category">Guia</span>
-            <h3><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></h3>
-            <p>{{ entry.resumo | escape }}</p>
-            <a class="editorial-read" href="{{ entry.url | relative_url }}">Ler conteúdo <span aria-hidden="true">→</span></a>
-          </div>
-        </article>
-        {% endfor %}
-      </div>
-    </section>
-    {% endif %}
-
-    {% if comparisons.size > 0 %}
-    <section id="comparativos" class="editorial-lane lane-comparisons" aria-labelledby="comparativos-title">
-      <header class="editorial-lane-head">
-        <div>
-          <p class="eyebrow">Comparativos</p>
-          <h2 id="comparativos-title">Veja a diferença que importa.</h2>
-        </div>
-        <p>Modelos e configurações colocados lado a lado, com foco no uso prático e no preço que faz sentido pagar.</p>
-      </header>
-      <div class="editorial-grid-clean">
-        {% for entry in comparisons %}
-
-        <article class="editorial-card-clean">
-          <a class="editorial-card-media" href="{{ entry.url | relative_url }}" aria-label="Abrir {{ entry.title | escape }}">
-            {% include editorial-cover.html entry=entry %}
-          </a>
-          <div class="editorial-card-body">
-            <span class="editorial-category">Comparativo</span>
-            <h3><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></h3>
-            <p>{{ entry.resumo | escape }}</p>
-            <a class="editorial-read" href="{{ entry.url | relative_url }}">Ler conteúdo <span aria-hidden="true">→</span></a>
-          </div>
-        </article>
-        {% endfor %}
-      </div>
-    </section>
-    {% endif %}
-
-    {% if reviews.size > 0 %}
-    <section id="reviews" class="editorial-lane lane-reviews" aria-labelledby="reviews-title">
-      <header class="editorial-lane-head">
-        <div>
-          <p class="eyebrow">Reviews e análises</p>
-          <h2 id="reviews-title">Olhe além da ficha técnica.</h2>
-        </div>
-        <p>Análises focadas nos detalhes que mudam a decisão: limitações, perfil de uso, alternativas e contexto de preço.</p>
-      </header>
-      <div class="editorial-grid-clean">
-        {% for entry in reviews %}
-
-        <article class="editorial-card-clean">
-          <a class="editorial-card-media" href="{{ entry.url | relative_url }}" aria-label="Abrir {{ entry.title | escape }}">
-            {% include editorial-cover.html entry=entry %}
-          </a>
-          <div class="editorial-card-body">
-            <span class="editorial-category">Review</span>
-            <h3><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></h3>
-            <p>{{ entry.resumo | escape }}</p>
-            <a class="editorial-read" href="{{ entry.url | relative_url }}">Ler conteúdo <span aria-hidden="true">→</span></a>
-          </div>
-        </article>
-        {% endfor %}
-      </div>
-    </section>
-    {% endif %}
-
-  </div>
-
-  <section class="wrap editorial-method">
+  <section class="wrap bh-method" aria-labelledby="metodo-title">
     <div>
       <p class="eyebrow">Nosso critério</p>
-      <h2>Conteúdo independente e organizado.</h2>
+      <h2 id="metodo-title">Como escrevemos cada guia</h2>
     </div>
-    <p>Aqui você encontra artigos, análises e comparativos. Para consultar anúncios e preços, visite as páginas de ofertas e catálogo.</p>
-    <a href="../transparencia.html">Como o MiraDesconto trabalha <span aria-hidden="true">→</span></a>
+    <ul>
+      <li><strong>Fontes informadas.</strong> Ficha do fabricante, anúncio e documentação oficial, com data de consulta.</li>
+      <li><strong>Sem nota inventada.</strong> Não atribuímos estrelas nem dizemos que testamos o que não testamos.</li>
+      <li><strong>Publicidade identificada.</strong> Links de afiliado são marcados e não mudam a análise.</li>
+    </ul>
+    <a class="bh-cta" href="../transparencia.html">Como o MiraDesconto trabalha <span aria-hidden="true">→</span></a>
   </section>
 </main>
 
@@ -199,6 +151,7 @@ layout: null
   </div>
 </footer>
 <script src="blog.js?v=20261013audit" defer></script>
+<script src="editorial-v2.js?v=20261216" defer></script>
 <script src="../analytics-config.js"></script><script src="../analytics.js?v=20261216affiliates2"></script>
 </body>
 </html>

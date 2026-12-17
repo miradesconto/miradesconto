@@ -59,7 +59,7 @@ Sem testar o mesmo notebook, na mesma tarefa e nas mesmas condições, não dá 
 
 Verifique se o menor valor corresponde ao suporte completo, ao tamanho desejado e ao material anunciado. Some o frete. Fotos de várias versões no mesmo anúncio não significam que todas estejam incluídas.
 
-Na [seleção de suportes para notebook](/shopee-gamer/#suporte-notebook), confira as opções cadastradas e o preço na loja. Para reorganizar o restante da mesa, veja também [como escolher mouse, teclado e acessórios](/blog/mouse-teclado-acessorios-setup/).
+Na [seleção de suportes para notebook](/achadinhos-shopee/#suporte-notebook), confira as opções cadastradas e o preço na loja. Para reorganizar o restante da mesa, veja também [como escolher mouse, teclado e acessórios](/blog/mouse-teclado-acessorios-setup/).
 
 ## Dúvidas rápidas
 

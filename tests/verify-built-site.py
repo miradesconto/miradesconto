@@ -32,7 +32,7 @@ for file in root.rglob('*.html'):
     assert '{{' not in text and '{%' not in text, f'Unrendered Liquid: {file}'
     pages[file.relative_to(root).as_posix()]=Page(text)
 sitemap=ElementTree.parse(root/'sitemap.xml')
-urls=[e.text for e in sitemap.findall('.//{*}loc')]
+urls=[e.text for e in sitemap.findall('./{http://www.sitemaps.org/schemas/sitemap/0.9}url/{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
 assert len(urls)==len(set(urls)), 'Sitemap contains duplicate URLs'
 source=Path(__file__).resolve().parents[1]
 for file in (source/'_compras').glob('*.md'):
@@ -108,13 +108,13 @@ for key in editorial + ['radar/index.html']:
     text=(root/key).read_text(encoding='utf-8')
     assert 'blog.js?v=20261013audit' in text, f'Image recovery missing: {key}'
 # The public sections share one menu and keep their landing page purpose.
-main_routes = ['/', '/black-friday/', '/catalogo/', '/radar/', '/blog/', '/sobre.html']
-main_menu = ['/', '/blog/', '/sobre.html']
+main_routes = ['/', '/achadinhos-shopee/', '/black-friday/', '/catalogo/', '/radar/', '/blog/', '/sobre.html']
+main_menu = ['/', '/achadinhos-shopee/', '/blog/', '/sobre.html']
 def route_file(route):
     return route.lstrip('/') + ('index.html' if route.endswith('/') else '')
 
 menu_pages = [route_file(route) for route in main_routes]
-other_pages = ['transparencia.html', 'privacidade.html', 'shopee-gamer/index.html']
+other_pages = ['transparencia.html', 'privacidade.html']
 for key in menu_pages + other_pages + editorial[1:]:
     page_text = (root / key).read_text(encoding='utf-8')
     menu = re.search(r'<nav class="mira-global-nav"[^>]*>(.*?)</nav>', page_text, re.S)

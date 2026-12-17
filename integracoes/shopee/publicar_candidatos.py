@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "_data/shopee_gamer_publicados.json"
 PHOTOS = ROOT / "_data/shopee_fotos_locais.json"
 MAX_NEW = 12
+MIN_SALES, MIN_RATING = 50, 4.5  # abaixo disso o anúncio não entra na vitrine
 IMAGE_HOSTS = {"cf.shopee.com.br", "down-br.img.susercontent.com", "sg-live-01.slatic.net"}
 
 
@@ -23,6 +24,13 @@ def image_allowed(url):
         parts = urlsplit(url or "")
         return parts.scheme == "https" and parts.hostname in IMAGE_HOSTS and not parts.username
     except ValueError:
+        return False
+
+
+def boa_reputacao(node):
+    try:
+        return int(node.get("sales") or 0) >= MIN_SALES and float(node.get("ratingStar") or 0) >= MIN_RATING
+    except (TypeError, ValueError):
         return False
 
 
@@ -66,6 +74,8 @@ def prepare(preview, bundle):
             keyword = candidate["matched_keyword"]
             if not tokens(keyword) or not categoria_coerente(keyword, title):
                 raise ValueError("categoria divergente")
+            if not boa_reputacao(node):
+                raise ValueError("vendas ou avaliação abaixo do mínimo")
             low, high = brl(node.get("priceMin")), brl(node.get("priceMax"))
             if not low or not high or float(low) > float(high) or not title.strip():
                 raise ValueError("preço inválido")

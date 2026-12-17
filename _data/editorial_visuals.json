@@ -318,5 +318,35 @@
     "kicker": "COMPARATIVO",
     "hook": "Vidro ou plástico na cozinha?",
     "tone": "cream"
+  },
+  "comedouro-elevado-para-pet-como-escolher": {
+    "kicker": "GUIA DE COMPRA",
+    "hook": "Comedouro na altura certa",
+    "tone": "mint"
+  },
+  "saco-a-vacuo-ou-caixa-organizadora-guarda-roupa": {
+    "kicker": "COMPARATIVO",
+    "hook": "Vácuo ou caixa?",
+    "tone": "sage"
+  },
+  "garrafa-termica-ou-copo-termico-qual-escolher": {
+    "kicker": "COMPARATIVO",
+    "hook": "Garrafa ou copo térmico?",
+    "tone": "cream"
+  },
+  "bolsa-para-trabalho-tiracolo-sacola-ou-mochila": {
+    "kicker": "COMPARATIVO",
+    "hook": "Qual bolsa leva seu dia?",
+    "tone": "cream"
+  },
+  "organizador-de-mala-como-escolher": {
+    "kicker": "GUIA DE COMPRA",
+    "hook": "Mala em ordem",
+    "tone": "blue"
+  },
+  "escova-de-limpeza-eletrica-ou-manual": {
+    "kicker": "COMPARATIVO",
+    "hook": "Elétrica ou manual?",
+    "tone": "mint"
   }
 }

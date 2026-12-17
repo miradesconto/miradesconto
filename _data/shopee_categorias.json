@@ -1,0 +1,368 @@
+[
+  {
+    "nome": "Cozinha",
+    "slug": "cozinha",
+    "resumo": "Potes, garrafas, organizadores e utensílios para o preparo do dia a dia.",
+    "grupos": [
+      {
+        "keyword": "organizador de cozinha",
+        "label": "Organização de cozinha",
+        "slug": "organizador-de-cozinha"
+      },
+      {
+        "keyword": "potes hermeticos",
+        "label": "Potes herméticos",
+        "slug": "potes-hermeticos"
+      },
+      {
+        "keyword": "utensilios silicone",
+        "label": "Utensílios de silicone",
+        "slug": "utensilios-silicone"
+      },
+      {
+        "keyword": "garrafa termica",
+        "label": "Garrafas e copos térmicos",
+        "slug": "garrafa-termica"
+      }
+    ],
+    "guias": [
+      {
+        "url": "/blog/garrafa-termica-ou-copo-termico-qual-escolher/",
+        "texto": "garrafa ou copo térmico"
+      },
+      {
+        "url": "/blog/potes-hermeticos-como-escolher/",
+        "texto": "potes herméticos"
+      }
+    ]
+  },
+  {
+    "nome": "Casa e organização",
+    "slug": "casa",
+    "resumo": "Limpeza, guarda-roupa e soluções para aproveitar paredes e prateleiras.",
+    "grupos": [
+      {
+        "keyword": "organizador guarda roupa",
+        "label": "Organização de roupas",
+        "slug": "organizador-guarda-roupa"
+      },
+      {
+        "keyword": "escova limpeza",
+        "label": "Escovas de limpeza",
+        "slug": "escova-limpeza"
+      },
+      {
+        "keyword": "prateleira decorativa",
+        "label": "Prateleiras",
+        "slug": "prateleira-decorativa"
+      },
+      {
+        "keyword": "nicho parede",
+        "label": "Nichos de parede",
+        "slug": "nicho-parede"
+      }
+    ],
+    "guias": [
+      {
+        "url": "/blog/saco-a-vacuo-ou-caixa-organizadora-guarda-roupa/",
+        "texto": "saco a vácuo ou caixa"
+      },
+      {
+        "url": "/blog/escova-de-limpeza-eletrica-ou-manual/",
+        "texto": "escova elétrica ou manual"
+      }
+    ]
+  },
+  {
+    "nome": "Pets",
+    "slug": "pets",
+    "resumo": "Comedouros e brinquedos para cães e gatos.",
+    "grupos": [
+      {
+        "keyword": "comedouro pet",
+        "label": "Comedouros",
+        "slug": "comedouro-pet"
+      },
+      {
+        "keyword": "brinquedo pet",
+        "label": "Brinquedos para pets",
+        "slug": "brinquedo-pet"
+      }
+    ],
+    "guias": [
+      {
+        "url": "/blog/comedouro-elevado-para-pet-como-escolher/",
+        "texto": "comedouro elevado"
+      },
+      {
+        "url": "/blog/brinquedos-para-gatos-eletrico-ou-catnip/",
+        "texto": "brinquedos para gatos"
+      }
+    ]
+  },
+  {
+    "nome": "Moda e acessórios",
+    "slug": "moda",
+    "resumo": "Bolsas, mochilas e acessórios de cabelo.",
+    "grupos": [
+      {
+        "keyword": "bolsa feminina",
+        "label": "Bolsas femininas",
+        "slug": "bolsa-feminina"
+      },
+      {
+        "keyword": "acessorios cabelo",
+        "label": "Acessórios de cabelo",
+        "slug": "acessorios-cabelo"
+      }
+    ],
+    "guias": [
+      {
+        "url": "/blog/bolsa-para-trabalho-tiracolo-sacola-ou-mochila/",
+        "texto": "bolsa para trabalho"
+      }
+    ]
+  },
+  {
+    "nome": "Viagem",
+    "slug": "viagem",
+    "resumo": "Necessaires e organizadores de mala.",
+    "grupos": [
+      {
+        "keyword": "necessaire viagem",
+        "label": "Necessaires",
+        "slug": "necessaire-viagem"
+      },
+      {
+        "keyword": "organizador viagem",
+        "label": "Organização de viagem",
+        "slug": "organizador-viagem"
+      }
+    ],
+    "guias": [
+      {
+        "url": "/blog/organizador-de-mala-como-escolher/",
+        "texto": "organizador de mala"
+      },
+      {
+        "url": "/blog/necessaire-viagem-como-escolher/",
+        "texto": "necessaire"
+      }
+    ]
+  },
+  {
+    "nome": "Papelaria",
+    "slug": "papelaria",
+    "resumo": "Canetas, marcadores e material escolar.",
+    "grupos": [
+      {
+        "keyword": "material escolar",
+        "label": "Papelaria",
+        "slug": "material-escolar"
+      }
+    ]
+  },
+  {
+    "nome": "Automotivo",
+    "slug": "automotivo",
+    "resumo": "Acessórios para usar no carro.",
+    "grupos": [
+      {
+        "keyword": "acessorios carro",
+        "label": "Acessórios automotivos",
+        "slug": "acessorios-carro"
+      }
+    ]
+  },
+  {
+    "nome": "Setup",
+    "slug": "setup",
+    "resumo": "Suportes, iluminação e organização da mesa.",
+    "grupos": [
+      {
+        "keyword": "organizador de cabos",
+        "label": "Organizadores de cabos",
+        "slug": "organizador-de-cabos"
+      },
+      {
+        "keyword": "suporte headset",
+        "label": "Suportes para headset",
+        "slug": "suporte-headset"
+      },
+      {
+        "keyword": "suporte notebook",
+        "label": "Suportes para notebook",
+        "slug": "suporte-notebook"
+      },
+      {
+        "keyword": "suporte para monitor",
+        "label": "Suportes para monitor",
+        "slug": "suporte-para-monitor"
+      },
+      {
+        "keyword": "apoio de pulso",
+        "label": "Apoios de pulso",
+        "slug": "apoio-de-pulso"
+      },
+      {
+        "keyword": "kit limpeza teclado",
+        "label": "Limpeza de eletrônicos",
+        "slug": "kit-limpeza-teclado"
+      },
+      {
+        "keyword": "luminaria monitor",
+        "label": "Luminárias para o setup",
+        "slug": "luminaria-monitor"
+      },
+      {
+        "keyword": "fita led usb",
+        "label": "Fitas LED USB",
+        "slug": "fita-led-usb"
+      },
+      {
+        "keyword": "painel perfurado organizador",
+        "label": "Painéis organizadores",
+        "slug": "painel-perfurado-organizador"
+      },
+      {
+        "keyword": "mesa gamer",
+        "label": "Mesas gamer",
+        "slug": "mesa-gamer"
+      },
+      {
+        "keyword": "cadeira gamer",
+        "label": "Cadeiras gamer",
+        "slug": "cadeira-gamer"
+      }
+    ],
+    "guias": [
+      {
+        "url": "/blog/suporte-para-notebook-como-escolher/",
+        "texto": "suporte para notebook"
+      },
+      {
+        "url": "/blog/kit-limpeza-teclado-vale-a-pena/",
+        "texto": "kit de limpeza"
+      }
+    ]
+  },
+  {
+    "nome": "Gaming",
+    "slug": "gaming",
+    "resumo": "Periféricos, consoles e controles.",
+    "grupos": [
+      {
+        "keyword": "headset gamer",
+        "label": "Headsets gamer",
+        "slug": "headset-gamer"
+      },
+      {
+        "keyword": "mouse gamer sem fio",
+        "label": "Mouses sem fio",
+        "slug": "mouse-gamer-sem-fio"
+      },
+      {
+        "keyword": "mousepad gamer",
+        "label": "Mousepads",
+        "slug": "mousepad-gamer"
+      },
+      {
+        "keyword": "teclado mecanico switch red",
+        "label": "Teclados mecânicos switch red",
+        "slug": "teclado-mecanico-switch-red"
+      },
+      {
+        "keyword": "monitor gamer 144hz",
+        "label": "Monitores gamer 144 Hz",
+        "slug": "monitor-gamer-144hz"
+      },
+      {
+        "keyword": "boneco gamer",
+        "label": "Bonecos e miniaturas gamer",
+        "slug": "boneco-gamer"
+      },
+      {
+        "keyword": "console playstation 5",
+        "label": "PlayStation 5",
+        "slug": "console-playstation-5"
+      },
+      {
+        "keyword": "console xbox series",
+        "label": "Xbox Series X e S",
+        "slug": "console-xbox-series"
+      },
+      {
+        "keyword": "controle dualsense",
+        "label": "Controles DualSense para PS5",
+        "slug": "controle-dualsense"
+      },
+      {
+        "keyword": "controle xbox series",
+        "label": "Controles para Xbox Series",
+        "slug": "controle-xbox-series"
+      }
+    ]
+  },
+  {
+    "nome": "PC e hardware",
+    "slug": "pc",
+    "resumo": "Peças, armazenamento e conexões.",
+    "grupos": [
+      {
+        "keyword": "placa de video rtx",
+        "label": "Placas de vídeo RTX",
+        "slug": "placa-de-video-rtx"
+      },
+      {
+        "keyword": "ssd nvme 1tb",
+        "label": "SSDs NVMe 1 TB",
+        "slug": "ssd-nvme-1tb"
+      },
+      {
+        "keyword": "hub usb",
+        "label": "Hubs USB",
+        "slug": "hub-usb"
+      },
+      {
+        "keyword": "leitor cartao usb",
+        "label": "Leitores de cartão",
+        "slug": "leitor-cartao-usb"
+      }
+    ],
+    "guias": [
+      {
+        "url": "/blog/hub-usb-c-como-escolher/",
+        "texto": "hub USB-C"
+      }
+    ]
+  },
+  {
+    "nome": "Celulares",
+    "slug": "celulares",
+    "resumo": "Energia e apoio para o celular.",
+    "grupos": [
+      {
+        "keyword": "suporte celular mesa",
+        "label": "Suportes para celular",
+        "slug": "suporte-celular-mesa"
+      },
+      {
+        "keyword": "power bank usb c",
+        "label": "Carregadores portáteis",
+        "slug": "power-bank-usb-c"
+      }
+    ]
+  },
+  {
+    "nome": "Áudio",
+    "slug": "audio",
+    "resumo": "Captação de voz e som.",
+    "grupos": [
+      {
+        "keyword": "microfone usb",
+        "label": "Microfones USB",
+        "slug": "microfone-usb"
+      }
+    ]
+  }
+]

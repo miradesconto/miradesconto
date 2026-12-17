@@ -1,34 +1,9 @@
 {
-  "generatedAt": "2026-12-16T22:37:27+00:00",
-  "trendsCheckedAt": "2026-12-16T20:27:00+00:00",
-  "trends": [
-    {
-      "keyword": "consola playstation 5 sony slim standard 1tb bueno",
-      "categoryId": null,
-      "group": "mais_buscadas"
-    },
-    {
-      "keyword": "iphone 15 pro max",
-      "categoryId": null,
-      "group": "mais_buscadas"
-    },
-    {
-      "keyword": "notebook",
-      "categoryId": null,
-      "group": "mais_buscadas"
-    },
-    {
-      "keyword": "iphone 17 pro max",
-      "categoryId": null,
-      "group": "populares"
-    }
-  ],
+  "generatedAt": "2026-12-17T16:03:27+00:00",
+  "trendsCheckedAt": "2026-12-17T09:42:10+00:00",
+  "trends": [],
   "highlights": [],
   "items": {},
-  "matches": {
-    "MLB5988661118": [
-      "iphone 17 pro max"
-    ]
-  },
-  "cursor": 62
+  "matches": {},
+  "cursor": 122
 }
