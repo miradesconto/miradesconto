@@ -42,7 +42,7 @@ const server = http.createServer((req,res) => {
      return {h1:document.querySelectorAll('h1').length, navCount:nav.querySelectorAll('a').length,navWidth:Math.round(rect.width),horizontalOverflow:Math.max(0,document.documentElement.scrollWidth-innerWidth),title:document.title};
     });
     assert.equal(results.h1,1,sitePage.name+' needs one H1');
-    assert.equal(results.navCount,3,sitePage.name+' must have three menu entries');
+    assert.equal(results.navCount,/^en|-en/.test(sitePage.name)?3:4,sitePage.name+' must have the expected menu entries');
     assert.ok(results.horizontalOverflow<=8,sitePage.name+' overflows '+device.name+' by '+results.horizontalOverflow+'px');
     if(sitePage.name==='ofertas-pt'){
       await page.locator('[data-layout-option="gamer"]').click();
