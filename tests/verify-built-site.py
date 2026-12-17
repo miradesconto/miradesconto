@@ -241,3 +241,38 @@ for file in sorted((source / '_ofertas').glob('*.md')):
             local += 'index.html'
         assert (root / local).exists(), (key, href)
 print(f'OK: {with_price + without_price} ofertas com Product e links válidos ({with_price} com preço, {without_price} sem)')
+
+# Theme lists (Pinterest destinations): data, price within 24h, sponsored links, no sales counts.
+lists_data = json.loads((source / '_data/listas_site.json').read_text(encoding='utf-8'))
+for slug, lst in lists_data.items():
+    key = f'lista/{slug}/index.html'
+    p, html = pages[key], (root / key).read_text(encoding='utf-8')
+    assert p.h1 == 1 and p.canonical == [f'{origin}/lista/{slug}/'] and len(p.description) == 1 and p.description[0], key
+    assert {s['@type'] for s in p.schema} >= {'CollectionPage', 'BreadcrumbList'}, key
+    by_name = {}
+    for item in lst['items']:
+        by_name.setdefault(item['shortName'], []).append(item)
+    collection = next(s for s in p.schema if s['@type'] == 'CollectionPage')
+    for entry in collection['mainEntity']['itemListElement']:
+        offer = entry['item'].get('offers')
+        if offer:
+            matches = [i for i in by_name.get(entry['item']['name'], []) if i.get('price') == offer['price']]
+            assert matches, (key, entry['item']['name'], offer['price'])
+            age = (built_at - datetime.fromisoformat(matches[0]['priceCheckedAt'])).total_seconds()
+            assert age <= 86400, (key, 'preço com mais de 24 horas')
+    assert ('noindex' in re.search(r'<meta name="robots" content="([^"]+)"', html)[1]) == bool(lst['thin']), key
+    for tag in re.findall(r'<a [^>]*data-link-location="list-item"[^>]*>', html):
+        assert 'sponsored' in tag and 'data-item-id=' in tag, (key, tag)
+    assert not re.search(r'\d[\d.,]*\s*(mil\s+)?vendid', html, re.I), (key, 'contagem de vendas na página')
+    for href in p.links:
+        u = urlsplit(href)
+        if u.scheme or u.netloc:
+            continue
+        local = unquote(u.path).lstrip('/')
+        if not local or local.endswith('/'):
+            local += 'index.html'
+        assert (root / local).exists(), (key, href)
+hub = pages['listas/index.html']
+hub_lists = {h for h in hub.links if h.startswith('/lista/')}
+assert hub_lists == {f'/lista/{s}/' for s, l in lists_data.items() if not l['thin']}, hub_lists
+print(f'OK: {len(lists_data)} listas e hub com dados, preço até 24h e links válidos')

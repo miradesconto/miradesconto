@@ -306,6 +306,47 @@ class PublicadorTests(unittest.TestCase):
         self.assertIn("afiliado", post["description"])
         self.assertEqual(len(self.api.posts), 1)
 
+    LISTA1 = "https://miradesconto.com.br/lista/setup-gamer-barato/?item=shopee-1#p-shopee-1"
+    LISTA2 = "https://miradesconto.com.br/lista/organizar-mesa/?item=shopee-2#p-shopee-2"
+
+    def _destinos(self, *ids):
+        urls = {"1": self.LISTA1, "2": self.LISTA2}
+        return {f"shopee-{i}": {"slug": "x", "url": urls[i]} for i in ids}
+
+    def test_link_do_pin_e_a_lista(self):
+        r = self._run(destinos=self._destinos("1", "2"), check_live=lambda url, item: None)
+        self.assertEqual(r["publicado"], "1")
+        self.assertEqual(self.api.posts[0]["link"], self.LISTA1)
+        final = self.saves[-1]["posts"]["1"]
+        self.assertEqual(final["link"], self.LISTA1)
+        self.assertEqual(final["affiliate"], "https://s.shopee.com.br/abc")
+
+    def test_item_fora_das_listas_nao_vira_pin(self):
+        r = self._run(destinos=self._destinos("2"), check_live=lambda url, item: None)
+        self.assertEqual(r["publicado"], "2")
+        self.assertEqual(self.api.posts[0]["link"], self.LISTA2)
+
+    def test_pula_item_se_lista_no_ar_nao_tem_o_cartao(self):
+        def check(url, item):
+            if item == "1":
+                raise RuntimeError("cartão ausente")
+        r = self._run(destinos=self._destinos("1", "2"), check_live=check)
+        self.assertEqual(r["publicado"], "2")
+        self.assertNotIn("1", self.saves[-1]["posts"])
+
+    def test_duplicata_pelo_link_de_afiliado(self):
+        from escala import publicar
+        self.api = ApiFalsa(existentes={publicar.normalize("https://s.shopee.com.br/abc"): "999"})
+        r = self._run(destinos=self._destinos("1"), check_live=lambda url, item: None)
+        self.assertIsNone(r.get("publicado"))
+        self.assertEqual(self.api.posts, [])
+
+    def test_descricao_menciona_lista(self):
+        self._run(destinos=self._destinos("1"), check_live=lambda url, item: None)
+        descricao = self.api.posts[0]["description"]
+        self.assertIn("lista do MiraDesconto", descricao)
+        self.assertIn("afiliad", descricao.lower())
+
     def test_envio_incerto_bloqueia(self):
         estado = {"schemaVersion": 1, "posts": {"9": {"status": "uncertain", "link": "x"}}}
         with self.assertRaises(RuntimeError):
@@ -428,10 +469,18 @@ class PublicadorTests(unittest.TestCase):
                 return "blob-igual"
             return ""
         caminho = Path(self.tmp.name) / "estado.json"
-        self.publicar.salvar_estado({"schemaVersion": 1, "posts": {}}, path=caminho, git=git, raiz=Path(self.tmp.name))
+        geracoes = []
+        gerar = lambda raiz: geracoes.append(raiz) or ["_data/listas_site.json"]
+        self.publicar.salvar_estado({"schemaVersion": 1, "posts": {}}, path=caminho, git=git, raiz=Path(self.tmp.name),
+                                    gerar=gerar)
         nomes = [c[0] for c in chamadas]
         self.assertEqual(nomes.count("push"), 2)
-        self.assertIn("rebase", nomes)
+        self.assertNotIn("rebase", nomes)
+        self.assertIn(("reset", "--hard", "origin/main"), chamadas)
+        self.assertEqual(len(geracoes), 2)  # lista regenerada também depois de alinhar com a main
+        commits = [c for c in chamadas if c[0] == "commit"]
+        self.assertEqual(len(commits), 2)
+        self.assertTrue(all("_data/listas_site.json" in c and "estado.json" in c for c in commits))
 
     def test_salvar_estado_desiste_se_outro_mexeu_no_estado(self):
         blobs = iter(["blob-novo", "blob-antigo"])

@@ -116,9 +116,15 @@ def _host(url):
         return None
 
 
-def candidatos(rows, usados):
+def candidatos(rows, usados, destinos=None):
+    """Com `destinos` (docs/pinterest-listas.json), só entra quem está numa lista do site."""
     saida = []
     for row in rows:
+        destino = None
+        if destinos is not None:
+            destino = destinos.get(f"shopee-{row.get('item_id')}")
+            if not destino:
+                continue
         sales = row.get("sales")
         if not isinstance(sales, int) or isinstance(sales, bool) or sales < MIN_VENDAS:
             continue
@@ -130,6 +136,8 @@ def candidatos(rows, usados):
             continue
         l1, l2, sub = titulo_regra(row.get("title"))
         pilulas = [p for p in (vendas_txt(sales), "Bem avaliado na Shopee", rotulo(row.get("keyword"))) if p]
+        if destino:
+            row = {**row, "destino": destino["url"], "lista": destino["slug"]}
         saida.append({**row, "item_id": str(row["item_id"]), "linha1": l1, "linha2": l2,
                       "subtitulo": sub, "pilulas": pilulas})
     return sorted(saida, key=lambda x: x["sales"], reverse=True)

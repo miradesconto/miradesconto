@@ -22,7 +22,8 @@ Pins com aparência profissional de e-commerce: nítidos, legíveis, padronizado
 - Não usar imagens inventadas que apresentem outro produto como se fosse o anunciado; preferir fotos autorizadas ou composição genérica com aviso apropriado.
 
 ## Integridade comercial
-- O link do pin deve levar **diretamente ao link original de afiliado do produto** no Mercado Livre ou na Shopee. **Não usar miradesconto.com.br como destino dos pins comerciais nesta campanha.**
+- Pins manuais (fila `fila_afiliados.json`): o link leva **diretamente ao link original de afiliado do produto** no Mercado Livre ou na Shopee.
+- Pins automáticos da Shopee (escala): desde 17/12/2026, por decisão do dono, o link leva à **lista temática do MiraDesconto** onde o achado aparece (`/lista/<tema>/?item=shopee-<id>#p-shopee-<id>`, tirado de `docs/pinterest-listas.json`). O pin só sai se a lista já publicada no site mostrar o cartão do achado; o link de afiliado fica registrado no estado em `affiliate` e também conta para evitar duplicata.
 - Manter intactos os parâmetros de atribuição; não inventar, substituir nem retirar o rastreamento.
 - Verificar correspondência entre produto da arte, descrição, link, marketplace e página final antes da publicação.
 - Inserir aviso claro de publicidade/afiliação. Não prometer descontos, preços, estoque ou entrega não verificados.
@@ -56,7 +57,7 @@ A automação no GitHub agenda a execução da fila; **ela não cria artes nem v
 
 ## Pins automáticos (aprovado pelo Caio em 29/11/2026)
 - A automação `integracoes/pinterest/escala/` (workflow `pinterest-escala.yml`) cria as artes sozinha, **no mesmo padrão visual** deste documento: logo original recortado de um pin aprovado, Poppins, título preto/verde, até 3 pílulas, foto real do produto, botão "VER OFERTA" e rodapé de publicidade.
-- Para esses pins, a **revisão visual humana pin a pin é substituída** pela revisão automática do Gemini. Ele reprova foto borrada, texto cortado, produto incompatível, logo distorcido e qualquer preço ou desconto escrito. Somam-se as travas do código: link de afiliado original, sem duplicatas, envio incerto bloqueia, máximo de 5 por dia e falha fechada.
+- Para esses pins, a **revisão visual humana pin a pin é substituída** pela revisão automática do Gemini. Ele reprova foto borrada, texto cortado, produto incompatível, logo distorcido e qualquer preço ou desconto escrito. Somam-se as travas do código: destino na lista do site conferido no ar, sem duplicatas (pelo link da lista e pelo de afiliado), envio incerto bloqueia, máximo de 5 por dia e falha fechada.
 - Pílulas só com fatos da API da Shopee: "+N mil vendidos" (arredondado para baixo), "Bem avaliado na Shopee" (a mineração só aceita nota ≥ 4,5) e a categoria. **Sem preço na arte**: o pin dura meses e o preço muda.
 - O Claude confere amostras das artes publicadas nas sessões de trabalho. A ativação depende da variável `MIRA_PINTEREST_ESCALA_ENABLED=true`.
 - Todo o resto deste padrão continua valendo.

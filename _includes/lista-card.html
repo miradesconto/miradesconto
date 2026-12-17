@@ -1,0 +1,10 @@
+{% assign c = include.c %}{% assign c_price = false %}{% if c.priceText and c.priceCheckedAt %}{% assign c_age = c.priceCheckedAt | date: '%s' | plus: 0 %}{% assign c_age = include.now_s | minus: c_age %}{% if c_age <= 86400 %}{% assign c_price = true %}{% endif %}{% endif %}<article class="list-card{% if c.missing %} is-missing{% endif %}" id="p-{{ c.id }}">
+{% if c.imageUrl %}<img src="{{ c.imageUrl | escape }}" alt="" width="240" height="240" loading="lazy">{% else %}<div class="list-card-noimg" aria-hidden="true"></div>{% endif %}
+<p class="list-card-store">{{ c.store | escape }}</p>
+<h2 class="list-card-name">{{ c.shortName | escape }}</h2>
+{% if c.missing %}<p class="list-card-note">Este achado pode ter saído da loja.</p>
+{% else %}{% if c_price %}<p class="list-price" data-checked-at="{{ c.priceCheckedAt }}"><strong>{{ c.priceText }}</strong><span>conferido em {{ c.priceCheckedText }}</span></p>{% else %}<p class="list-price-muted">Ver preço na loja</p>{% endif %}
+<a class="list-buy" href="{{ c.affiliateUrl | escape }}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-item-id="{{ c.id | escape }}" data-item-name="{{ c.shortName | escape }}" data-link-location="list-item" data-destination-type="product">Ver {% if c.store == 'Shopee' %}na Shopee{% else %}no {{ c.store | escape }}{% endif %} ↗</a>
+<p class="list-disclosure">Publicidade · link de afiliado</p>
+{% if c.detailUrl %}<a class="list-detail" href="{{ c.detailUrl }}">Detalhes e histórico →</a>{% endif %}{% endif %}
+</article>

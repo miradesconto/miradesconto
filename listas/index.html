@@ -1,0 +1,22 @@
+---
+layout: null
+permalink: /listas/
+---
+{% assign hub_url = '/listas/' | absolute_url %}<!doctype html><html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Listas de achados por tema | MiraDesconto</title><meta name="description" content="Listas de achados por tema com preço conferido: setup gamer, organização da casa, pet, viagem, celulares, fones, games e mais.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="{{ hub_url }}">
+<meta property="og:site_name" content="MiraDesconto"><meta property="og:type" content="website"><meta property="og:title" content="Listas de achados por tema"><meta property="og:url" content="{{ hub_url }}">
+<link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/blog/blog.css"><link rel="stylesheet" href="/site-polish.css?v=20261110nav"><link rel="stylesheet" href="/analytics.css"><link rel="stylesheet" href="/lista.css?v=20261217">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Listas de achados por tema","url":{{ hub_url | jsonify }},"mainEntity":{"@type":"ItemList","itemListElement":[{% assign pos = 0 %}{% for pair in site.data.listas_site %}{% assign l = pair[1] %}{% unless l.thin %}{% assign pos = pos | plus: 1 %}{% if pos > 1 %},{% endif %}{"@type":"ListItem","position":{{ pos }},"name":{{ l.title | jsonify }},"url":{{ '/lista/' | append: l.slug | append: '/' | absolute_url | jsonify }}}{% endunless %}{% endfor %}]}}</script>
+</head><body class="list-body"><a class="skip" href="#conteudo">Pular para o conteúdo</a>
+{% include campanha-nav.html %}
+<main class="wrap list-page" id="conteudo">
+<nav class="list-crumbs" aria-label="Caminho"><a href="/">Início</a><span aria-hidden="true">›</span><span>Listas</span></nav>
+<header class="list-head"><h1 class="list-title">Listas de achados por tema</h1><p class="list-intro">Achados da Shopee e do Mercado Livre separados por tema, com preço conferido na loja.</p></header>
+<div class="lists-hub">{% for pair in site.data.listas_site %}{% assign l = pair[1] %}{% unless l.thin %}<a href="/lista/{{ l.slug }}/"><span class="lists-hub-photos">{% assign shown = 0 %}{% for c in l.items %}{% if c.imageUrl and shown < 3 %}<img src="{{ c.imageUrl | escape }}" alt="" width="120" height="120" loading="lazy">{% assign shown = shown | plus: 1 %}{% endif %}{% endfor %}</span><h2>{{ l.title | escape }}</h2><p>{{ l.intro | escape }}</p><p>{{ l.count }} achados →</p></a>{% endunless %}{% endfor %}</div>
+<p class="list-fineprint">O MiraDesconto pode receber comissão por compras feitas pelos links de afiliado, sem custo extra para você.</p>
+</main>
+{% include campanha-footer.html %}
+<script src="/analytics-config.js"></script><script src="/analytics.js?v=20261216affiliates2"></script></body></html>
