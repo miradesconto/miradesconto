@@ -1038,9 +1038,21 @@
         "priceText": "a partir de R$ 13,90",
         "priceCheckedAt": "2026-12-18T13:16:05+00:00",
         "priceCheckedText": "18/12/2026 às 10h16"
+      },
+      {
+        "id": "shopee-23698826214",
+        "itemId": "23698826214",
+        "shortName": "KIT Mordedor Com Apito, Brinquedo Cachorro Pet Pequeno Médio Porte",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/40iyAnYw5k",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mqy5gwleawatf9",
+        "price": 13.9,
+        "priceText": "a partir de R$ 13,90",
+        "priceCheckedAt": "2026-12-18T16:51:23.630810+00:00",
+        "priceCheckedText": "18/12/2026 às 13h51"
       }
     ],
-    "count": 8,
+    "count": 9,
     "thin": false
   },
   "viagem": {
@@ -1225,6 +1237,30 @@
         "priceCheckedText": "18/12/2026 às 10h16"
       },
       {
+        "id": "shopee-21899833094",
+        "itemId": "21899833094",
+        "shortName": "Garrafa Térmica 420ml com Display de Temperatura - Copo Café de Aço",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/4fyey020KQ",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820m2-mtsx3rxybbb44d",
+        "price": 27.58,
+        "priceText": "a partir de R$ 27,58",
+        "priceCheckedAt": "2026-12-18T16:51:02.825314+00:00",
+        "priceCheckedText": "18/12/2026 às 13h51"
+      },
+      {
+        "id": "shopee-58266732889",
+        "itemId": "58266732889",
+        "shortName": "Necessaire Viagem Puff Organizador Maquiagem Higiene Impermeável",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/9fNKvBwAWW",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258r-ms74jbjy483r37",
+        "price": 31.99,
+        "priceText": "R$ 31,99",
+        "priceCheckedAt": "2026-12-18T16:51:04.788233+00:00",
+        "priceCheckedText": "18/12/2026 às 13h51"
+      },
+      {
         "id": "shopee-22799481436",
         "itemId": "22799481436",
         "shortName": "🔥 Necessaire de Viagem Transparente Organizadora de Maquiagem com",
@@ -1249,7 +1285,7 @@
         "priceCheckedText": "18/12/2026 às 10h16"
       }
     ],
-    "count": 16,
+    "count": 18,
     "thin": false
   },
   "volta-as-aulas": {
@@ -1310,9 +1346,21 @@
         "priceText": "a partir de R$ 7,98",
         "priceCheckedAt": "2026-12-18T13:16:05+00:00",
         "priceCheckedText": "18/12/2026 às 10h16"
+      },
+      {
+        "id": "shopee-23495383996",
+        "itemId": "23495383996",
+        "shortName": "Kit Caneta Gel Tinta Líquida Kawaii Fofa 0.5mm Cachorro Gato Urso",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/70MZkJaEWE",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m4-munxngqgq13776",
+        "price": 9.8,
+        "priceText": "a partir de R$ 9,80",
+        "priceCheckedAt": "2026-12-18T16:51:26.432517+00:00",
+        "priceCheckedText": "18/12/2026 às 13h51"
       }
     ],
-    "count": 4,
+    "count": 5,
     "thin": false
   },
   "bolsas-e-acessorios": {
@@ -1422,9 +1470,33 @@
         "priceText": "R$ 69,99",
         "priceCheckedAt": "2026-12-18T13:16:05+00:00",
         "priceCheckedText": "18/12/2026 às 10h16"
+      },
+      {
+        "id": "shopee-40485355839",
+        "itemId": "40485355839",
+        "shortName": "Mini Presilhas Piranha Florais com Cristais, Pérolas e Opala",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/1CpPR1hL9",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259d-mukdw2i9asjm81",
+        "price": 14.99,
+        "priceText": "R$ 14,99",
+        "priceCheckedAt": "2026-12-18T16:51:12.446471+00:00",
+        "priceCheckedText": "18/12/2026 às 13h51"
+      },
+      {
+        "id": "shopee-58213148480",
+        "itemId": "58213148480",
+        "shortName": "Bolsa Branca Feminina Tendência Fashion Elegante E Delicada",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/70MZkIWicj",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l9-mpwltrimvvnn67",
+        "price": 33.57,
+        "priceText": "a partir de R$ 33,57",
+        "priceCheckedAt": "2026-12-18T16:51:09.735106+00:00",
+        "priceCheckedText": "18/12/2026 às 13h51"
       }
     ],
-    "count": 8,
+    "count": 10,
     "thin": false
   },
   "carro": {
