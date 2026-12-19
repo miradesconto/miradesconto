@@ -3,11 +3,11 @@
   "featuredPolicy": "first-12-published",
   "metadata": {
     "sourceFile": "Mercado Livre — páginas públicas oficiais de afiliados",
-    "collectedAt": "18/12/2026",
+    "collectedAt": "19/12/2026",
     "apiSync": {
       "source": "Mercado Livre — páginas públicas de afiliados",
       "officialApiPrices": 0,
-      "updatedAt": "2026-12-18T23:19:08+00:00",
+      "updatedAt": "2026-12-19T00:26:43+00:00",
       "strategy": "exact-product-card-v1",
       "linksChecked": 191,
       "pricesConfirmed": 41
@@ -1086,10 +1086,10 @@
     {
       "id": "MLB4171634813",
       "name": "Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte Usb C Cor Branca Dtimp",
-      "price": 37.13,
+      "price": 44.0,
       "oldPrice": 99.9,
-      "discount": 62.8328,
-      "displayedDiscount": "63% OFF",
+      "discount": 55.956,
+      "displayedDiscount": "56% OFF",
       "category": "Celulares",
       "categorySource": "Organização por tipo de produto; regras e revisões em organizacao-catalogo.json",
       "store": "Mercado Livre",
@@ -1102,7 +1102,7 @@
       "rating": 4.8,
       "salesText": "+50mil vendidos",
       "highlight": "MAIS VENDIDO",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "source": "Mercado Livre — cartão público do produto",
       "rank": 26,
       "imageSource": "https://www.mercadolivre.com.br/carregador-30w-turbo-para-iphone-8-x-xr-11-12-13-14-pro-max-fonte-usb-c-cor-branca-dtimp/p/MLB47814270?pdp_filters=item_id%3AMLB4171634813&extra_comm=true&brand_comm=false#wid=MLB4171634813",
@@ -1117,12 +1117,12 @@
         "itemId": "MLB4171634813",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
-        "price": 37.13,
+        "checkedAt": "2026-12-19T00:26:43+00:00",
+        "price": 44.0,
         "oldPrice": 99.9
       },
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB6221828354",
@@ -2585,7 +2585,7 @@
       "rating": 4.7,
       "salesText": "+1000 vendidos",
       "highlight": "MAIS VENDIDO",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "source": "Mercado Livre — cartão público do produto",
       "rank": 5,
       "imageSource": "https://www.mercadolivre.com.br/ring-light-iluminador-led-profissional-26cm-tripe-210m-luz-branco-frio-quente-neutro/p/MLB57684391?pdp_filters=item_id%3AMLB6824618506&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB6824618506&sid=affiliates",
@@ -2600,12 +2600,12 @@
         "itemId": "MLB6824618506",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 49.99,
         "oldPrice": 99.98
       },
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB5829928448",
@@ -4001,7 +4001,7 @@
       "rating": 4.7,
       "salesText": "+100mil vendidos",
       "highlight": "MAIS VENDIDO",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "source": "Mercado Livre — cartão público do produto",
       "rank": 7,
       "imageSource": "https://www.mercadolivre.com.br/controle-sem-fio-joystick-bluetooth-para-ps4-videogame-tv-samsung-pc-p4-ps-4-dual-shock-manete-pc-gamer-tv-smart-controle-bluetooth-celular-headset-sem-fio-com-p2-marca-redfin/p/MLB39960346?pdp_filters=deal%3AMLB1578289-1&extra_comm=false&brand_comm=false#polycard_client=affiliates&wid=MLB5811879470&sid=affiliates",
@@ -4016,12 +4016,12 @@
         "itemId": "MLB5811879470",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 57.9,
         "oldPrice": 114.9
       },
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB4281293069",
@@ -4617,7 +4617,7 @@
         "oldPrice": 250.0
       },
       "listingStatus": "paused",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB1841699778",
@@ -5369,7 +5369,7 @@
       "rating": 4.4,
       "salesText": "+10mil vendidos",
       "highlight": "MAIS VENDIDO",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "source": "Mercado Livre — cartão público do produto",
       "rank": 9,
       "imageSource": "https://www.mercadolivre.com.br/mini-localizador-rastreador-smart-tag-gps-com-cordao-chaveiro-cor-preto-compativel-com-android-samsung-motorola-xiaomi-chrome-technology/p/MLB64186498?pdp_filters=item_id%3AMLB4415801503&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB4415801503&sid=affiliates",
@@ -5384,12 +5384,12 @@
         "itemId": "MLB4415801503",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 34.99,
         "oldPrice": 79.0
       },
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB3518081429",
@@ -6698,7 +6698,7 @@
       "rating": 4.8,
       "salesText": "+1000 vendidos",
       "highlight": "MAIS VENDIDO",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "source": "Mercado Livre — cartão público do produto",
       "rank": 10,
       "imageSource": "https://www.mercadolivre.com.br/kit-4-botao-capa-analogico-protetora-compativel-controle-ps5/up/MLBU3887199569?pdp_filters=item_id%3AMLB4595951147&extra_comm=true&brand_comm=false#wid=MLB4595951147",
@@ -6713,12 +6713,12 @@
         "itemId": "MLB4595951147",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 19.29,
         "oldPrice": 39.99
       },
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB3597389448",
@@ -9440,7 +9440,7 @@
       "rating": 4.9,
       "salesText": "+1000 vendidos",
       "highlight": "MAIS VENDIDO",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "source": "Mercado Livre — cartão público do produto",
       "rank": 14,
       "imageSource": "https://www.mercadolivre.com.br/conversor-midia-fibra-optica-gigabit-rj45-1000-mb-par-ab/up/MLBU3102659913?pdp_filters=item_id%3AMLB5339791448&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB5339791448&sid=affiliates",
@@ -9455,12 +9455,12 @@
         "itemId": "MLB5339791448",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 73.99,
         "oldPrice": 168.07
       },
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB4790059106",
@@ -10048,7 +10048,7 @@
       "rating": 4.6,
       "salesText": "+1000 vendidos",
       "highlight": "MAIS VENDIDO",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "source": "Mercado Livre — cartão público do produto",
       "rank": 15,
       "imageSource": "https://www.mercadolivre.com.br/carregador-magnetico-fam-magsafe-usbc-15w-p-iphone-12-a-16/up/MLBU3853539220?pdp_filters=item_id%3AMLB6472092088&extra_comm=true&brand_comm=false#wid=MLB6472092088",
@@ -10063,12 +10063,12 @@
         "itemId": "MLB6472092088",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 30.97,
         "oldPrice": 99.9
       },
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB4127588415",
@@ -15039,7 +15039,7 @@
       "rating": 4.7,
       "salesText": "+10mil vendidos",
       "highlight": "MAIS VENDIDO",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "source": "Mercado Livre — cartão público do produto",
       "rank": 16,
       "imageSource": "https://www.mercadolivre.com.br/kit-chave-precisao-profissional-115-pecas-magnetico-manutencao-celular-notebook-jogo-compacta-multiuso-iphone-computador-video-game-tablet-philips-fendatorx-y-nixzen/p/MLB62110990?pdp_filters=item_id%3AMLB5932934872&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB5932934872&sid=affiliates",
@@ -15054,12 +15054,12 @@
         "itemId": "MLB5932934872",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 33.8,
         "oldPrice": 54.9
       },
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB4915692841",
@@ -15841,7 +15841,7 @@
       "rating": 4.8,
       "salesText": "+1000 vendidos",
       "highlight": " OFERTA IMPERDÍVEL",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "source": "Mercado Livre — cartão público do produto",
       "rank": 17,
       "imageSource": "https://www.mercadolivre.com.br/fone-esportivo-bluetooth-corrida-sem-fio-prova-agua-ciclismo/up/MLBU3170769568?pdp_filters=item_id%3AMLB5381954840&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB5381954840&sid=affiliates",
@@ -15856,12 +15856,12 @@
         "itemId": "MLB5381954840",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 61.0,
         "oldPrice": 145.14
       },
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB2720897952",
@@ -17882,7 +17882,7 @@
       "rating": 4.7,
       "salesText": "+10mil vendidos",
       "highlight": "MAIS BUSCADO",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "source": "Mercado Livre — cartão público do produto",
       "rank": 18,
       "imageSource": "https://produto.mercadolivre.com.br/MLB-5649300420-caneta-3d-impressora-profissional-refil-filamento-usb-_JM?pdp_filters=item_id%3AMLB5649300420&extra_comm=true&brand_comm=false#polycard_client=affiliates&sid=affiliates",
@@ -17895,14 +17895,14 @@
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB5649300420",
-        "variationId": "190223671257",
+        "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 129.9,
         "oldPrice": 159.9
       },
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB4911954869",
@@ -18060,7 +18060,7 @@
       "rating": 4.9,
       "salesText": "+1000 vendidos",
       "highlight": "MAIS VENDIDO",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "source": "Mercado Livre — cartão público do produto",
       "rank": 19,
       "imageSource": "https://www.mercadolivre.com.br/vitrola-anos-80-maleta-grava-reproduz-lp-cor-preto-110v220v/up/MLBU3468870302?pdp_filters=deal%3AMLB1578289-1&extra_comm=false&brand_comm=false#polycard_client=affiliates&wid=MLB4235386613&sid=affiliates",
@@ -18075,12 +18075,12 @@
         "itemId": "MLB4235386613",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 499.0,
         "oldPrice": 799.9
       },
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB7528665286",
@@ -18248,7 +18248,7 @@
       "rating": 4.9,
       "salesText": "+5mil vendidos",
       "highlight": "MAIS VENDIDO",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "source": "Mercado Livre — cartão público do produto",
       "rank": 20,
       "imageSource": "https://www.mercadolivre.com.br/apresentador-controle-passador-slide-caneta-laser-profissional-sem-fio-preto-mouse-multimidia-wireless-usb-para-palestras-aulas-reunioes-apresentacoes-usb-diggicom/p/MLB67181800?pdp_filters=item_id%3AMLB6538401302&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB6538401302&sid=affiliates",
@@ -18263,12 +18263,12 @@
         "itemId": "MLB6538401302",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 22.9,
         "oldPrice": 39.9
       },
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB4201658523",
@@ -18406,7 +18406,7 @@
       "rating": 4.3,
       "salesText": "+1000 vendidos",
       "highlight": "MAIS VENDIDO",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "source": "Mercado Livre — cartão público do produto",
       "rank": 21,
       "imageSource": "https://www.mercadolivre.com.br/power-bank-carregador-magsafe-5000mh-magnetico-iphone-induca/up/MLBU3895671967?pdp_filters=item_id%3AMLB6618891208&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB6618891208&sid=affiliates",
@@ -18421,12 +18421,12 @@
         "itemId": "MLB6618891208",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 51.24,
         "oldPrice": 99.99
       },
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB4849013383",
@@ -18447,7 +18447,7 @@
       "rating": 4.7,
       "salesText": "+500 vendidos",
       "highlight": "MAIS VENDIDO",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "source": "Mercado Livre — cartão público do produto",
       "rank": 27,
       "imageSource": "https://www.mercadolivre.com.br/mini-impressora-etiquetas-termica-bluetooth-portatil-armazem/up/MLBU4209494895?pdp_filters=deal%3AMLB1578289-1&extra_comm=false&brand_comm=false#polycard_client=affiliates&wid=MLB4849013383&sid=affiliates",
@@ -18462,12 +18462,12 @@
         "itemId": "MLB4849013383",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 305.11,
         "oldPrice": 699.0
       },
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB4337799880",
@@ -20335,7 +20335,7 @@
         "oldPrice": 1699.0
       },
       "listingStatus": "paused",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB4440654228",
@@ -22213,7 +22213,7 @@
       "rating": 4.9,
       "salesText": "+10mil vendidos",
       "highlight": "MAIS VENDIDO",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "source": "Mercado Livre — cartão público do produto",
       "rank": 24,
       "imageSource": "https://www.mercadolivre.com.br/kit-8-grip-protetor-analogico-compativel-ps3-ps4-ps5-xbox/up/MLBU3121436041?pdp_filters=deal%3AMLB1578289-1&extra_comm=false&brand_comm=false#wid=MLB4032151473",
@@ -22228,12 +22228,12 @@
         "itemId": "MLB4032151473",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 19.0,
         "oldPrice": 29.99
       },
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB5290612168",
@@ -24566,7 +24566,7 @@
       "rating": 4.8,
       "salesText": "+10mil vendidos",
       "highlight": " OFERTA IMPERDÍVEL",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "source": "Mercado Livre — cartão público do produto",
       "rank": 25,
       "imageSource": "https://produto.mercadolivre.com.br/MLB-5559182464-fone-de-ouvido-bluetooth-53-par-sem-fio-duplo-todos-celular-_JM?searchVariation=190916531897&pdp_filters=item_id%3AMLB5559182464&extra_comm=true&brand_comm=false#polycard_client=affiliates&sid=affiliates",
@@ -24581,12 +24581,12 @@
         "itemId": "MLB5559182464",
         "variationId": "190916531897",
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 58.46,
         "oldPrice": 79.0
       },
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB6747369740",
@@ -25282,7 +25282,7 @@
       "rating": 4.5,
       "salesText": "+1000 vendidos",
       "highlight": "MAIS VENDIDO",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "source": "Mercado Livre — cartão público do produto",
       "rank": 28,
       "imageSource": "https://www.mercadolivre.com.br/kit-2-suportes-celular-tablet-de-mesa-ajustavel-dobravel-universal-dr-hank-branco-e-preto-base-antiderrapante-suporte-ergonomico-altura-regulavel/p/MLB75431351?pdp_filters=item_id%3AMLB4887696253&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB4887696253&sid=affiliates",
@@ -25297,12 +25297,12 @@
         "itemId": "MLB4887696253",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 20.97,
         "oldPrice": 32.99
       },
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB4556002731",
@@ -25806,21 +25806,21 @@
       "available": null,
       "availabilityStatus": "unknown",
       "priceSource": "poly-card-v1",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "priceCheck": {
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB4196187967",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 9935.0,
         "oldPrice": null
       },
       "source": "Mercado Livre — cartão público do produto",
       "affiliateLinkSource": "official_existing",
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB3995128209",
@@ -26170,21 +26170,21 @@
       "available": null,
       "availabilityStatus": "unknown",
       "priceSource": "poly-card-v1",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "priceCheck": {
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB4144557655",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 3228.0,
         "oldPrice": 4299.0
       },
       "source": "Mercado Livre — cartão público do produto",
       "affiliateLinkSource": "official_existing",
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB5186106205",
@@ -26334,21 +26334,21 @@
       "available": null,
       "availabilityStatus": "unknown",
       "priceSource": "poly-card-v1",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "priceCheck": {
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB5885831406",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 9499.0,
         "oldPrice": 11599.0
       },
       "source": "Mercado Livre — cartão público do produto",
       "affiliateLinkSource": "official_existing",
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB5297292267",
@@ -26530,14 +26530,14 @@
       "available": null,
       "availabilityStatus": "unknown",
       "priceSource": "poly-card-v1",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "priceCheck": {
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB5879140276",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 4799.0,
         "oldPrice": 5799.0
       },
@@ -26545,7 +26545,7 @@
       "affiliateLinkSource": "official_existing",
       "affiliateLinkType": "product",
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB7628110284",
@@ -27079,14 +27079,14 @@
       "available": null,
       "availabilityStatus": "unknown",
       "priceSource": "poly-card-v1",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "priceCheck": {
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB3914161563",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 3752.0,
         "oldPrice": 4399.0
       },
@@ -27094,7 +27094,7 @@
       "affiliateLinkSource": "official_existing",
       "affiliateLinkType": "product",
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB3624750095",
@@ -27402,14 +27402,14 @@
       "available": null,
       "availabilityStatus": "unknown",
       "priceSource": "poly-card-v1",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "priceCheck": {
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB5619970196",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 25.2,
         "oldPrice": 49.9
       },
@@ -27417,7 +27417,7 @@
       "affiliateLinkSource": "official_existing",
       "affiliateLinkType": "product",
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB4559210619",
@@ -27437,14 +27437,14 @@
       "available": null,
       "availabilityStatus": "unknown",
       "priceSource": "poly-card-v1",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "priceCheck": {
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB4559210619",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 55.27,
         "oldPrice": 58.18
       },
@@ -27452,7 +27452,7 @@
       "affiliateLinkSource": "official_existing",
       "affiliateLinkType": "product",
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB4422182615",
@@ -27472,14 +27472,14 @@
       "available": null,
       "availabilityStatus": "unknown",
       "priceSource": "poly-card-v1",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "priceCheck": {
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB4422182615",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 219.99,
         "oldPrice": 419.9
       },
@@ -27487,7 +27487,7 @@
       "affiliateLinkSource": "official_existing",
       "affiliateLinkType": "product",
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB4609951889",
@@ -27507,14 +27507,14 @@
       "available": null,
       "availabilityStatus": "unknown",
       "priceSource": "poly-card-v1",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "priceCheck": {
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB4609951889",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 68.84,
         "oldPrice": 135.0
       },
@@ -27522,7 +27522,7 @@
       "affiliateLinkSource": "official_existing",
       "affiliateLinkType": "product",
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB4749956743",
@@ -27606,14 +27606,14 @@
       "available": null,
       "availabilityStatus": "unknown",
       "priceSource": "poly-card-v1",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "priceCheck": {
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB5472135448",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 109.2,
         "oldPrice": 122.7
       },
@@ -27621,7 +27621,7 @@
       "affiliateLinkSource": "official_existing",
       "affiliateLinkType": "product",
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB5125866189",
@@ -27773,14 +27773,14 @@
       "available": null,
       "availabilityStatus": "unknown",
       "priceSource": "poly-card-v1",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "priceCheck": {
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB4027229133",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 1799.0,
         "oldPrice": 3299.0
       },
@@ -27788,7 +27788,7 @@
       "affiliateLinkSource": "official_existing",
       "affiliateLinkType": "product",
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB4079715491",
@@ -27841,14 +27841,14 @@
       "available": null,
       "availabilityStatus": "unknown",
       "priceSource": "poly-card-v1",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "priceCheck": {
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB6287289882",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 5698.0,
         "oldPrice": 9399.0
       },
@@ -27856,7 +27856,7 @@
       "affiliateLinkSource": "official_existing",
       "affiliateLinkType": "product",
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB5765125576",
@@ -27870,28 +27870,28 @@
       "category": "Smart Home",
       "rank": 86,
       "registrationSource": "affiliate-panel",
-      "price": 969.32,
+      "price": 932.4,
       "oldPrice": 2299.0,
-      "discount": 57.8373,
-      "displayedDiscount": "58% OFF",
+      "discount": 59.4432,
+      "displayedDiscount": "59% OFF",
       "available": null,
       "availabilityStatus": "unknown",
       "priceSource": "poly-card-v1",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "priceCheck": {
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB5765125576",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T21:07:50+00:00",
-        "price": 969.32,
+        "checkedAt": "2026-12-19T00:26:43+00:00",
+        "price": 932.4,
         "oldPrice": 2299.0
       },
       "source": "Mercado Livre — cartão público do produto",
       "affiliateLinkSource": "official_existing",
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T21:07:50+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB7021511216",
@@ -28010,21 +28010,21 @@
       "available": null,
       "availabilityStatus": "unknown",
       "priceSource": "poly-card-v1",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "priceCheck": {
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB5210659889",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 914.85,
         "oldPrice": 1299.0
       },
       "source": "Mercado Livre — cartão público do produto",
       "affiliateLinkSource": "official_existing",
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB6599835504",
@@ -28078,21 +28078,21 @@
       "available": null,
       "availabilityStatus": "unknown",
       "priceSource": "poly-card-v1",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "priceCheck": {
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB5378454342",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 149.99,
         "oldPrice": 198.99
       },
       "source": "Mercado Livre — cartão público do produto",
       "affiliateLinkSource": "official_existing",
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB5179923093",
@@ -28324,7 +28324,7 @@
       "source": "Mercado Livre — cartão público do produto",
       "affiliateLinkSource": "official_existing",
       "listingStatus": "paused",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB4355217835",
@@ -28344,14 +28344,14 @@
       "available": null,
       "availabilityStatus": "unknown",
       "priceSource": "poly-card-v1",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "priceCheck": {
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB4355217835",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 140.0,
         "oldPrice": 150.0
       },
@@ -28359,7 +28359,7 @@
       "affiliateLinkSource": "official_existing",
       "affiliateLinkType": "product",
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB6684836504",
@@ -28379,21 +28379,21 @@
       "available": null,
       "availabilityStatus": "unknown",
       "priceSource": "poly-card-v1",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "priceCheck": {
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB6684836504",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 139.69,
         "oldPrice": 229.0
       },
       "source": "Mercado Livre — cartão público do produto",
       "affiliateLinkSource": "official_existing",
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB5205030643",
@@ -28895,21 +28895,21 @@
       "available": null,
       "availabilityStatus": "unknown",
       "priceSource": "poly-card-v1",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "priceCheck": {
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB5446552831",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 209.0,
         "oldPrice": null
       },
       "source": "Mercado Livre — cartão público do produto",
       "affiliateLinkSource": "official_existing",
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB6215775384",
@@ -28993,21 +28993,21 @@
       "available": null,
       "availabilityStatus": "unknown",
       "priceSource": "poly-card-v1",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "priceCheck": {
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB4508706691",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 589.9,
         "oldPrice": 785.0
       },
       "source": "Mercado Livre — cartão público do produto",
       "affiliateLinkSource": "official_existing",
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB5125769735",
@@ -29073,7 +29073,7 @@
       "source": "Mercado Livre — cartão público do produto",
       "affiliateLinkSource": "official_existing",
       "listingStatus": "paused",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB7500956540",
@@ -29415,19 +29415,21 @@
       "available": null,
       "availabilityStatus": "unknown",
       "priceSource": "poly-card-v1",
-      "collectedAt": "16/12/2026",
+      "collectedAt": "19/12/2026",
       "priceCheck": {
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB7932214496",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-16T14:52:26+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 159.0,
         "oldPrice": null
       },
       "source": "Mercado Livre — cartão público do produto",
-      "affiliateLinkSource": "official_existing"
+      "affiliateLinkSource": "official_existing",
+      "listingStatus": "active",
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB5761399672",
@@ -29575,21 +29577,21 @@
       "available": null,
       "availabilityStatus": "unknown",
       "priceSource": "poly-card-v1",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "priceCheck": {
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB6662997914",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 2990.0,
         "oldPrice": null
       },
       "source": "Mercado Livre — cartão público do produto",
       "affiliateLinkSource": "official_existing",
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB5233517843",
@@ -30123,21 +30125,21 @@
       "available": null,
       "availabilityStatus": "unknown",
       "priceSource": "poly-card-v1",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "priceCheck": {
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB4964586209",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 1599.0,
         "oldPrice": 2023.0
       },
       "source": "Mercado Livre — cartão público do produto",
       "affiliateLinkSource": "official_existing",
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB7384624594",
@@ -30710,21 +30712,21 @@
       "available": null,
       "availabilityStatus": "unknown",
       "priceSource": "poly-card-v1",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "priceCheck": {
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB5717900369",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 3324.0,
         "oldPrice": 3499.0
       },
       "source": "Mercado Livre — cartão público do produto",
       "affiliateLinkSource": "official_existing",
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     },
     {
       "id": "MLB5719406107",
@@ -30878,21 +30880,21 @@
       "available": null,
       "availabilityStatus": "unknown",
       "priceSource": "poly-card-v1",
-      "collectedAt": "18/12/2026",
+      "collectedAt": "19/12/2026",
       "priceCheck": {
         "status": "verified",
         "method": "poly-card-v1",
         "itemId": "MLB7650016916",
         "variationId": null,
         "currency": "BRL",
-        "checkedAt": "2026-12-18T23:19:08+00:00",
+        "checkedAt": "2026-12-19T00:26:43+00:00",
         "price": 5224.0,
         "oldPrice": 5804.0
       },
       "source": "Mercado Livre — cartão público do produto",
       "affiliateLinkSource": "official_existing",
       "listingStatus": "active",
-      "listingStatusCheckedAt": "2026-12-18T23:19:08+00:00"
+      "listingStatusCheckedAt": "2026-12-19T00:26:43+00:00"
     }
   ]
 }
