@@ -149,6 +149,18 @@
         "priceCheckedText": "19/12/2026 às 09h41"
       },
       {
+        "id": "shopee-58261537400",
+        "itemId": "58261537400",
+        "shortName": "Headset Gamer HAVIT H2232d Fone De Ouvido Com Fio cabo 2 P2 3.5mm",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/80F8TPEAnd",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mrshcewqmvpjc8",
+        "price": 119.0,
+        "priceText": "R$ 119,00",
+        "priceCheckedAt": "2026-12-19T15:58:27.211111+00:00",
+        "priceCheckedText": "19/12/2026 às 12h58"
+      },
+      {
         "id": "shopee-23594179432",
         "itemId": "23594179432",
         "shortName": "Suporte Gamer para Headset Universal de Mesa | Kits com Suporte para",
@@ -289,18 +301,6 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcw4i2abwegie6",
         "price": 129.9,
         "priceText": "R$ 129,90",
-        "priceCheckedAt": "2026-12-19T12:41:58+00:00",
-        "priceCheckedText": "19/12/2026 às 09h41"
-      },
-      {
-        "id": "shopee-23897906315",
-        "itemId": "23897906315",
-        "shortName": "Fone Headset Gamer RGB P2 USB Flexível Com Fio FN639",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/6VQHNfNeP4",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdvx-m17gstfxqg0u1c",
-        "price": 103.5,
-        "priceText": "R$ 103,50",
         "priceCheckedAt": "2026-12-19T12:41:58+00:00",
         "priceCheckedText": "19/12/2026 às 09h41"
       }
@@ -1223,9 +1223,33 @@
         "priceText": "a partir de R$ 17,99",
         "priceCheckedAt": "2026-12-19T12:41:58+00:00",
         "priceCheckedText": "19/12/2026 às 09h41"
+      },
+      {
+        "id": "shopee-22697692581",
+        "itemId": "22697692581",
+        "shortName": "Mini 7 Peças Porta Frascos Viagem Organizador Shampoo Condicionador",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/AUwTS00KCo",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lygx62qzuj6dd9",
+        "price": 17.99,
+        "priceText": "a partir de R$ 17,99",
+        "priceCheckedAt": "2026-12-19T15:58:26.194445+00:00",
+        "priceCheckedText": "19/12/2026 às 12h58"
+      },
+      {
+        "id": "shopee-22193724894",
+        "itemId": "22193724894",
+        "shortName": "Bolsa Térmica Fitness Marmita Viagem Nécessaire",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/AUwTS0Hr5z",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rced-m68mfspdy6yy0e",
+        "price": 12.9,
+        "priceText": "R$ 12,90",
+        "priceCheckedAt": "2026-12-19T15:58:30.206497+00:00",
+        "priceCheckedText": "19/12/2026 às 12h58"
       }
     ],
-    "count": 13,
+    "count": 15,
     "thin": false
   },
   "volta-as-aulas": {
@@ -1400,6 +1424,18 @@
         "priceCheckedText": "19/12/2026 às 09h41"
       },
       {
+        "id": "shopee-58216947664",
+        "itemId": "58216947664",
+        "shortName": "Novo Presilhas de cabelo Bico de Pato Oval grampo de cabelo acessórios",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/3Vmj79DIm1",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82583-msbwl0wdbcaw19",
+        "price": 10.99,
+        "priceText": "a partir de R$ 10,99",
+        "priceCheckedAt": "2026-12-19T15:58:37.357025+00:00",
+        "priceCheckedText": "19/12/2026 às 12h58"
+      },
+      {
         "id": "shopee-40485355839",
         "itemId": "40485355839",
         "shortName": "Mini Presilhas Piranha Florais com Cristais, Pérolas e Opala",
@@ -1410,9 +1446,21 @@
         "priceText": "R$ 14,99",
         "priceCheckedAt": "2026-12-19T12:41:58+00:00",
         "priceCheckedText": "19/12/2026 às 09h41"
+      },
+      {
+        "id": "shopee-58269327180",
+        "itemId": "58269327180",
+        "shortName": "Bolsa Feminina Media Com Carteira Alça de Mão Tiracolo Ajustável",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/7pviH6sKvj",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lu-mtq3yz9wag3l87",
+        "price": 59.8,
+        "priceText": "R$ 59,80",
+        "priceCheckedAt": "2026-12-19T15:58:36.465552+00:00",
+        "priceCheckedText": "19/12/2026 às 12h58"
       }
     ],
-    "count": 9,
+    "count": 11,
     "thin": false
   },
   "carro": {
