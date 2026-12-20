@@ -1,6 +1,6 @@
 # Fila de conteúdo — MiraDesconto → Pippit
 
-**Radar:** 2026-12-20T14:29:04+00:00
+**Radar:** 2026-12-20T16:05:22+00:00
 **Fila:** 14 vídeos · 2 por dia · 7 dias
 
 Prioridade: Radar real, histórico observado, variedade de categorias e artigo de destino. Não usa referência da loja como histórico.
@@ -12,8 +12,8 @@ Revise a fila de vídeos do MiraDesconto. Aponte apenas afirmações sem evidên
 ## Dia 1 · Vídeo 1 — Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza
 
 **Ângulo:** Menor preço observado: vale aproveitar?
-**Preço:** R$ 55,27 · média R$ 56,43 · mínimo R$ 55,27
-**Base:** 75 dias acompanhados · 40 observações
+**Preço:** R$ 55,27 · média R$ 56,40 · mínimo R$ 55,27
+**Base:** 75 dias acompanhados · 41 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/tv-ou-projetor-para-quarto/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_620798-MLA110430082397_042026-AB.webp
 
@@ -23,13 +23,13 @@ Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor
 
 **Roteiro**
 
-Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 55,27. No Radar, a média foi R$ 56,43 e o menor valor observado foi R$ 55,27, em 75 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
+Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 55,27. No Radar, a média foi R$ 56,40 e o menor valor observado foi R$ 55,27, em 75 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza
 Hoje: R$ 55,27
-Média observada: R$ 56,43
+Média observada: R$ 56,40
 Menor observado: R$ 55,27
 Base: 75 dias acompanhados
 
@@ -40,7 +40,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_620798-MLA110430082397_042026-AB.webp. Hook 0-3s: Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 55,27, média R$ 56,43 e menor observado R$ 55,27. Narração: Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 55,27. No Radar, a média foi R$ 56,43 e o menor valor observado foi R$ 55,27, em 75 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_620798-MLA110430082397_042026-AB.webp. Hook 0-3s: Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 55,27, média R$ 56,40 e menor observado R$ 55,27. Narração: Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 55,27. No Radar, a média foi R$ 56,40 e o menor valor observado foi R$ 55,27, em 75 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -48,7 +48,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 32,90 · média R$ 33,62 · mínimo R$ 28,40
-**Base:** 91 dias acompanhados · 887 observações
+**Base:** 91 dias acompanhados · 888 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/mouse-teclado-acessorios-setup/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_751055-MLA112428593866_062026-AB.webp
 
@@ -82,8 +82,8 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 ## Dia 2 · Vídeo 1 — Smart Tv Semp 32 Polegadas Led Full Hd S42r Roku Tv Wi-fi Dolby…
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 914,85 · média R$ 949,98 · mínimo R$ 908,90
-**Base:** 75 dias acompanhados · 264 observações
+**Preço:** R$ 914,85 · média R$ 949,84 · mínimo R$ 908,90
+**Base:** 75 dias acompanhados · 265 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/tv-ou-projetor-para-quarto/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_778226-MLA114547893248_082026-AB.webp
 
@@ -93,13 +93,13 @@ Smart Tv Semp 32 Polegadas Led Full Hd S42r Roku Tv Wi-fi Dolby… está 3.7% ab
 
 **Roteiro**
 
-Smart Tv Semp 32 Polegadas Led Full Hd S42r Roku Tv Wi-fi Dolby… está 3.7% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 914,85. No Radar, a média foi R$ 949,98 e o menor valor observado foi R$ 908,90, em 75 dias acompanhados. O preço atual está 3,7% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Smart Tv Semp 32 Polegadas Led Full Hd S42r Roku Tv Wi-fi Dolby… está 3.7% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 914,85. No Radar, a média foi R$ 949,84 e o menor valor observado foi R$ 908,90, em 75 dias acompanhados. O preço atual está 3,7% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Smart Tv Semp 32 Polegadas Led Full Hd S42r Roku Tv Wi-fi Dolby…
 Hoje: R$ 914,85
-Média observada: R$ 949,98
+Média observada: R$ 949,84
 Menor observado: R$ 908,90
 Base: 75 dias acompanhados
 
@@ -110,15 +110,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smart Tv Semp 32 Polegadas Led Full Hd S42r Roku Tv Wi-fi Dolby…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_778226-MLA114547893248_082026-AB.webp. Hook 0-3s: Smart Tv Semp 32 Polegadas Led Full Hd S42r Roku Tv Wi-fi Dolby… está 3.7% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 914,85, média R$ 949,98 e menor observado R$ 908,90. Narração: Smart Tv Semp 32 Polegadas Led Full Hd S42r Roku Tv Wi-fi Dolby… está 3.7% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 914,85. No Radar, a média foi R$ 949,98 e o menor valor observado foi R$ 908,90, em 75 dias acompanhados. O preço atual está 3,7% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smart Tv Semp 32 Polegadas Led Full Hd S42r Roku Tv Wi-fi Dolby…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_778226-MLA114547893248_082026-AB.webp. Hook 0-3s: Smart Tv Semp 32 Polegadas Led Full Hd S42r Roku Tv Wi-fi Dolby… está 3.7% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 914,85, média R$ 949,84 e menor observado R$ 908,90. Narração: Smart Tv Semp 32 Polegadas Led Full Hd S42r Roku Tv Wi-fi Dolby… está 3.7% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 914,85. No Radar, a média foi R$ 949,84 e o menor valor observado foi R$ 908,90, em 75 dias acompanhados. O preço atual está 3,7% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 2 · Vídeo 2 — Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 61,00 · média R$ 63,68 · mínimo R$ 58,37
-**Base:** 91 dias acompanhados · 895 observações
+**Preço:** R$ 61,00 · média R$ 63,67 · mínimo R$ 58,37
+**Base:** 91 dias acompanhados · 896 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_888868-MLB117019480199_092026-AB.webp
 
@@ -128,13 +128,13 @@ Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.2% a
 
 **Roteiro**
 
-Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.2% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 61,00. No Radar, a média foi R$ 63,68 e o menor valor observado foi R$ 58,37, em 91 dias acompanhados. O preço atual está 4,2% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.2% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 61,00. No Radar, a média foi R$ 63,67 e o menor valor observado foi R$ 58,37, em 91 dias acompanhados. O preço atual está 4,2% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto
 Hoje: R$ 61,00
-Média observada: R$ 63,68
+Média observada: R$ 63,67
 Menor observado: R$ 58,37
 Base: 91 dias acompanhados
 
@@ -145,15 +145,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_888868-MLB117019480199_092026-AB.webp. Hook 0-3s: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.2% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 61,00, média R$ 63,68 e menor observado R$ 58,37. Narração: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.2% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 61,00. No Radar, a média foi R$ 63,68 e o menor valor observado foi R$ 58,37, em 91 dias acompanhados. O preço atual está 4,2% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_888868-MLB117019480199_092026-AB.webp. Hook 0-3s: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.2% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 61,00, média R$ 63,67 e menor observado R$ 58,37. Narração: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.2% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 61,00. No Radar, a média foi R$ 63,67 e o menor valor observado foi R$ 58,37, em 91 dias acompanhados. O preço atual está 4,2% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 3 · Vídeo 1 — Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0…
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 149,99 · média R$ 154,05 · mínimo R$ 131,97
-**Base:** 75 dias acompanhados · 704 observações
+**Preço:** R$ 149,99 · média R$ 154,04 · mínimo R$ 131,97
+**Base:** 75 dias acompanhados · 705 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_681719-MLA99467991212_112025-AB.webp
 
@@ -163,13 +163,13 @@ Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 2.6%
 
 **Roteiro**
 
-Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 2.6% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 149,99. No Radar, a média foi R$ 154,05 e o menor valor observado foi R$ 131,97, em 75 dias acompanhados. O preço atual está 2,6% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 2.6% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 149,99. No Radar, a média foi R$ 154,04 e o menor valor observado foi R$ 131,97, em 75 dias acompanhados. O preço atual está 2,6% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0…
 Hoje: R$ 149,99
-Média observada: R$ 154,05
+Média observada: R$ 154,04
 Menor observado: R$ 131,97
 Base: 75 dias acompanhados
 
@@ -180,7 +180,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_681719-MLA99467991212_112025-AB.webp. Hook 0-3s: Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 2.6% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 149,99, média R$ 154,05 e menor observado R$ 131,97. Narração: Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 2.6% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 149,99. No Radar, a média foi R$ 154,05 e o menor valor observado foi R$ 131,97, em 75 dias acompanhados. O preço atual está 2,6% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_681719-MLA99467991212_112025-AB.webp. Hook 0-3s: Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 2.6% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 149,99, média R$ 154,04 e menor observado R$ 131,97. Narração: Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0… está 2.6% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 149,99. No Radar, a média foi R$ 154,04 e o menor valor observado foi R$ 131,97, em 75 dias acompanhados. O preço atual está 2,6% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -188,7 +188,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 19,29 · média R$ 19,60 · mínimo R$ 18,81
-**Base:** 91 dias acompanhados · 895 observações
+**Base:** 91 dias acompanhados · 896 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/acessorios-ps4-ps5-switch-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_641341-MLB109378980820_042026-O-kit-4-botao-capa-analogico-protetora-compativel-controle-ps5.webp
 
@@ -223,7 +223,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Menor preço observado: vale aproveitar?
 **Preço:** R$ 109,20 · média R$ 109,23 · mínimo R$ 109,20
-**Base:** 75 dias acompanhados · 39 observações
+**Base:** 75 dias acompanhados · 40 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/impressora-termica-caneta-3d-ou-filamento/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_930178-MLA100476263505_122025-AB.webp
 
@@ -292,8 +292,8 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 ## Dia 5 · Vídeo 1 — Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 1.799,00 · média R$ 1.809,21 · mínimo R$ 1.658,00
-**Base:** 75 dias acompanhados · 682 observações
+**Preço:** R$ 1.799,00 · média R$ 1.809,20 · mínimo R$ 1.658,00
+**Base:** 75 dias acompanhados · 683 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/qual-celular-comprar-2026/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_631624-MLA99926713059_112025-AB.webp
 
@@ -303,13 +303,13 @@ Antes de comprar Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram�
 
 **Roteiro**
 
-Antes de comprar Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…, olha o que o histórico mostra. Hoje ele aparece por R$ 1.799,00. No Radar, a média foi R$ 1.809,21 e o menor valor observado foi R$ 1.658,00, em 75 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…, olha o que o histórico mostra. Hoje ele aparece por R$ 1.799,00. No Radar, a média foi R$ 1.809,20 e o menor valor observado foi R$ 1.658,00, em 75 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…
 Hoje: R$ 1.799,00
-Média observada: R$ 1.809,21
+Média observada: R$ 1.809,20
 Menor observado: R$ 1.658,00
 Base: 75 dias acompanhados
 
@@ -320,15 +320,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_631624-MLA99926713059_112025-AB.webp. Hook 0-3s: Antes de comprar Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…, olha o que o histórico mostra. Mostre preço atual R$ 1.799,00, média R$ 1.809,21 e menor observado R$ 1.658,00. Narração: Antes de comprar Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…, olha o que o histórico mostra. Hoje ele aparece por R$ 1.799,00. No Radar, a média foi R$ 1.809,21 e o menor valor observado foi R$ 1.658,00, em 75 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_631624-MLA99926713059_112025-AB.webp. Hook 0-3s: Antes de comprar Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…, olha o que o histórico mostra. Mostre preço atual R$ 1.799,00, média R$ 1.809,20 e menor observado R$ 1.658,00. Narração: Antes de comprar Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…, olha o que o histórico mostra. Hoje ele aparece por R$ 1.799,00. No Radar, a média foi R$ 1.809,20 e o menor valor observado foi R$ 1.658,00, em 75 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 5 · Vídeo 2 — Notebook Acer Aspire 5 A515-45-R043 - AMD Ryzen 5 5500U • 16 GB…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 4.546,00 · média R$ 4.463,82 · mínimo R$ 3.695,00
-**Base:** 78 dias acompanhados · 697 observações
+**Preço:** R$ 4.546,00 · média R$ 4.463,94 · mínimo R$ 3.695,00
+**Base:** 78 dias acompanhados · 698 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/notebook-em-promocao-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_872069-MLA96255973058_102025-T.webp
 
@@ -338,13 +338,13 @@ Antes de comprar Notebook Acer Aspire 5 A515-45-R043 - AMD Ryzen 5 5500U • 16 
 
 **Roteiro**
 
-Antes de comprar Notebook Acer Aspire 5 A515-45-R043 - AMD Ryzen 5 5500U • 16 GB…, olha o que o histórico mostra. Hoje ele aparece por R$ 4.546,00. No Radar, a média foi R$ 4.463,82 e o menor valor observado foi R$ 3.695,00, em 78 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Notebook Acer Aspire 5 A515-45-R043 - AMD Ryzen 5 5500U • 16 GB…, olha o que o histórico mostra. Hoje ele aparece por R$ 4.546,00. No Radar, a média foi R$ 4.463,94 e o menor valor observado foi R$ 3.695,00, em 78 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Notebook Acer Aspire 5 A515-45-R043 - AMD Ryzen 5 5500U • 16 GB…
 Hoje: R$ 4.546,00
-Média observada: R$ 4.463,82
+Média observada: R$ 4.463,94
 Menor observado: R$ 3.695,00
 Base: 78 dias acompanhados
 
@@ -355,7 +355,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook Acer Aspire 5 A515-45-R043 - AMD Ryzen 5 5500U • 16 GB…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_872069-MLA96255973058_102025-T.webp. Hook 0-3s: Antes de comprar Notebook Acer Aspire 5 A515-45-R043 - AMD Ryzen 5 5500U • 16 GB…, olha o que o histórico mostra. Mostre preço atual R$ 4.546,00, média R$ 4.463,82 e menor observado R$ 3.695,00. Narração: Antes de comprar Notebook Acer Aspire 5 A515-45-R043 - AMD Ryzen 5 5500U • 16 GB…, olha o que o histórico mostra. Hoje ele aparece por R$ 4.546,00. No Radar, a média foi R$ 4.463,82 e o menor valor observado foi R$ 3.695,00, em 78 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook Acer Aspire 5 A515-45-R043 - AMD Ryzen 5 5500U • 16 GB…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_872069-MLA96255973058_102025-T.webp. Hook 0-3s: Antes de comprar Notebook Acer Aspire 5 A515-45-R043 - AMD Ryzen 5 5500U • 16 GB…, olha o que o histórico mostra. Mostre preço atual R$ 4.546,00, média R$ 4.463,94 e menor observado R$ 3.695,00. Narração: Antes de comprar Notebook Acer Aspire 5 A515-45-R043 - AMD Ryzen 5 5500U • 16 GB…, olha o que o histórico mostra. Hoje ele aparece por R$ 4.546,00. No Radar, a média foi R$ 4.463,94 e o menor valor observado foi R$ 3.695,00, em 78 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -363,7 +363,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 30,97 · média R$ 31,41 · mínimo R$ 30,87
-**Base:** 91 dias acompanhados · 894 observações
+**Base:** 91 dias acompanhados · 895 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/carregador-usb-c-iphone-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_853083-MLB108107437166_032026-O-carregador-magnetico-fam-magsafe-usbc-15w-p-iphone-12-a-16.webp
 
@@ -398,7 +398,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 51,24 · média R$ 50,86 · mínimo R$ 49,35
-**Base:** 91 dias acompanhados · 889 observações
+**Base:** 91 dias acompanhados · 890 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/carregador-usb-c-iphone-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_880374-MLB113794413087_062026-AB.webp
 
@@ -433,7 +433,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 19,00 · média R$ 18,91 · mínimo R$ 17,48
-**Base:** 91 dias acompanhados · 895 observações
+**Base:** 91 dias acompanhados · 896 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/acessorios-ps4-ps5-switch-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_890540-MLB92255675680_092025-O-kit-8-grip-protetor-analogico-compativel-ps3-ps4-ps5-xbox.webp
 
@@ -468,7 +468,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 305,11 · média R$ 300,53 · mínimo R$ 272,61
-**Base:** 87 dias acompanhados · 740 observações
+**Base:** 87 dias acompanhados · 741 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/impressora-termica-caneta-3d-ou-filamento/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_737140-MLB112939930644_072026-AB.webp
 
