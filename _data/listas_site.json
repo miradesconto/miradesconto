@@ -331,6 +331,42 @@
     ],
     "items": [
       {
+        "id": "MLB6824618506",
+        "shortName": "Ring Light Iluminador Led Profissional 26cm Tripé 2,10m Luz Branco",
+        "store": "Mercado Livre",
+        "affiliateUrl": "https://meli.la/17RbS8M",
+        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_691904-MLA111125430926_052026-AB.webp",
+        "detailUrl": "/oferta/mlb6824618506/",
+        "price": 49.99,
+        "priceText": "R$ 49,99",
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
+      },
+      {
+        "id": "MLB5932934872",
+        "shortName": "Kit Chave Precisão Profissional 115 Peças Magnético Manutenção Celular",
+        "store": "Mercado Livre",
+        "affiliateUrl": "https://meli.la/24rJmtM",
+        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_751055-MLA112428593866_062026-AB.webp",
+        "detailUrl": "/oferta/mlb5932934872/",
+        "price": 32.9,
+        "priceText": "R$ 32,90",
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
+      },
+      {
+        "id": "MLB4355217835",
+        "shortName": "Mouse Branco Sem Fio Gamer Attack Shark R1 Paw3311 Dpi 18000",
+        "store": "Mercado Livre",
+        "affiliateUrl": "https://meli.la/1Fzp477",
+        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_716493-MLA99488982532_112025-AB.webp",
+        "detailUrl": "/oferta/mlb4355217835/",
+        "price": 140.0,
+        "priceText": "R$ 140,00",
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
+      },
+      {
         "id": "shopee-53815909753",
         "itemId": "53815909753",
         "shortName": "Suporte Universal Para TV e Monitor Fixo Parede 10 a 100 Polegadas",
@@ -579,42 +615,6 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-moreilp0h4ao43",
         "price": 56.99,
         "priceText": "a partir de R$ 56,99",
-        "priceCheckedAt": "2026-12-20T02:26:24+00:00",
-        "priceCheckedText": "19/12/2026 às 23h26"
-      },
-      {
-        "id": "shopee-23094696654",
-        "itemId": "23094696654",
-        "shortName": "Adaptador Tipo-C USBC e Leitor de Cartão de Memória SD, TF E USB OTG",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/115LfO8XSF",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b2-mvyosi9bmschf5",
-        "price": 17.9,
-        "priceText": "R$ 17,90",
-        "priceCheckedAt": "2026-12-20T02:26:24+00:00",
-        "priceCheckedText": "19/12/2026 às 23h26"
-      },
-      {
-        "id": "shopee-20298641563",
-        "itemId": "20298641563",
-        "shortName": "Amplificador / Suporte Notebook De Imagem Da Tela Do Celular Lupa 3D",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/4VfCzy58HB",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82597-mwdxyzk2pmhbe4",
-        "price": 11.99,
-        "priceText": "a partir de R$ 11,99",
-        "priceCheckedAt": "2026-12-20T02:26:24+00:00",
-        "priceCheckedText": "19/12/2026 às 23h26"
-      },
-      {
-        "id": "shopee-58255940256",
-        "itemId": "58255940256",
-        "shortName": "Suporte Notebook Alumínio Dobrável | Portátil Refrigerador Home Office",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/6AnRosFfi5",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-ml7ltn6wirk4e6",
-        "price": 50.0,
-        "priceText": "R$ 50,00",
         "priceCheckedAt": "2026-12-20T02:26:24+00:00",
         "priceCheckedText": "19/12/2026 às 23h26"
       }
@@ -1468,18 +1468,6 @@
     ],
     "items": [
       {
-        "id": "MLB4408547152",
-        "shortName": "Apple iPhone 15 (128 GB) - Azul",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/2fjdF1E",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp",
-        "detailUrl": "/oferta/mlb4408547152/",
-        "price": 3636.0,
-        "priceText": "R$ 3.636,00",
-        "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-        "priceCheckedText": "19/12/2026 às 19h59"
-      },
-      {
         "id": "MLB6472092088",
         "shortName": "Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v",
         "store": "Mercado Livre",
@@ -1488,8 +1476,8 @@
         "detailUrl": "/oferta/mlb6472092088/",
         "price": 30.97,
         "priceText": "R$ 30,97",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
       },
       {
         "id": "MLB6618891208",
@@ -1500,8 +1488,8 @@
         "detailUrl": "/oferta/mlb6618891208/",
         "price": 51.24,
         "priceText": "R$ 51,24",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
       },
       {
         "id": "MLB4171634813",
@@ -1512,8 +1500,8 @@
         "detailUrl": "/oferta/mlb4171634813/",
         "price": 44.0,
         "priceText": "R$ 44,00",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
       },
       {
         "id": "MLB4887696253",
@@ -1524,8 +1512,20 @@
         "detailUrl": "/oferta/mlb4887696253/",
         "price": 20.97,
         "priceText": "R$ 20,97",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
+      },
+      {
+        "id": "MLB4408547152",
+        "shortName": "Apple iPhone 15 (128 GB) - Azul",
+        "store": "Mercado Livre",
+        "affiliateUrl": "https://meli.la/2fjdF1E",
+        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp",
+        "detailUrl": "/oferta/mlb4408547152/",
+        "price": 3636.0,
+        "priceText": "R$ 3.636,00",
+        "priceCheckedAt": "2026-12-19T22:59:25+00:00",
+        "priceCheckedText": "19/12/2026 às 19h59"
       },
       {
         "id": "MLB3931271317",
@@ -1659,8 +1659,8 @@
         "detailUrl": "/oferta/mlb5381954840/",
         "price": 61.0,
         "priceText": "R$ 61,00",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
       },
       {
         "id": "MLB4235386613",
@@ -1671,8 +1671,8 @@
         "detailUrl": "/oferta/mlb4235386613/",
         "price": 499.0,
         "priceText": "R$ 499,00",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
       },
       {
         "id": "MLB5559182464",
@@ -1683,8 +1683,8 @@
         "detailUrl": "/oferta/mlb5559182464/",
         "price": 58.46,
         "priceText": "R$ 58,46",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
       },
       {
         "id": "MLB5619970196",
@@ -1695,8 +1695,8 @@
         "detailUrl": "/oferta/mlb5619970196/",
         "price": 25.2,
         "priceText": "R$ 25,20",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
       },
       {
         "id": "MLB4609951889",
@@ -1707,8 +1707,8 @@
         "detailUrl": "/oferta/mlb4609951889/",
         "price": 68.84,
         "priceText": "R$ 68,84",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
       },
       {
         "id": "MLB5378454342",
@@ -1719,8 +1719,8 @@
         "detailUrl": "/oferta/mlb5378454342/",
         "price": 149.99,
         "priceText": "R$ 149,99",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
       },
       {
         "id": "MLB4508706691",
@@ -1731,8 +1731,8 @@
         "detailUrl": "/oferta/mlb4508706691/",
         "price": 589.9,
         "priceText": "R$ 589,90",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
       },
       {
         "id": "MLB7477193852",
@@ -1762,18 +1762,6 @@
     ],
     "items": [
       {
-        "id": "MLB6972453978",
-        "shortName": "Câmera de Segurança Wi-Fi iCSee/Yoosee A28B 4K Dupla Lente Visão",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/1DrhTfp",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_798945-MLA112454329586_062026-AB.webp",
-        "detailUrl": "/oferta/mlb6972453978/",
-        "price": 130.99,
-        "priceText": "R$ 130,99",
-        "priceCheckedAt": "2026-12-19T15:53:16+00:00",
-        "priceCheckedText": "19/12/2026 às 12h53"
-      },
-      {
         "id": "MLB4415801503",
         "shortName": "Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor",
         "store": "Mercado Livre",
@@ -1782,8 +1770,8 @@
         "detailUrl": "/oferta/mlb4415801503/",
         "price": 34.99,
         "priceText": "R$ 34,99",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
       },
       {
         "id": "MLB4027229133",
@@ -1794,8 +1782,8 @@
         "detailUrl": "/oferta/mlb4027229133/",
         "price": 1799.0,
         "priceText": "R$ 1.799,00",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
       },
       {
         "id": "MLB6287289882",
@@ -1806,8 +1794,8 @@
         "detailUrl": "/oferta/mlb6287289882/",
         "price": 5698.0,
         "priceText": "R$ 5.698,00",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
       },
       {
         "id": "MLB5765125576",
@@ -1818,8 +1806,20 @@
         "detailUrl": "/oferta/mlb5765125576/",
         "price": 969.32,
         "priceText": "R$ 969,32",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
+      },
+      {
+        "id": "MLB6972453978",
+        "shortName": "Câmera de Segurança Wi-Fi iCSee/Yoosee A28B 4K Dupla Lente Visão",
+        "store": "Mercado Livre",
+        "affiliateUrl": "https://meli.la/1DrhTfp",
+        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_798945-MLA112454329586_062026-AB.webp",
+        "detailUrl": "/oferta/mlb6972453978/",
+        "price": 130.99,
+        "priceText": "R$ 130,99",
+        "priceCheckedAt": "2026-12-19T15:53:16+00:00",
+        "priceCheckedText": "19/12/2026 às 12h53"
       },
       {
         "id": "MLB5135301381",
@@ -1890,6 +1890,42 @@
       "Gaming"
     ],
     "items": [
+      {
+        "id": "MLB5811879470",
+        "shortName": "Controle Sem Fio Joystick Bluetooth Para Ps4 Videogame Tv Samsung Pc",
+        "store": "Mercado Livre",
+        "affiliateUrl": "https://meli.la/1ZWvPsz",
+        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_762912-MLA105696431793_012026-AB.webp",
+        "detailUrl": "/oferta/mlb5811879470/",
+        "price": 57.9,
+        "priceText": "R$ 57,90",
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
+      },
+      {
+        "id": "MLB4595951147",
+        "shortName": "Kit 4 Botão Capa Analógico Protetora Compatível Controle Ps5",
+        "store": "Mercado Livre",
+        "affiliateUrl": "https://meli.la/2kReSt2",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_641341-MLB109378980820_042026-O-kit-4-botao-capa-analogico-protetora-compativel-controle-ps5.webp",
+        "detailUrl": "/oferta/mlb4595951147/",
+        "price": 19.29,
+        "priceText": "R$ 19,29",
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
+      },
+      {
+        "id": "MLB4032151473",
+        "shortName": "Kit 8 Grip Protetor Analógico Compatível Ps3 Ps4 Ps5 Xbox Diversos",
+        "store": "Mercado Livre",
+        "affiliateUrl": "https://meli.la/2MHNpR4",
+        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_890540-MLB92255675680_092025-O-kit-8-grip-protetor-analogico-compativel-ps3-ps4-ps5-xbox.webp",
+        "detailUrl": "/oferta/mlb4032151473/",
+        "price": 19.0,
+        "priceText": "R$ 19,00",
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
+      },
       {
         "id": "shopee-23293806366",
         "itemId": "23293806366",
@@ -1997,42 +2033,6 @@
         "priceText": "R$ 499,00",
         "priceCheckedAt": "2026-12-20T02:26:24+00:00",
         "priceCheckedText": "19/12/2026 às 23h26"
-      },
-      {
-        "id": "MLB5811879470",
-        "shortName": "Controle Sem Fio Joystick Bluetooth Para Ps4 Videogame Tv Samsung Pc",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/1ZWvPsz",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_762912-MLA105696431793_012026-AB.webp",
-        "detailUrl": "/oferta/mlb5811879470/",
-        "price": 57.9,
-        "priceText": "R$ 57,90",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
-      },
-      {
-        "id": "MLB4595951147",
-        "shortName": "Kit 4 Botão Capa Analógico Protetora Compatível Controle Ps5",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/2kReSt2",
-        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_641341-MLB109378980820_042026-O-kit-4-botao-capa-analogico-protetora-compativel-controle-ps5.webp",
-        "detailUrl": "/oferta/mlb4595951147/",
-        "price": 19.29,
-        "priceText": "R$ 19,29",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
-      },
-      {
-        "id": "MLB4032151473",
-        "shortName": "Kit 8 Grip Protetor Analógico Compatível Ps3 Ps4 Ps5 Xbox Diversos",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/2MHNpR4",
-        "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_890540-MLB92255675680_092025-O-kit-8-grip-protetor-analogico-compativel-ps3-ps4-ps5-xbox.webp",
-        "detailUrl": "/oferta/mlb4032151473/",
-        "price": 19.0,
-        "priceText": "R$ 19,00",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
       },
       {
         "id": "MLB5179923093",
@@ -2163,6 +2163,114 @@
       "Impressoras"
     ],
     "items": [
+      {
+        "id": "MLB5339791448",
+        "shortName": "Conversor Mídia Fibra Óptica Gigabit Rj45 1000 Mb Par A+b",
+        "store": "Mercado Livre",
+        "affiliateUrl": "https://meli.la/2cPnC8v",
+        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_668420-MLB116950397541_082026-AB.webp",
+        "detailUrl": "/oferta/mlb5339791448/",
+        "price": 73.99,
+        "priceText": "R$ 73,99",
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
+      },
+      {
+        "id": "MLB5649300420",
+        "shortName": "Caneta 3d Impressora Profissional + Refil Filamento + Usb",
+        "store": "Mercado Livre",
+        "affiliateUrl": "https://meli.la/2XcyA5y",
+        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_816284-MLB111134362535_052026-AB-caneta-3d-impressora-profissional-refil-filamento-usb.webp",
+        "detailUrl": "/oferta/mlb5649300420/",
+        "price": 139.9,
+        "priceText": "R$ 139,90",
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
+      },
+      {
+        "id": "MLB4849013383",
+        "shortName": "Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto",
+        "store": "Mercado Livre",
+        "affiliateUrl": "https://meli.la/33RTYB9",
+        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_737140-MLB112939930644_072026-AB.webp",
+        "detailUrl": "/oferta/mlb4849013383/",
+        "price": 305.11,
+        "priceText": "R$ 305,11",
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
+      },
+      {
+        "id": "MLB4196187967",
+        "shortName": "Notebook Gamer 15.6\" Acer Nitro V 15 Processador Intel Core i7 de 13ª",
+        "store": "Mercado Livre",
+        "affiliateUrl": "https://meli.la/2UH9rtz",
+        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_903344-MLA99495653410_112025-T.webp",
+        "detailUrl": "/oferta/mlb4196187967/",
+        "price": 9935.0,
+        "priceText": "R$ 9.935,00",
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
+      },
+      {
+        "id": "MLB7118776540",
+        "shortName": "Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD",
+        "store": "Mercado Livre",
+        "affiliateUrl": "https://meli.la/2nDPe4g",
+        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_972674-MLA113064679728_072026-T.webp",
+        "detailUrl": "/oferta/mlb7118776540/",
+        "price": 2759.0,
+        "priceText": "R$ 2.759,00",
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
+      },
+      {
+        "id": "MLB5885831406",
+        "shortName": "Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB",
+        "store": "Mercado Livre",
+        "affiliateUrl": "https://meli.la/2ZscFu8",
+        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_727317-MLA101294168698_122025-T.webp",
+        "detailUrl": "/oferta/mlb5885831406/",
+        "price": 9499.0,
+        "priceText": "R$ 9.499,00",
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
+      },
+      {
+        "id": "MLB5879140276",
+        "shortName": "Notebook Acer Aspire 5 A515-45-R043 - AMD Ryzen 5 5500U • 16 GB DDR4 •",
+        "store": "Mercado Livre",
+        "affiliateUrl": "https://meli.la/2b5LzSZ",
+        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_872069-MLA96255973058_102025-T.webp",
+        "detailUrl": "/oferta/mlb5879140276/",
+        "price": 4546.0,
+        "priceText": "R$ 4.546,00",
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
+      },
+      {
+        "id": "MLB5472135448",
+        "shortName": "Filamento Pla Premium 1kg Granito High Speed Impressora 3d",
+        "store": "Mercado Livre",
+        "affiliateUrl": "https://meli.la/1ACaFUf",
+        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_930178-MLA100476263505_122025-AB.webp",
+        "detailUrl": "/oferta/mlb5472135448/",
+        "price": 109.2,
+        "priceText": "R$ 109,20",
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
+      },
+      {
+        "id": "MLB3914161563",
+        "shortName": "Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black",
+        "store": "Mercado Livre",
+        "affiliateUrl": "https://meli.la/1opSoTs",
+        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_722728-MLA110061030541_042026-T.webp",
+        "detailUrl": "/oferta/mlb3914161563/",
+        "price": 3752.0,
+        "priceText": "R$ 3.752,00",
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
+      },
       {
         "id": "shopee-43985198558",
         "itemId": "43985198558",
@@ -2332,54 +2440,6 @@
         "priceCheckedText": "19/12/2026 às 23h26"
       },
       {
-        "id": "MLB5339791448",
-        "shortName": "Conversor Mídia Fibra Óptica Gigabit Rj45 1000 Mb Par A+b",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/2cPnC8v",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_668420-MLB116950397541_082026-AB.webp",
-        "detailUrl": "/oferta/mlb5339791448/",
-        "price": 73.99,
-        "priceText": "R$ 73,99",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
-      },
-      {
-        "id": "MLB5649300420",
-        "shortName": "Caneta 3d Impressora Profissional + Refil Filamento + Usb",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/2XcyA5y",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_816284-MLB111134362535_052026-AB-caneta-3d-impressora-profissional-refil-filamento-usb.webp",
-        "detailUrl": "/oferta/mlb5649300420/",
-        "price": 139.9,
-        "priceText": "R$ 139,90",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
-      },
-      {
-        "id": "MLB4849013383",
-        "shortName": "Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/33RTYB9",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_737140-MLB112939930644_072026-AB.webp",
-        "detailUrl": "/oferta/mlb4849013383/",
-        "price": 305.11,
-        "priceText": "R$ 305,11",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
-      },
-      {
-        "id": "MLB4196187967",
-        "shortName": "Notebook Gamer 15.6\" Acer Nitro V 15 Processador Intel Core i7 de 13ª",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/2UH9rtz",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_903344-MLA99495653410_112025-T.webp",
-        "detailUrl": "/oferta/mlb4196187967/",
-        "price": 9935.0,
-        "priceText": "R$ 9.935,00",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
-      },
-      {
         "id": "MLB4604524838",
         "shortName": "Notebook ASUS VivoBook Go 15, AMD Ryzen 5 7520U, 8GB RAM, 512GB SSD",
         "store": "Mercado Livre",
@@ -2390,66 +2450,6 @@
         "priceText": "R$ 3.311,00",
         "priceCheckedAt": "2026-12-19T19:48:56+00:00",
         "priceCheckedText": "19/12/2026 às 16h48"
-      },
-      {
-        "id": "MLB7118776540",
-        "shortName": "Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/2nDPe4g",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_972674-MLA113064679728_072026-T.webp",
-        "detailUrl": "/oferta/mlb7118776540/",
-        "price": 2759.0,
-        "priceText": "R$ 2.759,00",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
-      },
-      {
-        "id": "MLB5761444412",
-        "shortName": "Notebook Lenovo IdeaPad Slim 3 15IRH10 Intel Core i5-13420H 8GB 512GB",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/1dXJEyZ",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_721945-MLA85788494302_062025-T.webp",
-        "detailUrl": "/oferta/mlb5761444412/",
-        "price": 3899.0,
-        "priceText": "R$ 3.899,00",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
-      },
-      {
-        "id": "MLB5885831406",
-        "shortName": "Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/2ZscFu8",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_727317-MLA101294168698_122025-T.webp",
-        "detailUrl": "/oferta/mlb5885831406/",
-        "price": 9499.0,
-        "priceText": "R$ 9.499,00",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
-      },
-      {
-        "id": "MLB5879140276",
-        "shortName": "Notebook Acer Aspire 5 A515-45-R043 - AMD Ryzen 5 5500U • 16 GB DDR4 •",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/2b5LzSZ",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_872069-MLA96255973058_102025-T.webp",
-        "detailUrl": "/oferta/mlb5879140276/",
-        "price": 4546.0,
-        "priceText": "R$ 4.546,00",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
-      },
-      {
-        "id": "MLB5472135448",
-        "shortName": "Filamento Pla Premium 1kg Granito High Speed Impressora 3d",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/1ACaFUf",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_930178-MLA100476263505_122025-AB.webp",
-        "detailUrl": "/oferta/mlb5472135448/",
-        "price": 109.2,
-        "priceText": "R$ 109,20",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
       }
     ],
     "count": 24,
@@ -2475,8 +2475,8 @@
         "detailUrl": "/oferta/mlb4559210619/",
         "price": 55.27,
         "priceText": "R$ 55,27",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
       },
       {
         "id": "MLB4422182615",
@@ -2487,8 +2487,8 @@
         "detailUrl": "/oferta/mlb4422182615/",
         "price": 219.99,
         "priceText": "R$ 219,99",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
       },
       {
         "id": "MLB5210659889",
@@ -2499,8 +2499,8 @@
         "detailUrl": "/oferta/mlb5210659889/",
         "price": 914.85,
         "priceText": "R$ 914,85",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
       },
       {
         "id": "MLB5720245564",
@@ -2511,8 +2511,8 @@
         "detailUrl": "/oferta/mlb5720245564/",
         "price": 1839.0,
         "priceText": "R$ 1.839,00",
-        "priceCheckedAt": "2026-12-20T01:53:12+00:00",
-        "priceCheckedText": "19/12/2026 às 22h53"
+        "priceCheckedAt": "2026-12-20T05:22:50+00:00",
+        "priceCheckedText": "20/12/2026 às 02h22"
       },
       {
         "id": "MLB6739753074",
