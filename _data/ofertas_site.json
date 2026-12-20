@@ -678,7 +678,7 @@
     "commission": 0.55,
     "extraEarnings": "Sim",
     "highlight": "MAIS VENDIDO",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "source": "Mercado Livre — cartão público do produto",
     "rank": 5,
     "imageSource": "https://www.mercadolivre.com.br/ring-light-iluminador-led-profissional-26cm-tripe-210m-luz-branco-frio-quente-neutro/p/MLB57684391?pdp_filters=item_id%3AMLB6824618506&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB6824618506&sid=affiliates",
@@ -693,24 +693,24 @@
       "itemId": "MLB6824618506",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 49.99,
       "oldPrice": 99.98
     },
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb6824618506/",
     "guideUrl": "/blog/kit-para-gravar-videos-com-celular/",
     "shortName": "Ring Light Iluminador Led Profissional 26cm Tripé 2,10m Luz Branco",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 49,99",
     "oldPriceText": "R$ 99,98",
     "history": {
-      "days": 77,
-      "observations": 874,
+      "days": 78,
+      "observations": 875,
       "min": 43.4,
       "avg": 46.74,
       "max": 49.99,
@@ -748,7 +748,7 @@
         },
         {
           "x": 24.14,
-          "y": 22.76
+          "y": 60.55
         },
         {
           "x": 27.59,
@@ -812,7 +812,7 @@
         },
         {
           "x": 79.31,
-          "y": 60.55
+          "y": 0.0
         },
         {
           "x": 82.76,
@@ -842,7 +842,7 @@
     },
     "verdict": {
       "label": "Acima da média",
-      "reason": "O preço atual está 7,0% acima da média observada."
+      "reason": "O preço atual está 6,9% acima da média observada."
     },
     "availability": "available",
     "related": [
@@ -1034,7 +1034,7 @@
     "commission": 0.12,
     "extraEarnings": "Não",
     "highlight": "MAIS VENDIDO",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "source": "Mercado Livre — cartão público do produto",
     "rank": 7,
     "imageSource": "https://www.mercadolivre.com.br/controle-sem-fio-joystick-bluetooth-para-ps4-videogame-tv-samsung-pc-p4-ps-4-dual-shock-manete-pc-gamer-tv-smart-controle-bluetooth-celular-headset-sem-fio-com-p2-marca-redfin/p/MLB39960346?pdp_filters=deal%3AMLB1578289-1&extra_comm=false&brand_comm=false#polycard_client=affiliates&wid=MLB5811879470&sid=affiliates",
@@ -1049,24 +1049,24 @@
       "itemId": "MLB5811879470",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 57.9,
       "oldPrice": 114.9
     },
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb5811879470/",
     "guideUrl": "/blog/acessorios-ps4-ps5-switch-como-escolher/",
     "shortName": "Controle Sem Fio Joystick Bluetooth Para Ps4 Videogame Tv Samsung Pc",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 57,90",
     "oldPriceText": "R$ 114,90",
     "history": {
-      "days": 79,
-      "observations": 879,
+      "days": 80,
+      "observations": 880,
       "min": 47.84,
       "avg": 51.07,
       "max": 57.9,
@@ -1160,7 +1160,7 @@
         },
         {
           "x": 72.41,
-          "y": 57.16
+          "y": 73.46
         },
         {
           "x": 75.86,
@@ -1168,7 +1168,7 @@
         },
         {
           "x": 79.31,
-          "y": 9.94
+          "y": 55.17
         },
         {
           "x": 82.76,
@@ -1245,7 +1245,7 @@
       "oldPrice": 250.0
     },
     "listingStatus": "paused",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb4195554165/",
     "guideUrl": "/blog/adaptador-carplay-sem-fio-compatibilidade/",
     "shortName": "Apple Car Play Adaptador Usb Sem Fio iPhone Plug Play",
@@ -1412,7 +1412,7 @@
     "commission": 0.16,
     "extraEarnings": "Sim",
     "highlight": "MAIS VENDIDO",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "source": "Mercado Livre — cartão público do produto",
     "rank": 9,
     "imageSource": "https://www.mercadolivre.com.br/mini-localizador-rastreador-smart-tag-gps-com-cordao-chaveiro-cor-preto-compativel-com-android-samsung-motorola-xiaomi-chrome-technology/p/MLB64186498?pdp_filters=item_id%3AMLB4415801503&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB4415801503&sid=affiliates",
@@ -1427,24 +1427,24 @@
       "itemId": "MLB4415801503",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 34.99,
       "oldPrice": 79.0
     },
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb4415801503/",
     "guideUrl": "/blog/smart-tag-android-rastreador-vale-a-pena/",
     "shortName": "Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 34,99",
     "oldPriceText": "R$ 79,00",
     "history": {
-      "days": 79,
-      "observations": 865,
+      "days": 80,
+      "observations": 866,
       "min": 24.43,
       "avg": 32.96,
       "max": 38.99,
@@ -1474,7 +1474,7 @@
         },
         {
           "x": 17.24,
-          "y": 27.47
+          "y": 64.49
         },
         {
           "x": 20.69,
@@ -1530,7 +1530,7 @@
         },
         {
           "x": 65.52,
-          "y": 75.55
+          "y": 66.28
         },
         {
           "x": 68.97,
@@ -1538,7 +1538,7 @@
         },
         {
           "x": 72.41,
-          "y": 66.28
+          "y": 100.0
         },
         {
           "x": 75.86,
@@ -1576,7 +1576,7 @@
     },
     "verdict": {
       "label": "Acima da média",
-      "reason": "O preço atual está 6,2% acima da média observada."
+      "reason": "O preço atual está 6,1% acima da média observada."
     },
     "availability": "available",
     "related": [
@@ -1603,7 +1603,7 @@
     "commission": 0.22,
     "extraEarnings": "Sim",
     "highlight": "MAIS VENDIDO",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "source": "Mercado Livre — cartão público do produto",
     "rank": 10,
     "imageSource": "https://www.mercadolivre.com.br/kit-4-botao-capa-analogico-protetora-compativel-controle-ps5/up/MLBU3887199569?pdp_filters=item_id%3AMLB4595951147&extra_comm=true&brand_comm=false#wid=MLB4595951147",
@@ -1618,24 +1618,24 @@
       "itemId": "MLB4595951147",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 19.29,
       "oldPrice": 39.99
     },
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb4595951147/",
     "guideUrl": "/blog/acessorios-ps4-ps5-switch-como-escolher/",
     "shortName": "Kit 4 Botão Capa Analógico Protetora Compatível Controle Ps5",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 19,29",
     "oldPriceText": "R$ 39,99",
     "history": {
-      "days": 80,
-      "observations": 889,
+      "days": 81,
+      "observations": 890,
       "min": 18.81,
       "avg": 19.6,
       "max": 19.99,
@@ -1733,7 +1733,7 @@
         },
         {
           "x": 75.86,
-          "y": 100.0
+          "y": 0.0
         },
         {
           "x": 79.31,
@@ -1745,7 +1745,7 @@
         },
         {
           "x": 86.21,
-          "y": 0.0
+          "y": 100.0
         },
         {
           "x": 89.66,
@@ -2277,7 +2277,7 @@
     "commission": 0.13,
     "extraEarnings": "Sim",
     "highlight": "MAIS VENDIDO",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "source": "Mercado Livre — cartão público do produto",
     "rank": 14,
     "imageSource": "https://www.mercadolivre.com.br/conversor-midia-fibra-optica-gigabit-rj45-1000-mb-par-ab/up/MLBU3102659913?pdp_filters=item_id%3AMLB5339791448&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB5339791448&sid=affiliates",
@@ -2292,24 +2292,24 @@
       "itemId": "MLB5339791448",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 73.99,
       "oldPrice": 168.07
     },
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb5339791448/",
     "guideUrl": "/blog/modem-4g-ou-conversor-fibra/",
     "shortName": "Conversor Mídia Fibra Óptica Gigabit Rj45 1000 Mb Par A+b",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 73,99",
     "oldPriceText": "R$ 168,07",
     "history": {
-      "days": 80,
-      "observations": 887,
+      "days": 81,
+      "observations": 888,
       "min": 66.92,
       "avg": 72.35,
       "max": 78.99,
@@ -2375,7 +2375,7 @@
         },
         {
           "x": 48.28,
-          "y": 100.0
+          "y": 55.68
         },
         {
           "x": 51.72,
@@ -2387,7 +2387,7 @@
         },
         {
           "x": 58.62,
-          "y": 41.43
+          "y": 82.85
         },
         {
           "x": 62.07,
@@ -2399,11 +2399,11 @@
         },
         {
           "x": 68.97,
-          "y": 41.43
+          "y": 27.84
         },
         {
           "x": 72.41,
-          "y": 27.84
+          "y": 0.0
         },
         {
           "x": 75.86,
@@ -2415,7 +2415,7 @@
         },
         {
           "x": 82.76,
-          "y": 20.8
+          "y": 55.68
         },
         {
           "x": 86.21,
@@ -2468,7 +2468,7 @@
     "commission": 0.09,
     "extraEarnings": "Sim",
     "highlight": "MAIS VENDIDO",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "source": "Mercado Livre — cartão público do produto",
     "rank": 15,
     "imageSource": "https://www.mercadolivre.com.br/carregador-magnetico-fam-magsafe-usbc-15w-p-iphone-12-a-16/up/MLBU3853539220?pdp_filters=item_id%3AMLB6472092088&extra_comm=true&brand_comm=false#wid=MLB6472092088",
@@ -2483,24 +2483,24 @@
       "itemId": "MLB6472092088",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 30.97,
       "oldPrice": 99.9
     },
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb6472092088/",
     "guideUrl": "/blog/carregador-usb-c-iphone-como-escolher/",
     "shortName": "Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 30,97",
     "oldPriceText": "R$ 99,90",
     "history": {
-      "days": 80,
-      "observations": 888,
+      "days": 81,
+      "observations": 889,
       "min": 30.87,
       "avg": 31.41,
       "max": 31.83,
@@ -2534,7 +2534,7 @@
         },
         {
           "x": 20.69,
-          "y": 0.0
+          "y": 1.04
         },
         {
           "x": 24.14,
@@ -2598,7 +2598,7 @@
         },
         {
           "x": 75.86,
-          "y": 89.58
+          "y": 88.54
         },
         {
           "x": 79.31,
@@ -2659,7 +2659,7 @@
     "commission": 0.13,
     "extraEarnings": "Sim",
     "highlight": "MAIS VENDIDO",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "source": "Mercado Livre — cartão público do produto",
     "rank": 16,
     "imageSource": "https://www.mercadolivre.com.br/kit-chave-precisao-profissional-115-pecas-magnetico-manutencao-celular-notebook-jogo-compacta-multiuso-iphone-computador-video-game-tablet-philips-fendatorx-y-nixzen/p/MLB62110990?pdp_filters=item_id%3AMLB5932934872&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB5932934872&sid=affiliates",
@@ -2674,24 +2674,24 @@
       "itemId": "MLB5932934872",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 32.9,
       "oldPrice": 54.9
     },
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb5932934872/",
     "guideUrl": "/blog/mouse-teclado-acessorios-setup/",
     "shortName": "Kit Chave Precisão Profissional 115 Peças Magnético Manutenção Celular",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 32,90",
     "oldPriceText": "R$ 54,90",
     "history": {
-      "days": 79,
-      "observations": 881,
+      "days": 80,
+      "observations": 882,
       "min": 28.4,
       "avg": 33.62,
       "max": 34.9,
@@ -2850,7 +2850,7 @@
     "commission": 0.1,
     "extraEarnings": "Sim",
     "highlight": " OFERTA IMPERDÍVEL",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "source": "Mercado Livre — cartão público do produto",
     "rank": 17,
     "imageSource": "https://www.mercadolivre.com.br/fone-esportivo-bluetooth-corrida-sem-fio-prova-agua-ciclismo/up/MLBU3170769568?pdp_filters=item_id%3AMLB5381954840&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB5381954840&sid=affiliates",
@@ -2865,24 +2865,24 @@
       "itemId": "MLB5381954840",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 61.0,
       "oldPrice": 145.14
     },
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb5381954840/",
     "guideUrl": "/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/",
     "shortName": "Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 61,00",
     "oldPriceText": "R$ 145,14",
     "history": {
-      "days": 80,
-      "observations": 889,
+      "days": 81,
+      "observations": 890,
       "min": 58.37,
       "avg": 63.69,
       "max": 64.9,
@@ -2900,7 +2900,7 @@
         },
         {
           "x": 6.9,
-          "y": 90.96
+          "y": 13.94
         },
         {
           "x": 10.34,
@@ -2976,7 +2976,7 @@
         },
         {
           "x": 72.41,
-          "y": 0.0
+          "y": 59.72
         },
         {
           "x": 75.86,
@@ -2992,7 +2992,7 @@
         },
         {
           "x": 86.21,
-          "y": 59.72
+          "y": 75.19
         },
         {
           "x": 89.66,
@@ -3041,7 +3041,7 @@
     "commission": 0.16,
     "extraEarnings": "Sim",
     "highlight": "MAIS BUSCADO",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "source": "Mercado Livre — cartão público do produto",
     "rank": 18,
     "imageSource": "https://produto.mercadolivre.com.br/MLB-5649300420-caneta-3d-impressora-profissional-refil-filamento-usb-_JM?pdp_filters=item_id%3AMLB5649300420&extra_comm=true&brand_comm=false#polycard_client=affiliates&sid=affiliates",
@@ -3054,31 +3054,31 @@
       "status": "verified",
       "method": "poly-card-v1",
       "itemId": "MLB5649300420",
-      "variationId": null,
+      "variationId": "190223671257",
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 139.9,
       "oldPrice": 159.9
     },
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb5649300420/",
     "guideUrl": "/blog/impressora-termica-caneta-3d-ou-filamento/",
     "shortName": "Caneta 3d Impressora Profissional + Refil Filamento + Usb",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 139,90",
     "oldPriceText": "R$ 159,90",
     "history": {
-      "days": 80,
-      "observations": 888,
+      "days": 81,
+      "observations": 889,
       "min": 56.9,
-      "avg": 72.92,
+      "avg": 73.0,
       "max": 139.9,
       "minText": "R$ 56,90",
-      "avgText": "R$ 72,92",
+      "avgText": "R$ 73,00",
       "maxText": "R$ 139,90",
       "points": [
         {
@@ -3167,7 +3167,7 @@
         },
         {
           "x": 72.41,
-          "y": 93.98
+          "y": 96.39
         },
         {
           "x": 75.86,
@@ -3179,7 +3179,7 @@
         },
         {
           "x": 82.76,
-          "y": 78.31
+          "y": 74.7
         },
         {
           "x": 86.21,
@@ -3205,7 +3205,7 @@
     },
     "verdict": {
       "label": "Acima da média",
-      "reason": "O preço atual está 90,6% acima da média observada."
+      "reason": "O preço atual está 9,5% acima da média observada."
     },
     "availability": "available",
     "related": [
@@ -3230,7 +3230,7 @@
     "commission": 0.12,
     "extraEarnings": "Não",
     "highlight": "MAIS VENDIDO",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "source": "Mercado Livre — cartão público do produto",
     "rank": 19,
     "imageSource": "https://www.mercadolivre.com.br/vitrola-anos-80-maleta-grava-reproduz-lp-cor-preto-110v220v/up/MLBU3468870302?pdp_filters=deal%3AMLB1578289-1&extra_comm=false&brand_comm=false#polycard_client=affiliates&wid=MLB4235386613&sid=affiliates",
@@ -3245,29 +3245,29 @@
       "itemId": "MLB4235386613",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 499.0,
       "oldPrice": 799.9
     },
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb4235386613/",
     "guideUrl": "/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/",
     "shortName": "Vitrola Anos 80 Maleta Grava Reproduz Lp Cor Preto 110v/220v Preto",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 499,00",
     "oldPriceText": "R$ 799,90",
     "history": {
-      "days": 73,
-      "observations": 847,
+      "days": 74,
+      "observations": 848,
       "min": 352.0,
-      "avg": 394.96,
+      "avg": 395.08,
       "max": 499.0,
       "minText": "R$ 352,00",
-      "avgText": "R$ 394,96",
+      "avgText": "R$ 395,08",
       "maxText": "R$ 499,00",
       "points": [
         {
@@ -3276,7 +3276,7 @@
         },
         {
           "x": 3.45,
-          "y": 59.47
+          "y": 61.73
         },
         {
           "x": 6.9,
@@ -3380,7 +3380,7 @@
         },
         {
           "x": 93.1,
-          "y": 74.46
+          "y": 30.08
         },
         {
           "x": 96.55,
@@ -3421,7 +3421,7 @@
     "commission": 0.1,
     "extraEarnings": "Sim",
     "highlight": "MAIS VENDIDO",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "source": "Mercado Livre — cartão público do produto",
     "rank": 20,
     "imageSource": "https://www.mercadolivre.com.br/apresentador-controle-passador-slide-caneta-laser-profissional-sem-fio-preto-mouse-multimidia-wireless-usb-para-palestras-aulas-reunioes-apresentacoes-usb-diggicom/p/MLB67181800?pdp_filters=item_id%3AMLB6538401302&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB6538401302&sid=affiliates",
@@ -3436,24 +3436,24 @@
       "itemId": "MLB6538401302",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 22.9,
       "oldPrice": 39.9
     },
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb6538401302/",
     "guideUrl": "/blog/kit-para-gravar-videos-com-celular/",
     "shortName": "Apresentador Controle Passador Slide Caneta Laser Profissional Sem Fio",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 22,90",
     "oldPriceText": "R$ 39,90",
     "history": {
-      "days": 80,
-      "observations": 876,
+      "days": 81,
+      "observations": 877,
       "min": 20.99,
       "avg": 25.13,
       "max": 25.9,
@@ -3547,7 +3547,7 @@
         },
         {
           "x": 72.41,
-          "y": 100.0
+          "y": 61.1
         },
         {
           "x": 75.86,
@@ -3612,7 +3612,7 @@
     "commission": 0.15,
     "extraEarnings": "Sim",
     "highlight": "MAIS VENDIDO",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "source": "Mercado Livre — cartão público do produto",
     "rank": 21,
     "imageSource": "https://www.mercadolivre.com.br/power-bank-carregador-magsafe-5000mh-magnetico-iphone-induca/up/MLBU3895671967?pdp_filters=item_id%3AMLB6618891208&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB6618891208&sid=affiliates",
@@ -3627,24 +3627,24 @@
       "itemId": "MLB6618891208",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 51.24,
       "oldPrice": 99.99
     },
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb6618891208/",
     "guideUrl": "/blog/carregador-usb-c-iphone-como-escolher/",
     "shortName": "Power Bank Carregador Magsafe 5000mh Magnético iPhone Induçã",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 51,24",
     "oldPriceText": "R$ 99,99",
     "history": {
-      "days": 80,
-      "observations": 883,
+      "days": 81,
+      "observations": 884,
       "min": 49.35,
       "avg": 50.86,
       "max": 51.69,
@@ -3662,7 +3662,7 @@
         },
         {
           "x": 6.9,
-          "y": 18.8
+          "y": 44.44
         },
         {
           "x": 10.34,
@@ -3823,7 +3823,7 @@
       "oldPrice": 1699.0
     },
     "listingStatus": "paused",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb6926131276/",
     "guideUrl": "/blog/tv-ou-projetor-para-quarto/",
     "shortName": "Projetor Bettdow Ac1094 450ansi Com Netflix Wifi Bluetooth Branco",
@@ -4067,7 +4067,7 @@
     "commission": 0.12,
     "extraEarnings": "Não",
     "highlight": "MAIS VENDIDO",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "source": "Mercado Livre — cartão público do produto",
     "rank": 24,
     "imageSource": "https://www.mercadolivre.com.br/kit-8-grip-protetor-analogico-compativel-ps3-ps4-ps5-xbox/up/MLBU3121436041?pdp_filters=deal%3AMLB1578289-1&extra_comm=false&brand_comm=false#wid=MLB4032151473",
@@ -4082,24 +4082,24 @@
       "itemId": "MLB4032151473",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 19.0,
       "oldPrice": 29.99
     },
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb4032151473/",
     "guideUrl": "/blog/acessorios-ps4-ps5-switch-como-escolher/",
     "shortName": "Kit 8 Grip Protetor Analógico Compatível Ps3 Ps4 Ps5 Xbox Diversos",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 19,00",
     "oldPriceText": "R$ 29,99",
     "history": {
-      "days": 80,
-      "observations": 889,
+      "days": 81,
+      "observations": 890,
       "min": 17.48,
       "avg": 18.91,
       "max": 19.0,
@@ -4258,7 +4258,7 @@
     "commission": 0.09,
     "extraEarnings": "Sim",
     "highlight": " OFERTA IMPERDÍVEL",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "source": "Mercado Livre — cartão público do produto",
     "rank": 25,
     "imageSource": "https://produto.mercadolivre.com.br/MLB-5559182464-fone-de-ouvido-bluetooth-53-par-sem-fio-duplo-todos-celular-_JM?searchVariation=190916531897&pdp_filters=item_id%3AMLB5559182464&extra_comm=true&brand_comm=false#polycard_client=affiliates&sid=affiliates",
@@ -4273,24 +4273,24 @@
       "itemId": "MLB5559182464",
       "variationId": "190916531897",
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 58.46,
       "oldPrice": 79.0
     },
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb5559182464/",
     "guideUrl": "/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/",
     "shortName": "Fone De Ouvido Bluetooth 5.3 Par Sem Fio Duplo Todos Celular",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 58,46",
     "oldPriceText": "R$ 79,00",
     "history": {
-      "days": 80,
-      "observations": 887,
+      "days": 81,
+      "observations": 888,
       "min": 55.0,
       "avg": 57.31,
       "max": 59.25,
@@ -4340,7 +4340,7 @@
         },
         {
           "x": 34.48,
-          "y": 55.29
+          "y": 0.0
         },
         {
           "x": 37.93,
@@ -4352,7 +4352,7 @@
         },
         {
           "x": 44.83,
-          "y": 100.0
+          "y": 93.65
         },
         {
           "x": 48.28,
@@ -4388,7 +4388,7 @@
         },
         {
           "x": 75.86,
-          "y": 100.0
+          "y": 18.59
         },
         {
           "x": 79.31,
@@ -4449,7 +4449,7 @@
     "commission": 0.2,
     "extraEarnings": "Sim",
     "highlight": "MAIS VENDIDO",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "source": "Mercado Livre — cartão público do produto",
     "rank": 26,
     "imageSource": "https://www.mercadolivre.com.br/carregador-30w-turbo-para-iphone-8-x-xr-11-12-13-14-pro-max-fonte-usb-c-cor-branca-dtimp/p/MLB47814270?pdp_filters=item_id%3AMLB4171634813&extra_comm=true&brand_comm=false#wid=MLB4171634813",
@@ -4464,29 +4464,29 @@
       "itemId": "MLB4171634813",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 44.0,
       "oldPrice": 99.9
     },
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb4171634813/",
     "guideUrl": "/blog/carregador-usb-c-iphone-como-escolher/",
     "shortName": "Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte Usb",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 44,00",
     "oldPriceText": "R$ 99,90",
     "history": {
-      "days": 75,
-      "observations": 782,
+      "days": 76,
+      "observations": 783,
       "min": 33.42,
-      "avg": 43.38,
+      "avg": 43.39,
       "max": 46.68,
       "minText": "R$ 33,42",
-      "avgText": "R$ 43,38",
+      "avgText": "R$ 43,39",
       "maxText": "R$ 46,68",
       "points": [
         {
@@ -4543,7 +4543,7 @@
         },
         {
           "x": 44.83,
-          "y": 21.66
+          "y": 96.92
         },
         {
           "x": 48.28,
@@ -4567,7 +4567,7 @@
         },
         {
           "x": 65.52,
-          "y": 93.61
+          "y": 0.0
         },
         {
           "x": 68.97,
@@ -4591,7 +4591,7 @@
         },
         {
           "x": 86.21,
-          "y": 21.66
+          "y": 71.84
         },
         {
           "x": 89.66,
@@ -4640,7 +4640,7 @@
     "commission": 0.12,
     "extraEarnings": "Não",
     "highlight": "MAIS VENDIDO",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "source": "Mercado Livre — cartão público do produto",
     "rank": 27,
     "imageSource": "https://www.mercadolivre.com.br/mini-impressora-etiquetas-termica-bluetooth-portatil-armazem/up/MLBU4209494895?pdp_filters=deal%3AMLB1578289-1&extra_comm=false&brand_comm=false#polycard_client=affiliates&wid=MLB4849013383&sid=affiliates",
@@ -4655,24 +4655,24 @@
       "itemId": "MLB4849013383",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 305.11,
       "oldPrice": 699.0
     },
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb4849013383/",
     "guideUrl": "/blog/impressora-termica-caneta-3d-ou-filamento/",
     "shortName": "Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 305,11",
     "oldPriceText": "R$ 699,00",
     "history": {
-      "days": 68,
-      "observations": 734,
+      "days": 69,
+      "observations": 735,
       "min": 272.61,
       "avg": 300.49,
       "max": 349.5,
@@ -4714,7 +4714,7 @@
         },
         {
           "x": 27.59,
-          "y": 77.45
+          "y": 26.08
         },
         {
           "x": 31.03,
@@ -4738,7 +4738,7 @@
         },
         {
           "x": 48.28,
-          "y": 26.08
+          "y": 98.19
         },
         {
           "x": 51.72,
@@ -4746,7 +4746,7 @@
         },
         {
           "x": 55.17,
-          "y": 100.0
+          "y": 98.19
         },
         {
           "x": 58.62,
@@ -4770,7 +4770,7 @@
         },
         {
           "x": 75.86,
-          "y": 0.0
+          "y": 34.78
         },
         {
           "x": 79.31,
@@ -4790,11 +4790,11 @@
         },
         {
           "x": 93.1,
-          "y": 34.78
+          "y": 45.45
         },
         {
           "x": 96.55,
-          "y": 45.45
+          "y": 57.73
         },
         {
           "x": 100.0,
@@ -4829,7 +4829,7 @@
     "commission": 0.14,
     "extraEarnings": "Sim",
     "highlight": "MAIS VENDIDO",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "source": "Mercado Livre — cartão público do produto",
     "rank": 28,
     "imageSource": "https://www.mercadolivre.com.br/kit-2-suportes-celular-tablet-de-mesa-ajustavel-dobravel-universal-dr-hank-branco-e-preto-base-antiderrapante-suporte-ergonomico-altura-regulavel/p/MLB75431351?pdp_filters=item_id%3AMLB4887696253&extra_comm=true&brand_comm=false#polycard_client=affiliates&wid=MLB4887696253&sid=affiliates",
@@ -4844,24 +4844,24 @@
       "itemId": "MLB4887696253",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 20.97,
       "oldPrice": 32.99
     },
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb4887696253/",
     "guideUrl": "/blog/mouse-teclado-acessorios-setup/",
     "shortName": "Kit 2 Suportes Celular Tablet De Mesa Ajustável Dobrável Universal Dr",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 20,97",
     "oldPriceText": "R$ 32,99",
     "history": {
-      "days": 73,
-      "observations": 732,
+      "days": 74,
+      "observations": 733,
       "min": 19.79,
       "avg": 20.26,
       "max": 21.97,
@@ -5022,38 +5022,38 @@
     "available": null,
     "availabilityStatus": "unknown",
     "priceSource": "poly-card-v1",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "priceCheck": {
       "status": "verified",
       "method": "poly-card-v1",
       "itemId": "MLB4196187967",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 9935.0,
       "oldPrice": null
     },
     "source": "Mercado Livre — cartão público do produto",
     "affiliateLinkSource": "official_existing",
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb4196187967/",
     "guideUrl": "/blog/notebook-gamer-rtx-4060-linux-ou-windows/",
     "shortName": "Notebook Gamer 15.6\" Acer Nitro V 15 Processador Intel Core i7 de 13ª",
     "store": "Mercado Livre",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 9.935,00",
     "history": {
-      "days": 57,
-      "observations": 691,
+      "days": 58,
+      "observations": 692,
       "min": 6628.0,
-      "avg": 7436.35,
+      "avg": 7439.96,
       "max": 9935.0,
       "minText": "R$ 6.628,00",
-      "avgText": "R$ 7.436,35",
+      "avgText": "R$ 7.439,96",
       "maxText": "R$ 9.935,00",
       "points": [
         {
@@ -5098,7 +5098,7 @@
         },
         {
           "x": 34.48,
-          "y": 79.71
+          "y": 82.76
         },
         {
           "x": 37.93,
@@ -5180,7 +5180,7 @@
     },
     "verdict": {
       "label": "Acima da média",
-      "reason": "O preço atual está 33,6% acima da média observada."
+      "reason": "O preço atual está 33,5% acima da média observada."
     },
     "availability": "available",
     "related": [
@@ -5575,39 +5575,39 @@
     "available": null,
     "availabilityStatus": "unknown",
     "priceSource": "poly-card-v1",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "priceCheck": {
       "status": "verified",
       "method": "poly-card-v1",
       "itemId": "MLB7118776540",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 2759.0,
       "oldPrice": 2999.0
     },
     "source": "Mercado Livre — cartão público do produto",
     "affiliateLinkSource": "official_existing",
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb7118776540/",
     "guideUrl": "/blog/notebook-de-entrada-como-escolher/",
     "shortName": "Notebook ASUS Vivobook Go 15, Athlon Silver 10, 8GB RAM, 128GB SSD",
     "store": "Mercado Livre",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 2.759,00",
     "oldPriceText": "R$ 2.999,00",
     "history": {
-      "days": 56,
-      "observations": 648,
+      "days": 57,
+      "observations": 649,
       "min": 2449.0,
-      "avg": 2619.27,
+      "avg": 2619.49,
       "max": 3035.0,
       "minText": "R$ 2.449,00",
-      "avgText": "R$ 2.619,27",
+      "avgText": "R$ 2.619,49",
       "maxText": "R$ 3.035,00",
       "points": [
         {
@@ -5632,7 +5632,7 @@
         },
         {
           "x": 17.24,
-          "y": 88.74
+          "y": 30.03
         },
         {
           "x": 20.69,
@@ -5672,11 +5672,11 @@
         },
         {
           "x": 51.72,
-          "y": 0.0
+          "y": 33.11
         },
         {
           "x": 55.17,
-          "y": 33.11
+          "y": 45.56
         },
         {
           "x": 58.62,
@@ -5762,14 +5762,14 @@
     "available": null,
     "availabilityStatus": "unknown",
     "priceSource": "poly-card-v1",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "priceCheck": {
       "status": "verified",
       "method": "poly-card-v1",
       "itemId": "MLB5761444412",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 3899.0,
       "oldPrice": 5855.0
     },
@@ -5777,25 +5777,25 @@
     "affiliateLinkSource": "official_existing",
     "affiliateLinkType": "product",
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb5761444412/",
     "guideUrl": "/blog/notebook-em-promocao-como-escolher/",
     "shortName": "Notebook Lenovo IdeaPad Slim 3 15IRH10 Intel Core i5-13420H 8GB 512GB",
     "store": "Mercado Livre",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 3.899,00",
     "oldPriceText": "R$ 5.855,00",
     "history": {
-      "days": 29,
-      "observations": 250,
+      "days": 30,
+      "observations": 251,
       "min": 3399.0,
-      "avg": 3941.3,
+      "avg": 3941.13,
       "max": 4569.0,
       "minText": "R$ 3.399,00",
-      "avgText": "R$ 3.941,30",
+      "avgText": "R$ 3.941,13",
       "maxText": "R$ 4.569,00",
       "points": [
         {
@@ -5803,111 +5803,115 @@
           "y": 0.0
         },
         {
-          "x": 3.57,
+          "x": 3.45,
           "y": 0.0
         },
         {
-          "x": 7.14,
+          "x": 6.9,
           "y": 0.0
         },
         {
-          "x": 10.71,
+          "x": 10.34,
           "y": 0.0
         },
         {
-          "x": 14.29,
+          "x": 13.79,
           "y": 0.0
         },
         {
-          "x": 17.86,
+          "x": 17.24,
           "y": 0.0
         },
         {
-          "x": 21.43,
+          "x": 20.69,
           "y": 10.45
         },
         {
-          "x": 25.0,
+          "x": 24.14,
           "y": 10.45
         },
         {
-          "x": 28.57,
+          "x": 27.59,
           "y": 28.36
         },
         {
-          "x": 32.14,
+          "x": 31.03,
           "y": 28.36
         },
         {
-          "x": 35.71,
+          "x": 34.48,
           "y": 28.36
         },
         {
-          "x": 39.29,
+          "x": 37.93,
           "y": 28.36
         },
         {
-          "x": 42.86,
+          "x": 41.38,
           "y": 28.36
         },
         {
-          "x": 46.43,
+          "x": 44.83,
           "y": 29.85
         },
         {
-          "x": 50.0,
+          "x": 48.28,
           "y": 28.36
         },
         {
-          "x": 53.57,
+          "x": 51.72,
           "y": 28.36
         },
         {
-          "x": 57.14,
+          "x": 55.17,
           "y": 28.36
         },
         {
-          "x": 60.71,
+          "x": 58.62,
           "y": 28.36
         },
         {
-          "x": 64.29,
+          "x": 62.07,
           "y": 28.36
         },
         {
-          "x": 67.86,
+          "x": 65.52,
           "y": 28.36
         },
         {
-          "x": 71.43,
+          "x": 68.97,
           "y": 28.36
         },
         {
-          "x": 75.0,
+          "x": 72.41,
           "y": 65.82
         },
         {
-          "x": 78.57,
+          "x": 75.86,
           "y": 65.82
         },
         {
-          "x": 82.14,
+          "x": 79.31,
           "y": 100.0
         },
         {
-          "x": 85.71,
+          "x": 82.76,
           "y": 100.0
         },
         {
-          "x": 89.29,
+          "x": 86.21,
           "y": 100.0
         },
         {
-          "x": 92.86,
+          "x": 89.66,
           "y": 25.37
         },
         {
-          "x": 96.43,
+          "x": 93.1,
+          "y": 25.37
+        },
+        {
+          "x": 96.55,
           "y": 25.37
         },
         {
@@ -6117,39 +6121,39 @@
     "available": null,
     "availabilityStatus": "unknown",
     "priceSource": "poly-card-v1",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "priceCheck": {
       "status": "verified",
       "method": "poly-card-v1",
       "itemId": "MLB5885831406",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 9499.0,
       "oldPrice": 11599.0
     },
     "source": "Mercado Livre — cartão público do produto",
     "affiliateLinkSource": "official_existing",
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb5885831406/",
     "guideUrl": "/blog/notebook-para-trabalho-configuracoes/",
     "shortName": "Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB",
     "store": "Mercado Livre",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 9.499,00",
     "oldPriceText": "R$ 11.599,00",
     "history": {
-      "days": 70,
-      "observations": 743,
+      "days": 71,
+      "observations": 744,
       "min": 7199.0,
-      "avg": 8361.51,
+      "avg": 8363.04,
       "max": 9499.0,
       "minText": "R$ 7.199,00",
-      "avgText": "R$ 8.361,51",
+      "avgText": "R$ 8.363,04",
       "maxText": "R$ 9.499,00",
       "points": [
         {
@@ -6230,7 +6234,7 @@
         },
         {
           "x": 65.52,
-          "y": 69.57
+          "y": 8.7
         },
         {
           "x": 68.97,
@@ -6242,7 +6246,7 @@
         },
         {
           "x": 75.86,
-          "y": 8.7
+          "y": 91.7
         },
         {
           "x": 79.31,
@@ -6258,7 +6262,7 @@
         },
         {
           "x": 89.66,
-          "y": 86.96
+          "y": 0.0
         },
         {
           "x": 93.1,
@@ -6304,14 +6308,14 @@
     "available": null,
     "availabilityStatus": "unknown",
     "priceSource": "poly-card-v1",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "priceCheck": {
       "status": "verified",
       "method": "poly-card-v1",
       "itemId": "MLB5879140276",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 4546.0,
       "oldPrice": 5799.0
     },
@@ -6319,25 +6323,25 @@
     "affiliateLinkSource": "official_existing",
     "affiliateLinkType": "product",
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb5879140276/",
     "guideUrl": "/blog/notebook-em-promocao-como-escolher/",
     "shortName": "Notebook Acer Aspire 5 A515-45-R043 - AMD Ryzen 5 5500U • 16 GB DDR4 •",
     "store": "Mercado Livre",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 4.546,00",
     "oldPriceText": "R$ 5.799,00",
     "history": {
-      "days": 69,
-      "observations": 691,
+      "days": 70,
+      "observations": 692,
       "min": 3695.0,
-      "avg": 4463.11,
+      "avg": 4463.23,
       "max": 5509.0,
       "minText": "R$ 3.695,00",
-      "avgText": "R$ 4.463,11",
+      "avgText": "R$ 4.463,23",
       "maxText": "R$ 5.509,00",
       "points": [
         {
@@ -6358,7 +6362,7 @@
         },
         {
           "x": 13.79,
-          "y": 57.44
+          "y": 69.74
         },
         {
           "x": 17.24,
@@ -6370,7 +6374,7 @@
         },
         {
           "x": 24.14,
-          "y": 73.32
+          "y": 62.84
         },
         {
           "x": 27.59,
@@ -6394,7 +6398,7 @@
         },
         {
           "x": 44.83,
-          "y": 83.79
+          "y": 95.37
         },
         {
           "x": 48.28,
@@ -6414,7 +6418,7 @@
         },
         {
           "x": 62.07,
-          "y": 31.31
+          "y": 95.37
         },
         {
           "x": 65.52,
@@ -6438,7 +6442,7 @@
         },
         {
           "x": 82.76,
-          "y": 50.72
+          "y": 32.64
         },
         {
           "x": 86.21,
@@ -6446,7 +6450,7 @@
         },
         {
           "x": 89.66,
-          "y": 44.71
+          "y": 53.09
         },
         {
           "x": 93.1,
@@ -6454,7 +6458,7 @@
         },
         {
           "x": 96.55,
-          "y": 53.09
+          "y": 39.14
         },
         {
           "x": 100.0,
@@ -6492,14 +6496,14 @@
     "available": null,
     "availabilityStatus": "unknown",
     "priceSource": "poly-card-v1",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "priceCheck": {
       "status": "verified",
       "method": "poly-card-v1",
       "itemId": "MLB5619970196",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 25.2,
       "oldPrice": 49.9
     },
@@ -6507,20 +6511,20 @@
     "affiliateLinkSource": "official_existing",
     "affiliateLinkType": "product",
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb5619970196/",
     "guideUrl": "/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/",
     "shortName": "Fone De Ouvido Bluetooth 5.1 Sem Fio Tws Wireless Bateria Longa",
     "store": "Mercado Livre",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 25,20",
     "oldPriceText": "R$ 49,90",
     "history": {
-      "days": 5,
-      "observations": 34,
+      "days": 6,
+      "observations": 35,
       "min": 24.4,
       "avg": 25.15,
       "max": 25.2,
@@ -6533,15 +6537,19 @@
           "y": 100.0
         },
         {
-          "x": 25.0,
+          "x": 20.0,
           "y": 0.0
         },
         {
-          "x": 50.0,
+          "x": 40.0,
           "y": 0.0
         },
         {
-          "x": 75.0,
+          "x": 60.0,
+          "y": 0.0
+        },
+        {
+          "x": 80.0,
           "y": 0.0
         },
         {
@@ -6580,14 +6588,14 @@
     "available": null,
     "availabilityStatus": "unknown",
     "priceSource": "poly-card-v1",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "priceCheck": {
       "status": "verified",
       "method": "poly-card-v1",
       "itemId": "MLB4559210619",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 55.27,
       "oldPrice": 58.18
     },
@@ -6595,25 +6603,25 @@
     "affiliateLinkSource": "official_existing",
     "affiliateLinkType": "product",
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb4559210619/",
     "guideUrl": "/blog/tv-ou-projetor-para-quarto/",
     "shortName": "Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza",
     "store": "Mercado Livre",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 55,27",
     "oldPriceText": "R$ 58,18",
     "history": {
-      "days": 5,
-      "observations": 34,
+      "days": 6,
+      "observations": 35,
       "min": 55.27,
-      "avg": 56.63,
+      "avg": 56.6,
       "max": 78.47,
       "minText": "R$ 55,27",
-      "avgText": "R$ 56,63",
+      "avgText": "R$ 56,60",
       "maxText": "R$ 78,47",
       "points": [
         {
@@ -6621,15 +6629,19 @@
           "y": 0.0
         },
         {
-          "x": 25.0,
+          "x": 20.0,
           "y": 100.0
         },
         {
-          "x": 50.0,
+          "x": 40.0,
           "y": 100.0
         },
         {
-          "x": 75.0,
+          "x": 60.0,
+          "y": 100.0
+        },
+        {
+          "x": 80.0,
           "y": 100.0
         },
         {
@@ -6668,14 +6680,14 @@
     "available": null,
     "availabilityStatus": "unknown",
     "priceSource": "poly-card-v1",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "priceCheck": {
       "status": "verified",
       "method": "poly-card-v1",
       "itemId": "MLB4422182615",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 219.99,
       "oldPrice": 419.9
     },
@@ -6683,25 +6695,25 @@
     "affiliateLinkSource": "official_existing",
     "affiliateLinkType": "product",
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb4422182615/",
     "guideUrl": "/blog/tv-ou-projetor-para-quarto/",
     "shortName": "Projetor Smart Portátil Full Hd 4k Android 11 Wi-fi Bluetooth Mini",
     "store": "Mercado Livre",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 219,99",
     "oldPriceText": "R$ 419,90",
     "history": {
-      "days": 5,
-      "observations": 33,
+      "days": 6,
+      "observations": 34,
       "min": 176.35,
-      "avg": 215.47,
+      "avg": 215.6,
       "max": 219.99,
       "minText": "R$ 176,35",
-      "avgText": "R$ 215,47",
+      "avgText": "R$ 215,60",
       "maxText": "R$ 219,99",
       "points": [
         {
@@ -6709,15 +6721,19 @@
           "y": 100.0
         },
         {
-          "x": 25.0,
+          "x": 20.0,
           "y": 40.33
         },
         {
-          "x": 50.0,
+          "x": 40.0,
           "y": 0.0
         },
         {
-          "x": 75.0,
+          "x": 60.0,
+          "y": 0.0
+        },
+        {
+          "x": 80.0,
           "y": 0.0
         },
         {
@@ -6756,14 +6772,14 @@
     "available": null,
     "availabilityStatus": "unknown",
     "priceSource": "poly-card-v1",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "priceCheck": {
       "status": "verified",
       "method": "poly-card-v1",
       "itemId": "MLB4609951889",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 68.84,
       "oldPrice": 135.0
     },
@@ -6771,25 +6787,25 @@
     "affiliateLinkSource": "official_existing",
     "affiliateLinkType": "product",
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb4609951889/",
     "guideUrl": "/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/",
     "shortName": "Alaxe Caixa De Som Inteligente Comando Voz Portátil Bluetoot Preto",
     "store": "Mercado Livre",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 68,84",
     "oldPriceText": "R$ 135,00",
     "history": {
-      "days": 5,
-      "observations": 33,
+      "days": 6,
+      "observations": 34,
       "min": 68.84,
-      "avg": 69.38,
+      "avg": 69.36,
       "max": 86.52,
       "minText": "R$ 68,84",
-      "avgText": "R$ 69,38",
+      "avgText": "R$ 69,36",
       "maxText": "R$ 86,52",
       "points": [
         {
@@ -6797,15 +6813,19 @@
           "y": 0.0
         },
         {
-          "x": 25.0,
+          "x": 20.0,
           "y": 100.0
         },
         {
-          "x": 50.0,
+          "x": 40.0,
           "y": 100.0
         },
         {
-          "x": 75.0,
+          "x": 60.0,
+          "y": 100.0
+        },
+        {
+          "x": 80.0,
           "y": 100.0
         },
         {
@@ -6844,14 +6864,14 @@
     "available": null,
     "availabilityStatus": "unknown",
     "priceSource": "poly-card-v1",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "priceCheck": {
       "status": "verified",
       "method": "poly-card-v1",
       "itemId": "MLB5472135448",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 109.2,
       "oldPrice": 122.7
     },
@@ -6859,20 +6879,20 @@
     "affiliateLinkSource": "official_existing",
     "affiliateLinkType": "product",
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb5472135448/",
     "guideUrl": "/blog/impressora-termica-caneta-3d-ou-filamento/",
     "shortName": "Filamento Pla Premium 1kg Granito High Speed Impressora 3d",
     "store": "Mercado Livre",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 109,20",
     "oldPriceText": "R$ 122,70",
     "history": {
-      "days": 5,
-      "observations": 33,
+      "days": 6,
+      "observations": 34,
       "min": 109.2,
       "avg": 109.24,
       "max": 110.43,
@@ -6885,15 +6905,19 @@
           "y": 0.0
         },
         {
-          "x": 25.0,
+          "x": 20.0,
           "y": 100.0
         },
         {
-          "x": 50.0,
+          "x": 40.0,
           "y": 100.0
         },
         {
-          "x": 75.0,
+          "x": 60.0,
+          "y": 100.0
+        },
+        {
+          "x": 80.0,
           "y": 100.0
         },
         {
@@ -7416,14 +7440,14 @@
     "available": null,
     "availabilityStatus": "unknown",
     "priceSource": "poly-card-v1",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "priceCheck": {
       "status": "verified",
       "method": "poly-card-v1",
       "itemId": "MLB4027229133",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 1799.0,
       "oldPrice": 3299.0
     },
@@ -7431,25 +7455,25 @@
     "affiliateLinkSource": "official_existing",
     "affiliateLinkType": "product",
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb4027229133/",
     "guideUrl": "/blog/celulares-da-vitrine-armazenamento-e-perfil/",
     "shortName": "Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram Boost",
     "store": "Mercado Livre",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 1.799,00",
     "oldPriceText": "R$ 3.299,00",
     "history": {
-      "days": 69,
-      "observations": 676,
+      "days": 70,
+      "observations": 677,
       "min": 1658.0,
-      "avg": 1809.3,
+      "avg": 1809.29,
       "max": 2230.0,
       "minText": "R$ 1.658,00",
-      "avgText": "R$ 1.809,30",
+      "avgText": "R$ 1.809,29",
       "maxText": "R$ 2.230,00",
       "points": [
         {
@@ -7550,7 +7574,7 @@
         },
         {
           "x": 82.76,
-          "y": 100.0
+          "y": 0.0
         },
         {
           "x": 86.21,
@@ -7562,7 +7586,7 @@
         },
         {
           "x": 93.1,
-          "y": 5.95
+          "y": 48.18
         },
         {
           "x": 96.55,
@@ -7786,14 +7810,14 @@
     "available": null,
     "availabilityStatus": "unknown",
     "priceSource": "poly-card-v1",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "priceCheck": {
       "status": "verified",
       "method": "poly-card-v1",
       "itemId": "MLB6287289882",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 5698.0,
       "oldPrice": 9399.0
     },
@@ -7801,25 +7825,25 @@
     "affiliateLinkSource": "official_existing",
     "affiliateLinkType": "product",
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb6287289882/",
     "guideUrl": "/blog/celulares-da-vitrine-armazenamento-e-perfil/",
     "shortName": "Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera",
     "store": "Mercado Livre",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 5.698,00",
     "oldPriceText": "R$ 9.399,00",
     "history": {
-      "days": 62,
-      "observations": 560,
+      "days": 63,
+      "observations": 561,
       "min": 5261.0,
-      "avg": 5776.62,
+      "avg": 5776.48,
       "max": 6443.0,
       "minText": "R$ 5.261,00",
-      "avgText": "R$ 5.776,62",
+      "avgText": "R$ 5.776,48",
       "maxText": "R$ 6.443,00",
       "points": [
         {
@@ -7900,7 +7924,7 @@
         },
         {
           "x": 65.52,
-          "y": 48.27
+          "y": 95.38
         },
         {
           "x": 68.97,
@@ -7920,7 +7944,7 @@
         },
         {
           "x": 82.76,
-          "y": 95.38
+          "y": 0.0
         },
         {
           "x": 86.21,
@@ -7932,7 +7956,7 @@
         },
         {
           "x": 93.1,
-          "y": 100.0
+          "y": 57.9
         },
         {
           "x": 96.55,
@@ -7975,39 +7999,39 @@
     "available": null,
     "availabilityStatus": "unknown",
     "priceSource": "poly-card-v1",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "priceCheck": {
       "status": "verified",
       "method": "poly-card-v1",
       "itemId": "MLB5765125576",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 969.32,
       "oldPrice": 2299.0
     },
     "source": "Mercado Livre — cartão público do produto",
     "affiliateLinkSource": "official_existing",
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb5765125576/",
     "guideUrl": "/blog/celulares-da-vitrine-armazenamento-e-perfil/",
     "shortName": "Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E Camera",
     "store": "Mercado Livre",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 969,32",
     "oldPriceText": "R$ 2.299,00",
     "history": {
-      "days": 63,
-      "observations": 511,
+      "days": 64,
+      "observations": 512,
       "min": 782.1,
-      "avg": 872.0,
+      "avg": 872.19,
       "max": 1079.0,
       "minText": "R$ 782,10",
-      "avgText": "R$ 872,00",
+      "avgText": "R$ 872,19",
       "maxText": "R$ 1.079,00",
       "points": [
         {
@@ -8024,7 +8048,7 @@
         },
         {
           "x": 10.34,
-          "y": 98.18
+          "y": 97.68
         },
         {
           "x": 13.79,
@@ -8052,7 +8076,7 @@
         },
         {
           "x": 34.48,
-          "y": 63.62
+          "y": 60.59
         },
         {
           "x": 37.93,
@@ -8072,7 +8096,7 @@
         },
         {
           "x": 51.72,
-          "y": 53.37
+          "y": 69.69
         },
         {
           "x": 55.17,
@@ -8084,7 +8108,7 @@
         },
         {
           "x": 62.07,
-          "y": 0.0
+          "y": 36.34
         },
         {
           "x": 65.52,
@@ -8100,7 +8124,7 @@
         },
         {
           "x": 75.86,
-          "y": 36.34
+          "y": 60.59
         },
         {
           "x": 79.31,
@@ -8108,11 +8132,11 @@
         },
         {
           "x": 82.76,
-          "y": 69.69
+          "y": 30.28
         },
         {
           "x": 86.21,
-          "y": 69.69
+          "y": 39.37
         },
         {
           "x": 89.66,
@@ -8120,11 +8144,11 @@
         },
         {
           "x": 93.1,
-          "y": 39.37
+          "y": 30.84
         },
         {
           "x": 96.55,
-          "y": 69.69
+          "y": 36.94
         },
         {
           "x": 100.0,
@@ -8134,7 +8158,7 @@
     },
     "verdict": {
       "label": "Acima da média",
-      "reason": "O preço atual está 11,2% acima da média observada."
+      "reason": "O preço atual está 11,1% acima da média observada."
     },
     "availability": "available",
     "related": [
@@ -8163,39 +8187,39 @@
     "available": null,
     "availabilityStatus": "unknown",
     "priceSource": "poly-card-v1",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "priceCheck": {
       "status": "verified",
       "method": "poly-card-v1",
       "itemId": "MLB5210659889",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 914.85,
       "oldPrice": 1299.0
     },
     "source": "Mercado Livre — cartão público do produto",
     "affiliateLinkSource": "official_existing",
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb5210659889/",
     "guideUrl": "/blog/tv-ou-projetor-para-quarto/",
     "shortName": "Smart Tv Semp 32 Polegadas Led Full Hd S42r Roku Tv Wi-fi Dolby Audio",
     "store": "Mercado Livre",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 914,85",
     "oldPriceText": "R$ 1.299,00",
     "history": {
-      "days": 23,
-      "observations": 258,
+      "days": 24,
+      "observations": 259,
       "min": 908.9,
-      "avg": 950.79,
+      "avg": 950.65,
       "max": 984.0,
       "minText": "R$ 908,90",
-      "avgText": "R$ 950,79",
+      "avgText": "R$ 950,65",
       "maxText": "R$ 984,00",
       "points": [
         {
@@ -8203,87 +8227,91 @@
           "y": 0.0
         },
         {
-          "x": 4.55,
+          "x": 4.35,
           "y": 19.97
         },
         {
-          "x": 9.09,
+          "x": 8.7,
           "y": 19.97
         },
         {
-          "x": 13.64,
+          "x": 13.04,
           "y": 46.6
         },
         {
-          "x": 18.18,
+          "x": 17.39,
           "y": 46.6
         },
         {
-          "x": 22.73,
+          "x": 21.74,
           "y": 59.92
         },
         {
-          "x": 27.27,
+          "x": 26.09,
           "y": 46.6
         },
         {
-          "x": 31.82,
+          "x": 30.43,
           "y": 46.6
         },
         {
-          "x": 36.36,
+          "x": 34.78,
           "y": 46.6
         },
         {
-          "x": 40.91,
+          "x": 39.13,
           "y": 46.6
         },
         {
-          "x": 45.45,
+          "x": 43.48,
           "y": 46.6
         },
         {
-          "x": 50.0,
+          "x": 47.83,
           "y": 46.6
         },
         {
-          "x": 54.55,
+          "x": 52.17,
           "y": 46.6
         },
         {
-          "x": 59.09,
+          "x": 56.52,
           "y": 19.97
         },
         {
-          "x": 63.64,
+          "x": 60.87,
           "y": 19.97
         },
         {
-          "x": 68.18,
+          "x": 65.22,
           "y": 46.6
         },
         {
-          "x": 72.73,
+          "x": 69.57,
           "y": 100.0
         },
         {
-          "x": 77.27,
+          "x": 73.91,
           "y": 98.67
         },
         {
-          "x": 81.82,
+          "x": 78.26,
           "y": 98.67
         },
         {
-          "x": 86.36,
+          "x": 82.61,
           "y": 98.67
         },
         {
-          "x": 90.91,
+          "x": 86.96,
           "y": 98.67
         },
         {
-          "x": 95.45,
+          "x": 91.3,
+          "y": 92.08
+        },
+        {
+          "x": 95.65,
           "y": 92.08
         },
         {
@@ -8397,34 +8425,34 @@
     "available": null,
     "availabilityStatus": "unknown",
     "priceSource": "poly-card-v1",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "priceCheck": {
       "status": "verified",
       "method": "poly-card-v1",
       "itemId": "MLB5378454342",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 149.99,
       "oldPrice": 198.99
     },
     "source": "Mercado Livre — cartão público do produto",
     "affiliateLinkSource": "official_existing",
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb5378454342/",
     "guideUrl": "/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/",
     "shortName": "Caixa De Som Bluetooth Caixinha Grande 2 Altos Falantes 10w-hz 5.0",
     "store": "Mercado Livre",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 149,99",
     "oldPriceText": "R$ 198,99",
     "history": {
-      "days": 69,
-      "observations": 698,
+      "days": 70,
+      "observations": 699,
       "min": 131.97,
       "avg": 154.08,
       "max": 159.19,
@@ -8518,7 +8546,7 @@
         },
         {
           "x": 72.41,
-          "y": 97.17
+          "y": 0.91
         },
         {
           "x": 75.86,
@@ -8530,7 +8558,7 @@
         },
         {
           "x": 82.76,
-          "y": 0.91
+          "y": 80.06
         },
         {
           "x": 86.21,
@@ -8542,7 +8570,7 @@
         },
         {
           "x": 93.1,
-          "y": 44.1
+          "y": 0.91
         },
         {
           "x": 96.55,
@@ -8915,7 +8943,7 @@
     "source": "Mercado Livre — cartão público do produto",
     "affiliateLinkSource": "official_existing",
     "listingStatus": "paused",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb5174506341/",
     "guideUrl": "/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/",
     "shortName": "Fone Qcy T13 Anc 2 Bluetooth 5.3 Conexão Multiponto Cor Azul",
@@ -9083,14 +9111,14 @@
     "available": null,
     "availabilityStatus": "unknown",
     "priceSource": "poly-card-v1",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "priceCheck": {
       "status": "verified",
       "method": "poly-card-v1",
       "itemId": "MLB4355217835",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 140.0,
       "oldPrice": 150.0
     },
@@ -9098,25 +9126,25 @@
     "affiliateLinkSource": "official_existing",
     "affiliateLinkType": "product",
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb4355217835/",
     "guideUrl": "/blog/attack-shark-r1-ou-x11/",
     "shortName": "Mouse Branco Sem Fio Gamer Attack Shark R1 Paw3311 Dpi 18000",
     "store": "Mercado Livre",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 140,00",
     "oldPriceText": "R$ 150,00",
     "history": {
-      "days": 63,
-      "observations": 546,
+      "days": 64,
+      "observations": 547,
       "min": 130.0,
-      "avg": 133.85,
+      "avg": 133.86,
       "max": 140.0,
       "minText": "R$ 130,00",
-      "avgText": "R$ 133,85",
+      "avgText": "R$ 133,86",
       "maxText": "R$ 140,00",
       "points": [
         {
@@ -9157,7 +9185,7 @@
         },
         {
           "x": 31.03,
-          "y": 0.0
+          "y": 100.0
         },
         {
           "x": 34.48,
@@ -9185,7 +9213,7 @@
         },
         {
           "x": 55.17,
-          "y": 100.0
+          "y": 0.0
         },
         {
           "x": 58.62,
@@ -9271,14 +9299,14 @@
     "available": null,
     "availabilityStatus": "unknown",
     "priceSource": "poly-card-v1",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "priceCheck": {
       "status": "verified",
       "method": "poly-card-v1",
       "itemId": "MLB3914161563",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 3752.0,
       "oldPrice": 4399.0
     },
@@ -9286,25 +9314,25 @@
     "affiliateLinkSource": "official_existing",
     "affiliateLinkType": "product",
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb3914161563/",
     "guideUrl": "/blog/notebook-para-trabalho-configuracoes/",
     "shortName": "Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black",
     "store": "Mercado Livre",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 3.752,00",
     "oldPriceText": "R$ 4.399,00",
     "history": {
-      "days": 41,
-      "observations": 271,
+      "days": 42,
+      "observations": 272,
       "min": 3127.0,
-      "avg": 3538.01,
+      "avg": 3538.8,
       "max": 4099.0,
       "minText": "R$ 3.127,00",
-      "avgText": "R$ 3.538,01",
+      "avgText": "R$ 3.538,80",
       "maxText": "R$ 4.099,00",
       "points": [
         {
@@ -9345,7 +9373,7 @@
         },
         {
           "x": 31.03,
-          "y": 71.6
+          "y": 66.87
         },
         {
           "x": 34.48,
@@ -9373,7 +9401,7 @@
         },
         {
           "x": 55.17,
-          "y": 2.06
+          "y": 35.7
         },
         {
           "x": 58.62,
@@ -10238,39 +10266,39 @@
     "available": null,
     "availabilityStatus": "unknown",
     "priceSource": "poly-card-v1",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "priceCheck": {
       "status": "verified",
       "method": "poly-card-v1",
       "itemId": "MLB4508706691",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T22:59:25+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 589.9,
       "oldPrice": 785.0
     },
     "source": "Mercado Livre — cartão público do produto",
     "affiliateLinkSource": "official_existing",
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb4508706691/",
     "guideUrl": "/blog/jbl-tune-780nc-vale-a-pena/",
     "shortName": "Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto",
     "store": "Mercado Livre",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T22:59:25+00:00",
-    "priceCheckedText": "19/12/2026 às 19h59",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 589,90",
     "oldPriceText": "R$ 785,00",
     "history": {
-      "days": 52,
-      "observations": 319,
+      "days": 53,
+      "observations": 320,
       "min": 447.06,
-      "avg": 493.14,
+      "avg": 493.45,
       "max": 589.9,
       "minText": "R$ 447,06",
-      "avgText": "R$ 493,14",
+      "avgText": "R$ 493,45",
       "maxText": "R$ 589,90",
       "points": [
         {
@@ -10323,7 +10351,7 @@
         },
         {
           "x": 41.38,
-          "y": 81.59
+          "y": 44.77
         },
         {
           "x": 44.83,
@@ -10351,11 +10379,11 @@
         },
         {
           "x": 65.52,
-          "y": 84.14
+          "y": 35.0
         },
         {
           "x": 68.97,
-          "y": 91.7
+          "y": 36.4
         },
         {
           "x": 72.41,
@@ -10371,19 +10399,19 @@
         },
         {
           "x": 82.76,
-          "y": 36.4
+          "y": 66.53
         },
         {
           "x": 86.21,
-          "y": 36.4
+          "y": 35.0
         },
         {
           "x": 89.66,
-          "y": 72.8
+          "y": 66.5
         },
         {
           "x": 93.1,
-          "y": 66.5
+          "y": 0.0
         },
         {
           "x": 96.55,
@@ -10397,7 +10425,7 @@
     },
     "verdict": {
       "label": "Acima da média",
-      "reason": "O preço atual está 19,6% acima da média observada."
+      "reason": "O preço atual está 19,5% acima da média observada."
     },
     "availability": "available",
     "related": [
@@ -10559,7 +10587,7 @@
     "source": "Mercado Livre — cartão público do produto",
     "affiliateLinkSource": "official_existing",
     "listingStatus": "paused",
-    "listingStatusCheckedAt": "2026-12-19T22:59:25+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb5209104787/",
     "guideUrl": "/blog/fechadura-digital-biometrica-touch-id-como-escolher/",
     "shortName": "Fechadura Digital Biometrica Touch Id Senha Tag Inteligente Preta",
@@ -11017,7 +11045,7 @@
     "displayedDiscount": "43% OFF",
     "available": null,
     "availabilityStatus": "unknown",
-    "collectedAt": "19/12/2026",
+    "collectedAt": "20/12/2026",
     "source": "Mercado Livre — cartão público do produto",
     "affiliateLinkSource": "official_existing",
     "affiliateLinkType": "product",
@@ -11028,25 +11056,25 @@
       "itemId": "MLB5720245564",
       "variationId": null,
       "currency": "BRL",
-      "checkedAt": "2026-12-19T21:46:27+00:00",
+      "checkedAt": "2026-12-20T00:11:25+00:00",
       "price": 1839.0,
       "oldPrice": 3200.0
     },
     "listingStatus": "active",
-    "listingStatusCheckedAt": "2026-12-19T21:46:27+00:00",
+    "listingStatusCheckedAt": "2026-12-20T00:11:25+00:00",
     "landingUrl": "/oferta/mlb5720245564/",
     "guideUrl": "/blog/tv-ou-projetor-para-quarto/",
     "shortName": "Smart TV 43\" Full HD F6000F 2025 Samsung Bivolt",
     "store": "Mercado Livre",
     "priceVerified": true,
-    "priceCheckedAt": "2026-12-19T21:46:27+00:00",
-    "priceCheckedText": "19/12/2026 às 18h46",
+    "priceCheckedAt": "2026-12-20T00:11:25+00:00",
+    "priceCheckedText": "19/12/2026 às 21h11",
     "priceValidUntil": "2026-12-20",
     "priceText": "R$ 1.839,00",
     "oldPriceText": "R$ 3.200,00",
     "history": {
-      "days": 4,
-      "observations": 23,
+      "days": 5,
+      "observations": 24,
       "min": 1839.0,
       "avg": 1839.0,
       "max": 1839.0,
@@ -11059,11 +11087,15 @@
           "y": 50
         },
         {
-          "x": 33.33,
+          "x": 25.0,
           "y": 50
         },
         {
-          "x": 66.67,
+          "x": 50.0,
+          "y": 50
+        },
+        {
+          "x": 75.0,
           "y": 50
         },
         {
