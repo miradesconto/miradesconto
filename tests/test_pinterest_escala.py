@@ -436,6 +436,25 @@ class PublicadorTests(unittest.TestCase):
             self._run()
         self.assertEqual(self.saves[-1]["posts"]["1"]["status"], "uncertain")
 
+    def test_post_recusado_pelo_pinterest_nao_trava(self):
+        from api import PinterestHTTPError
+
+        def recusa(token, path, payload=None):
+            raise PinterestHTTPError(429)
+        self.api.request = recusa
+        with self.assertRaises(RuntimeError):
+            self._run()
+        self.assertNotIn("1", self.saves[-1]["posts"])  # recusa definitiva: o pin não existe, nada fica incerto
+
+    def test_estado_limpo_depois_de_recusa_volta_a_publicar(self):
+        from api import PinterestHTTPError
+        self.api.request = lambda token, path, payload=None: (_ for _ in ()).throw(PinterestHTTPError(429))
+        with self.assertRaises(RuntimeError):
+            self._run()
+        self.api = ApiFalsa()
+        r = self._run(estado=self.saves[-1])
+        self.assertEqual(r["publicado"], "1")
+
     def test_conferencia_falha_deixa_uncertain(self):
         original = self.api.request
 

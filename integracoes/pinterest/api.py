@@ -5,6 +5,14 @@ from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 
+class PinterestHTTPError(RuntimeError):
+    """Resposta HTTP de erro da API; `code` permite distinguir recusa (4xx) de falha do servidor."""
+
+    def __init__(self, code):
+        super().__init__(f'Pinterest respondeu HTTP {code}. Confira OAuth, permissões e conta Business.')
+        self.code = code
+
+
 def pinterest_request(access_token, path, payload=None):
     if not access_token:
         raise RuntimeError('PINTEREST_ACCESS_TOKEN ausente.')
@@ -20,7 +28,7 @@ def pinterest_request(access_token, path, payload=None):
         with urlopen(request, timeout=25) as response:
             return json.load(response)
     except HTTPError as exc:
-        raise RuntimeError(f'Pinterest respondeu HTTP {exc.code}. Confira OAuth, permissões e conta Business.') from None
+        raise PinterestHTTPError(exc.code) from None
     except (URLError, TimeoutError, ValueError):
         raise RuntimeError('Falha de rede/resposta na API Pinterest.') from None
 
