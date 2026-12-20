@@ -245,6 +245,18 @@
         "priceCheckedText": "20/12/2026 às 09h48"
       },
       {
+        "id": "shopee-19898296646",
+        "itemId": "19898296646",
+        "shortName": "Headset Fone Gamer de ouvido com microfone Para PC Ps4 XBOX Computador",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/2BHN8fQsfy",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824jb-me7kamrwowsg4a",
+        "price": 39.88,
+        "priceText": "R$ 39,88",
+        "priceCheckedAt": "2026-12-20T16:14:20.773381+00:00",
+        "priceCheckedText": "20/12/2026 às 13h14"
+      },
+      {
         "id": "shopee-18499319393",
         "itemId": "18499319393",
         "shortName": "Headset Gamer Mancer Aura, RGB, Drivers 50mm, Preto, MCR-AUR-RGB01",
@@ -289,18 +301,6 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lc-muik4o6t0l4ybd",
         "price": 225.0,
         "priceText": "R$ 225,00",
-        "priceCheckedAt": "2026-12-20T12:48:21+00:00",
-        "priceCheckedText": "20/12/2026 às 09h48"
-      },
-      {
-        "id": "shopee-22498753835",
-        "itemId": "22498753835",
-        "shortName": "Teclado Mecanico Mancer Zarion, Rainbow, ABNT2, Switch Vermelho",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/3g660TTZ0L",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcw4i2abwegie6",
-        "price": 129.9,
-        "priceText": "R$ 129,90",
         "priceCheckedAt": "2026-12-20T12:48:21+00:00",
         "priceCheckedText": "20/12/2026 às 09h48"
       }
@@ -916,16 +916,16 @@
         "priceCheckedText": "20/12/2026 às 09h48"
       },
       {
-        "id": "shopee-19699867711",
-        "itemId": "19699867711",
-        "shortName": "Nicho de Parede Sobrepor 28x40cm Banheiro Porta Shampoo Sem Obra",
+        "id": "shopee-18598281689",
+        "itemId": "18598281689",
+        "shortName": "2,8m Ajustável Telescópica Dobra Duster/Casa Telhado Aranha Teia Teto",
         "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/8VBLlI3uZ4",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l8-mqp420kc308z12",
-        "price": 49.88,
-        "priceText": "a partir de R$ 49,88",
-        "priceCheckedAt": "2026-12-20T12:48:21+00:00",
-        "priceCheckedText": "20/12/2026 às 09h48"
+        "affiliateUrl": "https://s.shopee.com.br/4VfHuxZfLt",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mau7mib6zx897a",
+        "price": 14.25,
+        "priceText": "a partir de R$ 14,25",
+        "priceCheckedAt": "2026-12-20T16:14:23.619514+00:00",
+        "priceCheckedText": "20/12/2026 às 13h14"
       }
     ],
     "count": 24,
@@ -1038,9 +1038,21 @@
         "priceText": "a partir de R$ 16,70",
         "priceCheckedAt": "2026-12-20T12:48:21+00:00",
         "priceCheckedText": "20/12/2026 às 09h48"
+      },
+      {
+        "id": "shopee-58265095418",
+        "itemId": "58265095418",
+        "shortName": "Interativo- Brinquedo Mordedor Pet Limpa Dentes- Gruda no Chão com",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/1CsYgqnVB",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8257v-mr6d2jrzmhaabd",
+        "price": 19.9,
+        "priceText": "R$ 19,90",
+        "priceCheckedAt": "2026-12-20T16:14:24.304455+00:00",
+        "priceCheckedText": "20/12/2026 às 13h14"
       }
     ],
-    "count": 8,
+    "count": 9,
     "thin": false
   },
   "viagem": {
@@ -1213,6 +1225,30 @@
         "priceCheckedText": "20/12/2026 às 09h48"
       },
       {
+        "id": "shopee-22297182434",
+        "itemId": "22297182434",
+        "shortName": "Nécessaire Grande/ Masculina Feminina / Organizadora Viagem / Bolsa de",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/6L6w6LsGjt",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzkuskki53qdf4",
+        "price": 30.99,
+        "priceText": "a partir de R$ 30,99",
+        "priceCheckedAt": "2026-12-20T16:14:45.575737+00:00",
+        "priceCheckedText": "20/12/2026 às 13h14"
+      },
+      {
+        "id": "shopee-58269545375",
+        "itemId": "58269545375",
+        "shortName": "Garrafa Térmica com CAPA Protetora 600ml 800ml 1000ml Espacial Quente",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/4LLrifHsy0",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825aj-mtsgp6qf4m4n3f",
+        "price": 33.99,
+        "priceText": "a partir de R$ 33,99",
+        "priceCheckedAt": "2026-12-20T16:14:35.167755+00:00",
+        "priceCheckedText": "20/12/2026 às 13h14"
+      },
+      {
         "id": "shopee-22193724894",
         "itemId": "22193724894",
         "shortName": "Bolsa Térmica Fitness Marmita Viagem Nécessaire",
@@ -1225,7 +1261,7 @@
         "priceCheckedText": "20/12/2026 às 09h48"
       }
     ],
-    "count": 14,
+    "count": 16,
     "thin": false
   },
   "volta-as-aulas": {
@@ -1286,9 +1322,33 @@
         "priceText": "R$ 24,99",
         "priceCheckedAt": "2026-12-20T12:48:21+00:00",
         "priceCheckedText": "20/12/2026 às 09h48"
+      },
+      {
+        "id": "shopee-58209495340",
+        "itemId": "58209495340",
+        "shortName": "Caneta 10 Cores Patinha de Gato Rosa | Canetinha Colorida 10 em 1 para",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/9pgoGm6ECE",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-820lm-mnfdm67xji8640",
+        "price": 13.97,
+        "priceText": "a partir de R$ 13,97",
+        "priceCheckedAt": "2026-12-20T16:14:37.086036+00:00",
+        "priceCheckedText": "20/12/2026 às 13h14"
+      },
+      {
+        "id": "shopee-45571478937",
+        "itemId": "45571478937",
+        "shortName": "Tesoura Escolar Capa Protetora Infantil Plástico Segurança Homem",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/2BHN8fmwsK",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mvca234i91xd54",
+        "price": 16.9,
+        "priceText": "a partir de R$ 16,90",
+        "priceCheckedAt": "2026-12-20T16:14:27.278328+00:00",
+        "priceCheckedText": "20/12/2026 às 13h14"
       }
     ],
-    "count": 4,
+    "count": 6,
     "thin": false
   },
   "bolsas-e-acessorios": {
@@ -1449,10 +1509,22 @@
         "priceText": "R$ 16,40",
         "priceCheckedAt": "2026-12-20T12:48:21+00:00",
         "priceCheckedText": "20/12/2026 às 09h48"
+      },
+      {
+        "id": "shopee-53764828955",
+        "itemId": "53764828955",
+        "shortName": "Capa Freio de Mão Fiat Antiderrapante Protetora para Carro Argo Strada",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/8fUqsdJKa0",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ra3o-m509f7nrl7r433",
+        "price": 15.8,
+        "priceText": "a partir de R$ 15,80",
+        "priceCheckedAt": "2026-12-20T16:14:39.170389+00:00",
+        "priceCheckedText": "20/12/2026 às 13h14"
       }
     ],
-    "count": 2,
-    "thin": true
+    "count": 3,
+    "thin": false
   },
   "celulares": {
     "slug": "celulares",
@@ -2164,6 +2236,18 @@
     ],
     "items": [
       {
+        "id": "shopee-48950769608",
+        "itemId": "48950769608",
+        "shortName": "Monitor Gamer AOC AGON G50 27\" 144Hz 0,5ms IPS HDR10 G-SYNC 27G50F",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/5VXp6nrmyW",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-821f9-mgmb619lvk098d",
+        "price": 919.0,
+        "priceText": "R$ 919,00",
+        "priceCheckedAt": "2026-12-20T16:14:29.026506+00:00",
+        "priceCheckedText": "20/12/2026 às 13h14"
+      },
+      {
         "id": "shopee-43985198558",
         "itemId": "43985198558",
         "shortName": "Monitor Gamer LG 24\" IPS FHD 144Hz 1ms - 24U411B-B",
@@ -2174,6 +2258,18 @@
         "priceText": "R$ 629,90",
         "priceCheckedAt": "2026-12-20T12:48:21+00:00",
         "priceCheckedText": "20/12/2026 às 09h48"
+      },
+      {
+        "id": "shopee-23099201597",
+        "itemId": "23099201597",
+        "shortName": "Monitor Gamer Mancer Horizon Z Pro, 23.8 Pol, IPS, FHD, 1ms, 144Hz",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/6q3ChGdeAC",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lz-mqnc8afjw2ki1a",
+        "price": 624.9,
+        "priceText": "R$ 624,90",
+        "priceCheckedAt": "2026-12-20T16:14:40.271498+00:00",
+        "priceCheckedText": "20/12/2026 às 13h14"
       },
       {
         "id": "shopee-58213922919",
@@ -2424,30 +2520,6 @@
         "detailUrl": "/oferta/mlb5879140276/",
         "price": 4546.0,
         "priceText": "R$ 4.546,00",
-        "priceCheckedAt": "2026-12-20T16:05:22+00:00",
-        "priceCheckedText": "20/12/2026 às 13h05"
-      },
-      {
-        "id": "MLB5472135448",
-        "shortName": "Filamento Pla Premium 1kg Granito High Speed Impressora 3d",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/1ACaFUf",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_930178-MLA100476263505_122025-AB.webp",
-        "detailUrl": "/oferta/mlb5472135448/",
-        "price": 109.2,
-        "priceText": "R$ 109,20",
-        "priceCheckedAt": "2026-12-20T16:05:22+00:00",
-        "priceCheckedText": "20/12/2026 às 13h05"
-      },
-      {
-        "id": "MLB3914161563",
-        "shortName": "Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/1opSoTs",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_722728-MLA110061030541_042026-T.webp",
-        "detailUrl": "/oferta/mlb3914161563/",
-        "price": 3752.0,
-        "priceText": "R$ 3.752,00",
         "priceCheckedAt": "2026-12-20T16:05:22+00:00",
         "priceCheckedText": "20/12/2026 às 13h05"
       }
