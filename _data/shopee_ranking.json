@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-20T16:22:08+00:00",
+  "atualizado_em": "2026-12-21T02:43:40+00:00",
   "pesos": {
     "demanda": 25,
     "preco": 25,
@@ -13,9 +13,9 @@
     "58203395564",
     "58261537400",
     "43985198558",
-    "20197726295",
     "22393975400",
     "58267133232",
+    "23592798319",
     "53815909753",
     "58271029499",
     "44950351451",
@@ -81,14 +81,6 @@
       "58212667892",
       "58216807296"
     ],
-    "organizador guarda roupa": [
-      "20197726295",
-      "23592798319",
-      "23298244757",
-      "19177106635",
-      "42485594978",
-      "58260324775"
-    ],
     "mousepad gamer": [
       "22393975400",
       "58250947403",
@@ -102,6 +94,14 @@
       "23999431820",
       "56660406199",
       "43430323253"
+    ],
+    "organizador guarda roupa": [
+      "23592798319",
+      "20197726295",
+      "23298244757",
+      "19177106635",
+      "42485594978",
+      "58260324775"
     ],
     "suporte para monitor": [
       "53815909753",
@@ -227,6 +227,12 @@
       "19198263682",
       "46613221932"
     ],
+    "kit limpeza teclado": [
+      "22699543344",
+      "23295164101",
+      "23798021556",
+      "58204231335"
+    ],
     "leitor cartao usb": [
       "19699865070",
       "58252023833",
@@ -242,12 +248,6 @@
     "controle dualsense": [
       "23293806366",
       "44816369718"
-    ],
-    "kit limpeza teclado": [
-      "22699543344",
-      "23295164101",
-      "23798021556",
-      "58204231335"
     ],
     "suporte celular mesa": [
       "22497317265",
@@ -514,7 +514,7 @@
       "link_site": "https://s.shopee.com.br/4VfCzy58HB"
     },
     "58255940256": {
-      "nota": 36,
+      "nota": 42,
       "avaliacao": 4.9,
       "link_site": "https://s.shopee.com.br/6AnRosFfi5"
     },
@@ -539,22 +539,22 @@
       "link_site": "https://s.shopee.com.br/70Mcu73DB4"
     },
     "23798021556": {
-      "nota": 45,
+      "nota": 44,
       "avaliacao": 4.9,
       "link_site": "https://s.shopee.com.br/30qPDATJDx"
     },
     "22699543344": {
-      "nota": 52,
+      "nota": 53,
       "avaliacao": 4.9,
       "link_site": "https://s.shopee.com.br/7KzON8HYZk"
     },
     "58204231335": {
-      "nota": 40,
+      "nota": 39,
       "avaliacao": 4.8,
       "link_site": "https://s.shopee.com.br/6AnQyzQSw6"
     },
     "23295164101": {
-      "nota": 48,
+      "nota": 49,
       "avaliacao": 4.9,
       "link_site": "https://s.shopee.com.br/1BOlrh3z9e"
     },
@@ -674,7 +674,7 @@
       "link_site": "https://s.shopee.com.br/4fygVk6PyH"
     },
     "23293604983": {
-      "nota": 62,
+      "nota": 63,
       "avaliacao": 4.9,
       "link_site": "https://s.shopee.com.br/5qAaaPeC9X"
     },
@@ -727,7 +727,7 @@
       "link_site": "https://s.shopee.com.br/BWDpvAWCs"
     },
     "20197726295": {
-      "nota": 64,
+      "nota": 63,
       "avaliacao": 4.9,
       "link_site": "https://s.shopee.com.br/5qAaaKtLSl"
     },
@@ -979,7 +979,7 @@
       "link_site": "https://s.shopee.com.br/9fNJ9TBrRE"
     },
     "23093823316": {
-      "nota": 45,
+      "nota": 44,
       "avaliacao": 4.9,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/gSUQvkC5h"
@@ -1065,7 +1065,7 @@
       "link_site": "https://s.shopee.com.br/2Vu8cJLHKj"
     },
     "44204958454": {
-      "nota": 46,
+      "nota": 45,
       "avaliacao": 4.8,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/5LEJzWEPYq"
@@ -1127,7 +1127,7 @@
       "link_site": "https://s.shopee.com.br/7pvey7mtI8"
     },
     "22698917835": {
-      "nota": 49,
+      "nota": 50,
       "avaliacao": 4.9,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/6AnQz3xyks"
@@ -1151,7 +1151,7 @@
       "link_site": "https://s.shopee.com.br/70MXyb3GJl"
     },
     "51007027249": {
-      "nota": 56,
+      "nota": 58,
       "avaliacao": 5.0,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/40iwP5EgVC"
@@ -1234,7 +1234,7 @@
       "link_site": "https://s.shopee.com.br/3B9pPaHSao"
     },
     "41984769263": {
-      "nota": 55,
+      "nota": 56,
       "avaliacao": 4.8,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/40iwP7EDgs"
@@ -1301,7 +1301,7 @@
       "link_site": "https://s.shopee.com.br/7Ag36UecxD"
     },
     "23099201597": {
-      "nota": 66,
+      "nota": 65,
       "avaliacao": 4.9,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/7pvjtigLp7"
