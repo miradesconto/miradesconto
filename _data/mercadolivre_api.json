@@ -1,7 +1,12 @@
 {
-  "generatedAt": "2026-12-23T01:43:27+00:00",
-  "trendsCheckedAt": "2026-12-22T21:25:06+00:00",
+  "generatedAt": "2026-12-23T07:50:45+00:00",
+  "trendsCheckedAt": "2026-12-23T07:50:45+00:00",
   "trends": [
+    {
+      "keyword": "microfone",
+      "categoryId": null,
+      "group": "crescimento"
+    },
     {
       "keyword": "consola playstation 5 sony slim standard 1tb bueno",
       "categoryId": null,
@@ -30,5 +35,5 @@
       "iphone 17 pro max"
     ]
   },
-  "cursor": 119
+  "cursor": 159
 }

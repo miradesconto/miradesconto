@@ -1,6 +1,6 @@
 # Fila de conteúdo — MiraDesconto → Pippit
 
-**Radar:** 2026-12-23T01:43:29+00:00
+**Radar:** 2026-12-23T07:50:48+00:00
 **Fila:** 14 vídeos · 2 por dia · 7 dias
 
 Prioridade: Radar real, histórico observado, variedade de categorias e artigo de destino. Não usa referência da loja como histórico.
@@ -9,62 +9,27 @@ Prioridade: Radar real, histórico observado, variedade de categorias e artigo d
 
 Revise a fila de vídeos do MiraDesconto. Aponte apenas afirmações sem evidência, preço/histórico incoerente, linguagem que pareça teste físico sem teste, promessa exagerada, CTA confuso ou roteiro longo demais para 20-25s. Nunca trate referência da loja como histórico. Preserve números do Radar, links e identidade. Se estiver tudo correto, diga que pode seguir para o Pippit.
 
-## Dia 1 · Vídeo 1 — Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte…
+## Dia 1 · Vídeo 1 — Apple iPhone 15 (128 GB)
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 37,13 · média R$ 43,36 · mínimo R$ 33,42
-**Base:** 94 dias acompanhados · 809 observações
-**Destino:** https://miradesconto.github.io/miradesconto/blog/carregador-usb-c-iphone-como-escolher/
-**Imagem:** https://http2.mlstatic.com/D_NQ_NP_989431-MLA113963894617_062026-O.webp
-
-**Hook**
-
-Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte… está 14.4% abaixo da média observada. É um bom momento de compra?
-
-**Roteiro**
-
-Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte… está 14.4% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 37,13. No Radar, a média foi R$ 43,36 e o menor valor observado foi R$ 33,42, em 94 dias acompanhados. O preço atual está 14,4% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
-
-**Legenda**
-
-PREÇO NA MIRA — Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte…
-Hoje: R$ 37,13
-Média observada: R$ 43,36
-Menor observado: R$ 33,42
-Base: 94 dias acompanhados
-
-O preço atual está 14,4% abaixo da média observada.
-
-Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/carregador-usb-c-iphone-como-escolher/
-Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
-
-**Prompt Pippit**
-
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte…. Imagem: https://http2.mlstatic.com/D_NQ_NP_989431-MLA113963894617_062026-O.webp. Hook 0-3s: Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte… está 14.4% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 37,13, média R$ 43,36 e menor observado R$ 33,42. Narração: Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte… está 14.4% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 37,13. No Radar, a média foi R$ 43,36 e o menor valor observado foi R$ 33,42, em 94 dias acompanhados. O preço atual está 14,4% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
-
----
-
-## Dia 1 · Vídeo 2 — Apple iPhone 15 (128 GB)
-
-**Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 3.636,00 · média R$ 3.954,17 · mínimo R$ 3.499,00
-**Base:** 94 dias acompanhados · 776 observações
+**Preço:** R$ 3.636,00 · média R$ 3.953,76 · mínimo R$ 3.499,00
+**Base:** 94 dias acompanhados · 777 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/iphone-15-vale-a-pena-em-oferta/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp
 
 **Hook**
 
-Apple iPhone 15 (128 GB) está 8.1% abaixo da média observada. É um bom momento de compra?
+Apple iPhone 15 (128 GB) está 8.0% abaixo da média observada. É um bom momento de compra?
 
 **Roteiro**
 
-Apple iPhone 15 (128 GB) está 8.1% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.636,00. No Radar, a média foi R$ 3.954,17 e o menor valor observado foi R$ 3.499,00, em 94 dias acompanhados. O preço atual está 8,0% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Apple iPhone 15 (128 GB) está 8.0% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.636,00. No Radar, a média foi R$ 3.953,76 e o menor valor observado foi R$ 3.499,00, em 94 dias acompanhados. O preço atual está 8,0% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Apple iPhone 15 (128 GB)
 Hoje: R$ 3.636,00
-Média observada: R$ 3.954,17
+Média observada: R$ 3.953,76
 Menor observado: R$ 3.499,00
 Base: 94 dias acompanhados
 
@@ -75,15 +40,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Apple iPhone 15 (128 GB). Imagem: https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp. Hook 0-3s: Apple iPhone 15 (128 GB) está 8.1% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 3.636,00, média R$ 3.954,17 e menor observado R$ 3.499,00. Narração: Apple iPhone 15 (128 GB) está 8.1% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.636,00. No Radar, a média foi R$ 3.954,17 e o menor valor observado foi R$ 3.499,00, em 94 dias acompanhados. O preço atual está 8,0% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Apple iPhone 15 (128 GB). Imagem: https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp. Hook 0-3s: Apple iPhone 15 (128 GB) está 8.0% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 3.636,00, média R$ 3.953,76 e menor observado R$ 3.499,00. Narração: Apple iPhone 15 (128 GB) está 8.0% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.636,00. No Radar, a média foi R$ 3.953,76 e o menor valor observado foi R$ 3.499,00, em 94 dias acompanhados. O preço atual está 8,0% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
-## Dia 2 · Vídeo 1 — Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor…
+## Dia 1 · Vídeo 2 — Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor…
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 29,99 · média R$ 32,96 · mínimo R$ 24,43
-**Base:** 94 dias acompanhados · 892 observações
+**Preço:** R$ 29,99 · média R$ 32,95 · mínimo R$ 24,43
+**Base:** 94 dias acompanhados · 893 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/smart-tag-android-rastreador-vale-a-pena/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_688002-MLA115581994404_092026-AB.webp
 
@@ -93,13 +58,13 @@ Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 9.0%
 
 **Roteiro**
 
-Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 9.0% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 29,99. No Radar, a média foi R$ 32,96 e o menor valor observado foi R$ 24,43, em 94 dias acompanhados. O preço atual está 9,0% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 9.0% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 29,99. No Radar, a média foi R$ 32,95 e o menor valor observado foi R$ 24,43, em 94 dias acompanhados. O preço atual está 9,0% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor…
 Hoje: R$ 29,99
-Média observada: R$ 32,96
+Média observada: R$ 32,95
 Menor observado: R$ 24,43
 Base: 94 dias acompanhados
 
@@ -110,15 +75,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_688002-MLA115581994404_092026-AB.webp. Hook 0-3s: Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 9.0% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 29,99, média R$ 32,96 e menor observado R$ 24,43. Narração: Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 9.0% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 29,99. No Radar, a média foi R$ 32,96 e o menor valor observado foi R$ 24,43, em 94 dias acompanhados. O preço atual está 9,0% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_688002-MLA115581994404_092026-AB.webp. Hook 0-3s: Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 9.0% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 29,99, média R$ 32,95 e menor observado R$ 24,43. Narração: Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 9.0% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 29,99. No Radar, a média foi R$ 32,95 e o menor valor observado foi R$ 24,43, em 94 dias acompanhados. O preço atual está 9,0% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
-## Dia 2 · Vídeo 2 — Apresentador Controle Passador Slide Caneta Laser Profissional Sem…
+## Dia 2 · Vídeo 1 — Apresentador Controle Passador Slide Caneta Laser Profissional Sem…
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 21,90 · média R$ 25,09 · mínimo R$ 20,99
-**Base:** 94 dias acompanhados · 888 observações
+**Preço:** R$ 21,90 · média R$ 25,08 · mínimo R$ 20,99
+**Base:** 94 dias acompanhados · 889 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/kit-para-gravar-videos-com-celular/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_736960-MLA108725614078_032026-AB.webp
 
@@ -128,13 +93,13 @@ Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 12.7
 
 **Roteiro**
 
-Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 12.7% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 21,90. No Radar, a média foi R$ 25,09 e o menor valor observado foi R$ 20,99, em 94 dias acompanhados. O preço atual está 12,7% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 12.7% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 21,90. No Radar, a média foi R$ 25,08 e o menor valor observado foi R$ 20,99, em 94 dias acompanhados. O preço atual está 12,7% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Apresentador Controle Passador Slide Caneta Laser Profissional Sem…
 Hoje: R$ 21,90
-Média observada: R$ 25,09
+Média observada: R$ 25,08
 Menor observado: R$ 20,99
 Base: 94 dias acompanhados
 
@@ -145,15 +110,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Apresentador Controle Passador Slide Caneta Laser Profissional Sem…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_736960-MLA108725614078_032026-AB.webp. Hook 0-3s: Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 12.7% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 21,90, média R$ 25,09 e menor observado R$ 20,99. Narração: Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 12.7% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 21,90. No Radar, a média foi R$ 25,09 e o menor valor observado foi R$ 20,99, em 94 dias acompanhados. O preço atual está 12,7% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Apresentador Controle Passador Slide Caneta Laser Profissional Sem…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_736960-MLA108725614078_032026-AB.webp. Hook 0-3s: Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 12.7% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 21,90, média R$ 25,08 e menor observado R$ 20,99. Narração: Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 12.7% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 21,90. No Radar, a média foi R$ 25,08 e o menor valor observado foi R$ 20,99, em 94 dias acompanhados. O preço atual está 12,7% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
-## Dia 3 · Vídeo 1 — Kit Chave Precisão Profissional 115 Peças Magnético Manutenção…
+## Dia 2 · Vídeo 2 — Kit Chave Precisão Profissional 115 Peças Magnético Manutenção…
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 32,90 · média R$ 33,60 · mínimo R$ 28,40
-**Base:** 94 dias acompanhados · 908 observações
+**Base:** 94 dias acompanhados · 909 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/mouse-teclado-acessorios-setup/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_751055-MLA112428593866_062026-AB.webp
 
@@ -184,11 +149,11 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 ---
 
-## Dia 3 · Vídeo 2 — Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto
+## Dia 3 · Vídeo 1 — Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 61,00 · média R$ 63,62 · mínimo R$ 58,37
-**Base:** 94 dias acompanhados · 916 observações
+**Preço:** R$ 61,00 · média R$ 63,61 · mínimo R$ 58,37
+**Base:** 94 dias acompanhados · 917 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_888868-MLB117019480199_092026-AB.webp
 
@@ -198,13 +163,13 @@ Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.1% a
 
 **Roteiro**
 
-Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.1% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 61,00. No Radar, a média foi R$ 63,62 e o menor valor observado foi R$ 58,37, em 94 dias acompanhados. O preço atual está 4,1% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.1% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 61,00. No Radar, a média foi R$ 63,61 e o menor valor observado foi R$ 58,37, em 94 dias acompanhados. O preço atual está 4,1% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto
 Hoje: R$ 61,00
-Média observada: R$ 63,62
+Média observada: R$ 63,61
 Menor observado: R$ 58,37
 Base: 94 dias acompanhados
 
@@ -215,15 +180,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_888868-MLB117019480199_092026-AB.webp. Hook 0-3s: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.1% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 61,00, média R$ 63,62 e menor observado R$ 58,37. Narração: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.1% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 61,00. No Radar, a média foi R$ 63,62 e o menor valor observado foi R$ 58,37, em 94 dias acompanhados. O preço atual está 4,1% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_888868-MLB117019480199_092026-AB.webp. Hook 0-3s: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.1% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 61,00, média R$ 63,61 e menor observado R$ 58,37. Narração: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.1% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 61,00. No Radar, a média foi R$ 63,61 e o menor valor observado foi R$ 58,37, em 94 dias acompanhados. O preço atual está 4,1% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
-## Dia 4 · Vídeo 1 — Kit 4 Botão Capa Analógico Protetora Compatível Controle Ps5
+## Dia 3 · Vídeo 2 — Kit 4 Botão Capa Analógico Protetora Compatível Controle Ps5
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 19,29 · média R$ 19,59 · mínimo R$ 18,81
-**Base:** 94 dias acompanhados · 916 observações
+**Base:** 94 dias acompanhados · 917 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/acessorios-ps4-ps5-switch-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_641341-MLB109378980820_042026-O-kit-4-botao-capa-analogico-protetora-compativel-controle-ps5.webp
 
@@ -254,11 +219,11 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 ---
 
-## Dia 4 · Vídeo 2 — Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza
+## Dia 4 · Vídeo 1 — Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza
 
 **Ângulo:** Menor preço observado: vale aproveitar?
-**Preço:** R$ 55,27 · média R$ 56,03 · mínimo R$ 55,27
-**Base:** 78 dias acompanhados · 61 observações
+**Preço:** R$ 55,27 · média R$ 56,02 · mínimo R$ 55,27
+**Base:** 78 dias acompanhados · 62 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/tv-ou-projetor-para-quarto/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_620798-MLA110430082397_042026-AB.webp
 
@@ -268,13 +233,13 @@ Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor
 
 **Roteiro**
 
-Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 55,27. No Radar, a média foi R$ 56,03 e o menor valor observado foi R$ 55,27, em 78 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
+Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 55,27. No Radar, a média foi R$ 56,02 e o menor valor observado foi R$ 55,27, em 78 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza
 Hoje: R$ 55,27
-Média observada: R$ 56,03
+Média observada: R$ 56,02
 Menor observado: R$ 55,27
 Base: 78 dias acompanhados
 
@@ -285,15 +250,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_620798-MLA110430082397_042026-AB.webp. Hook 0-3s: Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 55,27, média R$ 56,03 e menor observado R$ 55,27. Narração: Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 55,27. No Radar, a média foi R$ 56,03 e o menor valor observado foi R$ 55,27, em 78 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_620798-MLA110430082397_042026-AB.webp. Hook 0-3s: Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 55,27, média R$ 56,02 e menor observado R$ 55,27. Narração: Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 55,27. No Radar, a média foi R$ 56,02 e o menor valor observado foi R$ 55,27, em 78 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
-## Dia 5 · Vídeo 1 — Alaxe Caixa De Som Inteligente Comando Voz Portátil Bluetoot Preto
+## Dia 4 · Vídeo 2 — Alaxe Caixa De Som Inteligente Comando Voz Portátil Bluetoot Preto
 
 **Ângulo:** Menor preço observado: vale aproveitar?
 **Preço:** R$ 68,84 · média R$ 69,13 · mínimo R$ 68,84
-**Base:** 78 dias acompanhados · 60 observações
+**Base:** 78 dias acompanhados · 61 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_735807-MLB115518695981_082026-AB.webp
 
@@ -324,11 +289,11 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 ---
 
-## Dia 5 · Vídeo 2 — Filamento Pla Premium 1kg Granito High Speed Impressora 3d
+## Dia 5 · Vídeo 1 — Filamento Pla Premium 1kg Granito High Speed Impressora 3d
 
 **Ângulo:** Menor preço observado: vale aproveitar?
 **Preço:** R$ 109,20 · média R$ 109,22 · mínimo R$ 109,20
-**Base:** 78 dias acompanhados · 60 observações
+**Base:** 78 dias acompanhados · 61 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/impressora-termica-caneta-3d-ou-filamento/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_930178-MLA100476263505_122025-AB.webp
 
@@ -359,28 +324,28 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 ---
 
-## Dia 6 · Vídeo 1 — Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…
+## Dia 5 · Vídeo 2 — Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 5.698,00 · média R$ 5.775,11 · mínimo R$ 5.261,00
-**Base:** 78 dias acompanhados · 571 observações
+**Preço:** R$ 1.799,00 · média R$ 1.808,89 · mínimo R$ 1.658,00
+**Base:** 78 dias acompanhados · 704 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/qual-celular-comprar-2026/
-**Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_939755-MLA109096677198_042026-AB.webp
+**Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_631624-MLA99926713059_112025-AB.webp
 
 **Hook**
 
-Antes de comprar Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…, olha o que o histórico mostra.
+Antes de comprar Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…, olha o que o histórico mostra.
 
 **Roteiro**
 
-Antes de comprar Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…, olha o que o histórico mostra. Hoje ele aparece por R$ 5.698,00. No Radar, a média foi R$ 5.775,11 e o menor valor observado foi R$ 5.261,00, em 78 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…, olha o que o histórico mostra. Hoje ele aparece por R$ 1.799,00. No Radar, a média foi R$ 1.808,89 e o menor valor observado foi R$ 1.658,00, em 78 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
-PREÇO NA MIRA — Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…
-Hoje: R$ 5.698,00
-Média observada: R$ 5.775,11
-Menor observado: R$ 5.261,00
+PREÇO NA MIRA — Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…
+Hoje: R$ 1.799,00
+Média observada: R$ 1.808,89
+Menor observado: R$ 1.658,00
 Base: 78 dias acompanhados
 
 O preço atual está próximo da média observada.
@@ -390,7 +355,42 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_939755-MLA109096677198_042026-AB.webp. Hook 0-3s: Antes de comprar Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…, olha o que o histórico mostra. Mostre preço atual R$ 5.698,00, média R$ 5.775,11 e menor observado R$ 5.261,00. Narração: Antes de comprar Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…, olha o que o histórico mostra. Hoje ele aparece por R$ 5.698,00. No Radar, a média foi R$ 5.775,11 e o menor valor observado foi R$ 5.261,00, em 78 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_631624-MLA99926713059_112025-AB.webp. Hook 0-3s: Antes de comprar Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…, olha o que o histórico mostra. Mostre preço atual R$ 1.799,00, média R$ 1.808,89 e menor observado R$ 1.658,00. Narração: Antes de comprar Smartphone Motorola Edge 60 Fusion 5g - 256gb 8gb Ram+8gb Ram…, olha o que o histórico mostra. Hoje ele aparece por R$ 1.799,00. No Radar, a média foi R$ 1.808,89 e o menor valor observado foi R$ 1.658,00, em 78 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+
+---
+
+## Dia 6 · Vídeo 1 — Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v
+
+**Ângulo:** Preço na Mira: vale comprar agora?
+**Preço:** R$ 30,97 · média R$ 31,40 · mínimo R$ 30,87
+**Base:** 94 dias acompanhados · 916 observações
+**Destino:** https://miradesconto.github.io/miradesconto/blog/carregador-usb-c-iphone-como-escolher/
+**Imagem:** https://http2.mlstatic.com/D_NQ_NP_853083-MLB108107437166_032026-O-carregador-magnetico-fam-magsafe-usbc-15w-p-iphone-12-a-16.webp
+
+**Hook**
+
+Antes de comprar Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v, olha o que o histórico mostra.
+
+**Roteiro**
+
+Antes de comprar Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v, olha o que o histórico mostra. Hoje ele aparece por R$ 30,97. No Radar, a média foi R$ 31,40 e o menor valor observado foi R$ 30,87, em 94 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
+
+**Legenda**
+
+PREÇO NA MIRA — Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v
+Hoje: R$ 30,97
+Média observada: R$ 31,40
+Menor observado: R$ 30,87
+Base: 94 dias acompanhados
+
+O preço atual está próximo da média observada.
+
+Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/carregador-usb-c-iphone-como-escolher/
+Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
+
+**Prompt Pippit**
+
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v. Imagem: https://http2.mlstatic.com/D_NQ_NP_853083-MLB108107437166_032026-O-carregador-magnetico-fam-magsafe-usbc-15w-p-iphone-12-a-16.webp. Hook 0-3s: Antes de comprar Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v, olha o que o histórico mostra. Mostre preço atual R$ 30,97, média R$ 31,40 e menor observado R$ 30,87. Narração: Antes de comprar Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v, olha o que o histórico mostra. Hoje ele aparece por R$ 30,97. No Radar, a média foi R$ 31,40 e o menor valor observado foi R$ 30,87, em 94 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -398,7 +398,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 19,00 · média R$ 18,91 · mínimo R$ 17,48
-**Base:** 94 dias acompanhados · 916 observações
+**Base:** 94 dias acompanhados · 917 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/acessorios-ps4-ps5-switch-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_890540-MLB92255675680_092025-O-kit-8-grip-protetor-analogico-compativel-ps3-ps4-ps5-xbox.webp
 
@@ -432,8 +432,8 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 ## Dia 7 · Vídeo 1 — Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 305,11 · média R$ 300,65 · mínimo R$ 272,61
-**Base:** 90 dias acompanhados · 761 observações
+**Preço:** R$ 305,11 · média R$ 300,66 · mínimo R$ 272,61
+**Base:** 90 dias acompanhados · 762 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/impressora-termica-caneta-3d-ou-filamento/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_737140-MLB112939930644_072026-AB.webp
 
@@ -443,13 +443,13 @@ Antes de comprar Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém 
 
 **Roteiro**
 
-Antes de comprar Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…, olha o que o histórico mostra. Hoje ele aparece por R$ 305,11. No Radar, a média foi R$ 300,65 e o menor valor observado foi R$ 272,61, em 90 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…, olha o que o histórico mostra. Hoje ele aparece por R$ 305,11. No Radar, a média foi R$ 300,66 e o menor valor observado foi R$ 272,61, em 90 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…
 Hoje: R$ 305,11
-Média observada: R$ 300,65
+Média observada: R$ 300,66
 Menor observado: R$ 272,61
 Base: 90 dias acompanhados
 
@@ -460,15 +460,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_737140-MLB112939930644_072026-AB.webp. Hook 0-3s: Antes de comprar Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…, olha o que o histórico mostra. Mostre preço atual R$ 305,11, média R$ 300,65 e menor observado R$ 272,61. Narração: Antes de comprar Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…, olha o que o histórico mostra. Hoje ele aparece por R$ 305,11. No Radar, a média foi R$ 300,65 e o menor valor observado foi R$ 272,61, em 90 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_737140-MLB112939930644_072026-AB.webp. Hook 0-3s: Antes de comprar Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…, olha o que o histórico mostra. Mostre preço atual R$ 305,11, média R$ 300,66 e menor observado R$ 272,61. Narração: Antes de comprar Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto…, olha o que o histórico mostra. Hoje ele aparece por R$ 305,11. No Radar, a média foi R$ 300,66 e o menor valor observado foi R$ 272,61, em 90 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 7 · Vídeo 2 — Projetor Smart Portátil Full Hd 4k Android 11 Wi-fi Bluetooth Mini…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 219,99 · média R$ 217,50 · mínimo R$ 176,35
-**Base:** 78 dias acompanhados · 60 observações
+**Preço:** R$ 219,99 · média R$ 217,54 · mínimo R$ 176,35
+**Base:** 78 dias acompanhados · 61 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/tv-ou-projetor-para-quarto/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_985823-MLA113683572316_072026-AB.webp
 
@@ -478,13 +478,13 @@ Antes de comprar Projetor Smart Portátil Full Hd 4k Android 11 Wi-fi Bluetooth 
 
 **Roteiro**
 
-Antes de comprar Projetor Smart Portátil Full Hd 4k Android 11 Wi-fi Bluetooth Mini…, olha o que o histórico mostra. Hoje ele aparece por R$ 219,99. No Radar, a média foi R$ 217,50 e o menor valor observado foi R$ 176,35, em 78 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Projetor Smart Portátil Full Hd 4k Android 11 Wi-fi Bluetooth Mini…, olha o que o histórico mostra. Hoje ele aparece por R$ 219,99. No Radar, a média foi R$ 217,54 e o menor valor observado foi R$ 176,35, em 78 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Projetor Smart Portátil Full Hd 4k Android 11 Wi-fi Bluetooth Mini…
 Hoje: R$ 219,99
-Média observada: R$ 217,50
+Média observada: R$ 217,54
 Menor observado: R$ 176,35
 Base: 78 dias acompanhados
 
@@ -495,6 +495,6 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Projetor Smart Portátil Full Hd 4k Android 11 Wi-fi Bluetooth Mini…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_985823-MLA113683572316_072026-AB.webp. Hook 0-3s: Antes de comprar Projetor Smart Portátil Full Hd 4k Android 11 Wi-fi Bluetooth Mini…, olha o que o histórico mostra. Mostre preço atual R$ 219,99, média R$ 217,50 e menor observado R$ 176,35. Narração: Antes de comprar Projetor Smart Portátil Full Hd 4k Android 11 Wi-fi Bluetooth Mini…, olha o que o histórico mostra. Hoje ele aparece por R$ 219,99. No Radar, a média foi R$ 217,50 e o menor valor observado foi R$ 176,35, em 78 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Projetor Smart Portátil Full Hd 4k Android 11 Wi-fi Bluetooth Mini…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_985823-MLA113683572316_072026-AB.webp. Hook 0-3s: Antes de comprar Projetor Smart Portátil Full Hd 4k Android 11 Wi-fi Bluetooth Mini…, olha o que o histórico mostra. Mostre preço atual R$ 219,99, média R$ 217,54 e menor observado R$ 176,35. Narração: Antes de comprar Projetor Smart Portátil Full Hd 4k Android 11 Wi-fi Bluetooth Mini…, olha o que o histórico mostra. Hoje ele aparece por R$ 219,99. No Radar, a média foi R$ 217,54 e o menor valor observado foi R$ 176,35, em 78 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---

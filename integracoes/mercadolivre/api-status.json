@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:43:27+00:00",
+  "generatedAt": "2026-12-23T07:50:45+00:00",
   "source": "api.mercadolibre.com",
   "capabilities": {
     "items": {
@@ -11,15 +11,16 @@
       "cached": true
     },
     "trends": {
-      "status": "cache",
-      "checkedAt": "2026-12-22T21:25:06+00:00"
+      "ok": 1,
+      "failed": 0,
+      "status": "ok"
     }
   },
   "pricesConfirmed": 0,
   "itemsChecked": 0,
   "candidates": [],
   "status": "atenção",
-  "trendsFound": 4,
+  "trendsFound": 5,
   "catalogTrendMatches": 1,
-  "calls": 0
+  "calls": 2
 }
