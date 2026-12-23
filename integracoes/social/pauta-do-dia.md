@@ -1,6 +1,6 @@
 # Fila de conteúdo — MiraDesconto → Pippit
 
-**Radar:** 2026-12-23T20:55:31+00:00
+**Radar:** 2026-12-23T20:56:43+00:00
 **Fila:** 14 vídeos · 2 por dia · 7 dias
 
 Prioridade: Radar real, histórico observado, variedade de categorias e artigo de destino. Não usa referência da loja como histórico.
@@ -12,8 +12,8 @@ Revise a fila de vídeos do MiraDesconto. Aponte apenas afirmações sem evidên
 ## Dia 1 · Vídeo 1 — Monitor Gamer Acer Nitro Kg243y P1bip 23,8 | Full Hd 144hz 1ms Vrb…
 
 **Ângulo:** Menor preço observado: vale aproveitar?
-**Preço:** R$ 585,00 · média R$ 645,19 · mínimo R$ 585,00
-**Base:** 79 dias acompanhados · 27 observações
+**Preço:** R$ 585,00 · média R$ 643,04 · mínimo R$ 585,00
+**Base:** 79 dias acompanhados · 28 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/monitor-para-setup-como-comparar/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_777139-MLA99536116310_122025-AB.webp
 
@@ -23,13 +23,13 @@ Monitor Gamer Acer Nitro Kg243y P1bip 23,8 | Full Hd 144hz 1ms Vrb… está no m
 
 **Roteiro**
 
-Monitor Gamer Acer Nitro Kg243y P1bip 23,8 | Full Hd 144hz 1ms Vrb… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 585,00. No Radar, a média foi R$ 645,19 e o menor valor observado foi R$ 585,00, em 79 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
+Monitor Gamer Acer Nitro Kg243y P1bip 23,8 | Full Hd 144hz 1ms Vrb… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 585,00. No Radar, a média foi R$ 643,04 e o menor valor observado foi R$ 585,00, em 79 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Monitor Gamer Acer Nitro Kg243y P1bip 23,8 | Full Hd 144hz 1ms Vrb…
 Hoje: R$ 585,00
-Média observada: R$ 645,19
+Média observada: R$ 643,04
 Menor observado: R$ 585,00
 Base: 79 dias acompanhados
 
@@ -40,7 +40,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Monitor Gamer Acer Nitro Kg243y P1bip 23,8 | Full Hd 144hz 1ms Vrb…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_777139-MLA99536116310_122025-AB.webp. Hook 0-3s: Monitor Gamer Acer Nitro Kg243y P1bip 23,8 | Full Hd 144hz 1ms Vrb… está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 585,00, média R$ 645,19 e menor observado R$ 585,00. Narração: Monitor Gamer Acer Nitro Kg243y P1bip 23,8 | Full Hd 144hz 1ms Vrb… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 585,00. No Radar, a média foi R$ 645,19 e o menor valor observado foi R$ 585,00, em 79 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Monitor Gamer Acer Nitro Kg243y P1bip 23,8 | Full Hd 144hz 1ms Vrb…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_777139-MLA99536116310_122025-AB.webp. Hook 0-3s: Monitor Gamer Acer Nitro Kg243y P1bip 23,8 | Full Hd 144hz 1ms Vrb… está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 585,00, média R$ 643,04 e menor observado R$ 585,00. Narração: Monitor Gamer Acer Nitro Kg243y P1bip 23,8 | Full Hd 144hz 1ms Vrb… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 585,00. No Radar, a média foi R$ 643,04 e o menor valor observado foi R$ 585,00, em 79 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -48,7 +48,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 29,99 · média R$ 32,94 · mínimo R$ 24,43
-**Base:** 94 dias acompanhados · 896 observações
+**Base:** 94 dias acompanhados · 897 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/smart-tag-android-rastreador-vale-a-pena/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_688002-MLA115581994404_092026-AB.webp
 
@@ -83,7 +83,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 21,90 · média R$ 25,07 · mínimo R$ 20,99
-**Base:** 94 dias acompanhados · 892 observações
+**Base:** 94 dias acompanhados · 893 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/kit-para-gravar-videos-com-celular/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_736960-MLA108725614078_032026-AB.webp
 
@@ -93,7 +93,7 @@ Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 12.7
 
 **Roteiro**
 
-Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 12.7% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 21,90. No Radar, a média foi R$ 25,07 e o menor valor observado foi R$ 20,99, em 94 dias acompanhados. O preço atual está 12,7% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 12.7% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 21,90. No Radar, a média foi R$ 25,07 e o menor valor observado foi R$ 20,99, em 94 dias acompanhados. O preço atual está 12,6% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
@@ -103,22 +103,22 @@ Média observada: R$ 25,07
 Menor observado: R$ 20,99
 Base: 94 dias acompanhados
 
-O preço atual está 12,7% abaixo da média observada.
+O preço atual está 12,6% abaixo da média observada.
 
 Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/kit-para-gravar-videos-com-celular/
 Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Apresentador Controle Passador Slide Caneta Laser Profissional Sem…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_736960-MLA108725614078_032026-AB.webp. Hook 0-3s: Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 12.7% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 21,90, média R$ 25,07 e menor observado R$ 20,99. Narração: Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 12.7% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 21,90. No Radar, a média foi R$ 25,07 e o menor valor observado foi R$ 20,99, em 94 dias acompanhados. O preço atual está 12,7% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Apresentador Controle Passador Slide Caneta Laser Profissional Sem…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_736960-MLA108725614078_032026-AB.webp. Hook 0-3s: Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 12.7% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 21,90, média R$ 25,07 e menor observado R$ 20,99. Narração: Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 12.7% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 21,90. No Radar, a média foi R$ 25,07 e o menor valor observado foi R$ 20,99, em 94 dias acompanhados. O preço atual está 12,6% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 2 · Vídeo 2 — Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 487,99 · média R$ 501,13 · mínimo R$ 447,06
-**Base:** 61 dias acompanhados · 350 observações
+**Preço:** R$ 487,99 · média R$ 501,09 · mínimo R$ 447,06
+**Base:** 61 dias acompanhados · 351 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/jbl-tune-780nc-vale-a-pena/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_856745-MLB116518663672_092026-V.webp
 
@@ -128,13 +128,13 @@ Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.6% a
 
 **Roteiro**
 
-Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.6% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 487,99. No Radar, a média foi R$ 501,13 e o menor valor observado foi R$ 447,06, em 61 dias acompanhados. O preço atual está 2,6% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.6% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 487,99. No Radar, a média foi R$ 501,09 e o menor valor observado foi R$ 447,06, em 61 dias acompanhados. O preço atual está 2,6% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto
 Hoje: R$ 487,99
-Média observada: R$ 501,13
+Média observada: R$ 501,09
 Menor observado: R$ 447,06
 Base: 61 dias acompanhados
 
@@ -145,7 +145,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_856745-MLB116518663672_092026-V.webp. Hook 0-3s: Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.6% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 487,99, média R$ 501,13 e menor observado R$ 447,06. Narração: Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.6% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 487,99. No Radar, a média foi R$ 501,13 e o menor valor observado foi R$ 447,06, em 61 dias acompanhados. O preço atual está 2,6% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_856745-MLB116518663672_092026-V.webp. Hook 0-3s: Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.6% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 487,99, média R$ 501,09 e menor observado R$ 447,06. Narração: Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.6% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 487,99. No Radar, a média foi R$ 501,09 e o menor valor observado foi R$ 447,06, em 61 dias acompanhados. O preço atual está 2,6% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -153,7 +153,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 61,00 · média R$ 63,60 · mínimo R$ 58,37
-**Base:** 94 dias acompanhados · 920 observações
+**Base:** 94 dias acompanhados · 921 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_888868-MLB117019480199_092026-AB.webp
 
@@ -188,7 +188,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 19,29 · média R$ 19,59 · mínimo R$ 18,81
-**Base:** 94 dias acompanhados · 920 observações
+**Base:** 94 dias acompanhados · 921 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/acessorios-ps4-ps5-switch-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_641341-MLB109378980820_042026-O-kit-4-botao-capa-analogico-protetora-compativel-controle-ps5.webp
 
@@ -222,8 +222,8 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 ## Dia 4 · Vídeo 1 — Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza
 
 **Ângulo:** Menor preço observado: vale aproveitar?
-**Preço:** R$ 55,27 · média R$ 55,98 · mínimo R$ 55,27
-**Base:** 79 dias acompanhados · 65 observações
+**Preço:** R$ 55,27 · média R$ 55,97 · mínimo R$ 55,27
+**Base:** 79 dias acompanhados · 66 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/tv-ou-projetor-para-quarto/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_620798-MLA110430082397_042026-AB.webp
 
@@ -233,13 +233,13 @@ Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor
 
 **Roteiro**
 
-Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 55,27. No Radar, a média foi R$ 55,98 e o menor valor observado foi R$ 55,27, em 79 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
+Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 55,27. No Radar, a média foi R$ 55,97 e o menor valor observado foi R$ 55,27, em 79 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza
 Hoje: R$ 55,27
-Média observada: R$ 55,98
+Média observada: R$ 55,97
 Menor observado: R$ 55,27
 Base: 79 dias acompanhados
 
@@ -250,7 +250,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_620798-MLA110430082397_042026-AB.webp. Hook 0-3s: Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 55,27, média R$ 55,98 e menor observado R$ 55,27. Narração: Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 55,27. No Radar, a média foi R$ 55,98 e o menor valor observado foi R$ 55,27, em 79 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_620798-MLA110430082397_042026-AB.webp. Hook 0-3s: Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 55,27, média R$ 55,97 e menor observado R$ 55,27. Narração: Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 55,27. No Radar, a média foi R$ 55,97 e o menor valor observado foi R$ 55,27, em 79 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -258,7 +258,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Menor preço observado: vale aproveitar?
 **Preço:** R$ 109,20 · média R$ 109,22 · mínimo R$ 109,20
-**Base:** 79 dias acompanhados · 64 observações
+**Base:** 79 dias acompanhados · 65 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/impressora-termica-caneta-3d-ou-filamento/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_930178-MLA100476263505_122025-AB.webp
 
@@ -327,8 +327,8 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 ## Dia 5 · Vídeo 2 — Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 30,97 · média R$ 31,40 · mínimo R$ 30,87
-**Base:** 94 dias acompanhados · 919 observações
+**Preço:** R$ 30,97 · média R$ 31,39 · mínimo R$ 30,87
+**Base:** 94 dias acompanhados · 920 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/carregador-usb-c-iphone-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_853083-MLB108107437166_032026-O-carregador-magnetico-fam-magsafe-usbc-15w-p-iphone-12-a-16.webp
 
@@ -338,13 +338,13 @@ Antes de comprar Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 1
 
 **Roteiro**
 
-Antes de comprar Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v, olha o que o histórico mostra. Hoje ele aparece por R$ 30,97. No Radar, a média foi R$ 31,40 e o menor valor observado foi R$ 30,87, em 94 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v, olha o que o histórico mostra. Hoje ele aparece por R$ 30,97. No Radar, a média foi R$ 31,39 e o menor valor observado foi R$ 30,87, em 94 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v
 Hoje: R$ 30,97
-Média observada: R$ 31,40
+Média observada: R$ 31,39
 Menor observado: R$ 30,87
 Base: 94 dias acompanhados
 
@@ -355,7 +355,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v. Imagem: https://http2.mlstatic.com/D_NQ_NP_853083-MLB108107437166_032026-O-carregador-magnetico-fam-magsafe-usbc-15w-p-iphone-12-a-16.webp. Hook 0-3s: Antes de comprar Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v, olha o que o histórico mostra. Mostre preço atual R$ 30,97, média R$ 31,40 e menor observado R$ 30,87. Narração: Antes de comprar Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v, olha o que o histórico mostra. Hoje ele aparece por R$ 30,97. No Radar, a média foi R$ 31,40 e o menor valor observado foi R$ 30,87, em 94 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v. Imagem: https://http2.mlstatic.com/D_NQ_NP_853083-MLB108107437166_032026-O-carregador-magnetico-fam-magsafe-usbc-15w-p-iphone-12-a-16.webp. Hook 0-3s: Antes de comprar Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v, olha o que o histórico mostra. Mostre preço atual R$ 30,97, média R$ 31,39 e menor observado R$ 30,87. Narração: Antes de comprar Carregador Magnético Fam Magsafe Usb-c 15w P/ iPhone 12 A 16 127/220v, olha o que o histórico mostra. Hoje ele aparece por R$ 30,97. No Radar, a média foi R$ 31,39 e o menor valor observado foi R$ 30,87, em 94 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -363,7 +363,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 51,24 · média R$ 50,87 · mínimo R$ 49,35
-**Base:** 94 dias acompanhados · 914 observações
+**Base:** 94 dias acompanhados · 915 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/carregador-usb-c-iphone-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_880374-MLB113794413087_062026-AB.webp
 
@@ -398,7 +398,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 19,00 · média R$ 18,91 · mínimo R$ 17,48
-**Base:** 94 dias acompanhados · 920 observações
+**Base:** 94 dias acompanhados · 921 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/acessorios-ps4-ps5-switch-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_890540-MLB92255675680_092025-O-kit-8-grip-protetor-analogico-compativel-ps3-ps4-ps5-xbox.webp
 
@@ -433,7 +433,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 305,11 · média R$ 300,68 · mínimo R$ 272,61
-**Base:** 91 dias acompanhados · 765 observações
+**Base:** 91 dias acompanhados · 766 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/impressora-termica-caneta-3d-ou-filamento/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_737140-MLB112939930644_072026-AB.webp
 
@@ -467,8 +467,8 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 ## Dia 7 · Vídeo 2 — Projetor Smart Portátil Full Hd 4k Android 11 Wi-fi Bluetooth Mini…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 219,99 · média R$ 217,66 · mínimo R$ 176,35
-**Base:** 79 dias acompanhados · 64 observações
+**Preço:** R$ 219,99 · média R$ 217,69 · mínimo R$ 176,35
+**Base:** 79 dias acompanhados · 65 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/tv-ou-projetor-para-quarto/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_985823-MLA113683572316_072026-AB.webp
 
@@ -478,13 +478,13 @@ Antes de comprar Projetor Smart Portátil Full Hd 4k Android 11 Wi-fi Bluetooth 
 
 **Roteiro**
 
-Antes de comprar Projetor Smart Portátil Full Hd 4k Android 11 Wi-fi Bluetooth Mini…, olha o que o histórico mostra. Hoje ele aparece por R$ 219,99. No Radar, a média foi R$ 217,66 e o menor valor observado foi R$ 176,35, em 79 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Projetor Smart Portátil Full Hd 4k Android 11 Wi-fi Bluetooth Mini…, olha o que o histórico mostra. Hoje ele aparece por R$ 219,99. No Radar, a média foi R$ 217,69 e o menor valor observado foi R$ 176,35, em 79 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Projetor Smart Portátil Full Hd 4k Android 11 Wi-fi Bluetooth Mini…
 Hoje: R$ 219,99
-Média observada: R$ 217,66
+Média observada: R$ 217,69
 Menor observado: R$ 176,35
 Base: 79 dias acompanhados
 
@@ -495,6 +495,6 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Projetor Smart Portátil Full Hd 4k Android 11 Wi-fi Bluetooth Mini…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_985823-MLA113683572316_072026-AB.webp. Hook 0-3s: Antes de comprar Projetor Smart Portátil Full Hd 4k Android 11 Wi-fi Bluetooth Mini…, olha o que o histórico mostra. Mostre preço atual R$ 219,99, média R$ 217,66 e menor observado R$ 176,35. Narração: Antes de comprar Projetor Smart Portátil Full Hd 4k Android 11 Wi-fi Bluetooth Mini…, olha o que o histórico mostra. Hoje ele aparece por R$ 219,99. No Radar, a média foi R$ 217,66 e o menor valor observado foi R$ 176,35, em 79 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Projetor Smart Portátil Full Hd 4k Android 11 Wi-fi Bluetooth Mini…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_985823-MLA113683572316_072026-AB.webp. Hook 0-3s: Antes de comprar Projetor Smart Portátil Full Hd 4k Android 11 Wi-fi Bluetooth Mini…, olha o que o histórico mostra. Mostre preço atual R$ 219,99, média R$ 217,69 e menor observado R$ 176,35. Narração: Antes de comprar Projetor Smart Portátil Full Hd 4k Android 11 Wi-fi Bluetooth Mini…, olha o que o histórico mostra. Hoje ele aparece por R$ 219,99. No Radar, a média foi R$ 217,69 e o menor valor observado foi R$ 176,35, em 79 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
