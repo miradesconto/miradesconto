@@ -233,6 +233,18 @@
         "priceCheckedText": "23/12/2026 às 11h15"
       },
       {
+        "id": "shopee-58221873600",
+        "itemId": "58221873600",
+        "shortName": "Mouse Gamer sem Fio Attack Shark X11 com Base de Carregamento",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/9pgtAbmB7x",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258f-muxgu63quqkk86",
+        "price": 166.66,
+        "priceText": "R$ 166,66",
+        "priceCheckedAt": "2026-12-23T17:58:53.620496+00:00",
+        "priceCheckedText": "23/12/2026 às 14h58"
+      },
+      {
         "id": "shopee-22394833120",
         "itemId": "22394833120",
         "shortName": "Microfone Gamer Fifine SuperFrame Edition SFM1 RGB USB Black Com Braço",
@@ -289,18 +301,6 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8262s-mj8qh8f4zc3m6e",
         "price": 186.82,
         "priceText": "R$ 186,82",
-        "priceCheckedAt": "2026-12-23T14:15:02+00:00",
-        "priceCheckedText": "23/12/2026 às 11h15"
-      },
-      {
-        "id": "shopee-18499319393",
-        "itemId": "18499319393",
-        "shortName": "Headset Gamer Mancer Aura, RGB, Drivers 50mm, Preto, MCR-AUR-RGB01",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/A009Y5WagA",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rd6e-lw7jqzkbnarka2",
-        "price": 150.9,
-        "priceText": "R$ 150,90",
         "priceCheckedAt": "2026-12-23T14:15:02+00:00",
         "priceCheckedText": "23/12/2026 às 11h15"
       }
@@ -1038,9 +1038,33 @@
         "priceText": "a partir de R$ 16,69",
         "priceCheckedAt": "2026-12-23T14:15:02+00:00",
         "priceCheckedText": "23/12/2026 às 11h15"
+      },
+      {
+        "id": "shopee-58255722455",
+        "itemId": "58255722455",
+        "shortName": "Comedouro para Gato Cachorro Alumínio Pesado Não Arrasta Vasilha para",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/BWNepaVs3",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-msua5fnidq8537",
+        "price": 24.85,
+        "priceText": "a partir de R$ 24,85",
+        "priceCheckedAt": "2026-12-23T17:58:42.751964+00:00",
+        "priceCheckedText": "23/12/2026 às 14h58"
+      },
+      {
+        "id": "shopee-11017128736",
+        "itemId": "11017128736",
+        "shortName": "Kit 12 Brinquedo Mordedor Para Pet Cachorro Preço De Atacado",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/7pvomvgaoy",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lz958akzg9lha4",
+        "price": 39.9,
+        "priceText": "R$ 39,90",
+        "priceCheckedAt": "2026-12-23T17:58:50.599392+00:00",
+        "priceCheckedText": "23/12/2026 às 14h58"
       }
     ],
-    "count": 8,
+    "count": 10,
     "thin": false
   },
   "viagem": {
@@ -1211,9 +1235,45 @@
         "priceText": "a partir de R$ 20,99",
         "priceCheckedAt": "2026-12-23T14:15:02+00:00",
         "priceCheckedText": "23/12/2026 às 11h15"
+      },
+      {
+        "id": "shopee-23098922154",
+        "itemId": "23098922154",
+        "shortName": "Bolsa Necessaire Organizador Cosmético Maquiagem Feminino Portátil",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/AAJjZDBdw8",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mevw6bfw5r0h9f",
+        "price": 11.99,
+        "priceText": "a partir de R$ 11,99",
+        "priceCheckedAt": "2026-12-23T17:58:44.675226+00:00",
+        "priceCheckedText": "23/12/2026 às 14h58"
+      },
+      {
+        "id": "shopee-23491600200",
+        "itemId": "23491600200",
+        "shortName": "Necessaire Masculina Estojo De Viagem WL-7030",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/50bdPjLhCc",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7qukw-lide6usr9f79e4",
+        "price": 20.99,
+        "priceText": "a partir de R$ 20,99",
+        "priceCheckedAt": "2026-12-23T17:58:56.891267+00:00",
+        "priceCheckedText": "23/12/2026 às 14h58"
+      },
+      {
+        "id": "shopee-51713457902",
+        "itemId": "51713457902",
+        "shortName": "MODUS Garrafa Térmica 950ml Aço Inoxidável 304 Portátil Antivazamento",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/1LiL2zE4It",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mv1lvj0e603l4d",
+        "price": 69.99,
+        "priceText": "a partir de R$ 69,99",
+        "priceCheckedAt": "2026-12-23T17:58:51.613128+00:00",
+        "priceCheckedText": "23/12/2026 às 14h58"
       }
     ],
-    "count": 13,
+    "count": 16,
     "thin": false
   },
   "volta-as-aulas": {
@@ -1274,9 +1334,21 @@
         "priceText": "R$ 24,99",
         "priceCheckedAt": "2026-12-23T14:15:02+00:00",
         "priceCheckedText": "23/12/2026 às 11h15"
+      },
+      {
+        "id": "shopee-50072024252",
+        "itemId": "50072024252",
+        "shortName": "Caderno de Disco Inteligente Universitário A4 Divisórias 80 Folhas",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/4LLwcUT2Nt",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259m-mvt3g2r1cm4jd9",
+        "price": 28.97,
+        "priceText": "a partir de R$ 28,97",
+        "priceCheckedAt": "2026-12-23T17:58:44.067155+00:00",
+        "priceCheckedText": "23/12/2026 às 14h58"
       }
     ],
-    "count": 4,
+    "count": 5,
     "thin": false
   },
   "bolsas-e-acessorios": {
@@ -1386,9 +1458,33 @@
         "priceText": "R$ 69,99",
         "priceCheckedAt": "2026-12-23T14:15:02+00:00",
         "priceCheckedText": "23/12/2026 às 11h15"
+      },
+      {
+        "id": "shopee-58200903754",
+        "itemId": "58200903754",
+        "shortName": "Bolsa Feminina Média Pavão de Ouro saco alça Transversal Grande",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/5Av3c14HMu",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mlzg30dj9tdyc9",
+        "price": 135.69,
+        "priceText": "a partir de R$ 135,69",
+        "priceCheckedAt": "2026-12-23T17:58:39.519656+00:00",
+        "priceCheckedText": "23/12/2026 às 14h58"
+      },
+      {
+        "id": "shopee-27010071553",
+        "itemId": "27010071553",
+        "shortName": "Headwear Flor Havaiana Grampos De Cabelo Lado Franja Clipe Acessórios",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/3LTPQeFeuL",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdx1-lzpv800w9nnq05",
+        "price": 3.17,
+        "priceText": "a partir de R$ 3,17",
+        "priceCheckedAt": "2026-12-23T17:58:40.835216+00:00",
+        "priceCheckedText": "23/12/2026 às 14h58"
       }
     ],
-    "count": 8,
+    "count": 10,
     "thin": false
   },
   "carro": {
@@ -2224,6 +2320,18 @@
         "priceCheckedText": "23/12/2026 às 11h15"
       },
       {
+        "id": "shopee-23998931607",
+        "itemId": "23998931607",
+        "shortName": "SSD NVME M.2 Kingston 4TB/ 2TB/ 1TB e 500GB NVMe PCIe 4.0 - SNV3S",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/7VIvMTnCKx",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mn3rxvtcvw1w90",
+        "price": 799.0,
+        "priceText": "a partir de R$ 799,00",
+        "priceCheckedAt": "2026-12-23T17:58:36.301293+00:00",
+        "priceCheckedText": "23/12/2026 às 14h58"
+      },
+      {
         "id": "shopee-58213922919",
         "itemId": "58213922919",
         "shortName": "PC Gamer Forge, AMD Ryzen 5 5500F, RX 580 8GB, 16GB DDR4, SSD 480GB",
@@ -2412,18 +2520,6 @@
         "detailUrl": "/oferta/mlb4849013383/",
         "price": 305.11,
         "priceText": "R$ 305,11",
-        "priceCheckedAt": "2026-12-23T15:44:45+00:00",
-        "priceCheckedText": "23/12/2026 às 12h44"
-      },
-      {
-        "id": "MLB5885831406",
-        "shortName": "Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/2ZscFu8",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_727317-MLA101294168698_122025-T.webp",
-        "detailUrl": "/oferta/mlb5885831406/",
-        "price": 9499.0,
-        "priceText": "R$ 9.499,00",
         "priceCheckedAt": "2026-12-23T15:44:45+00:00",
         "priceCheckedText": "23/12/2026 às 12h44"
       }
