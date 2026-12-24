@@ -233,6 +233,18 @@
         "priceCheckedText": "24/12/2026 às 11h19"
       },
       {
+        "id": "shopee-58221873600",
+        "itemId": "58221873600",
+        "shortName": "Mouse Gamer sem Fio Attack Shark X11 com Base de Carregamento",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/AKdBLryNb7",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258f-muxgu63quqkk86",
+        "price": 166.66,
+        "priceText": "R$ 166,66",
+        "priceCheckedAt": "2026-12-24T17:50:54.868796+00:00",
+        "priceCheckedText": "24/12/2026 às 14h50"
+      },
+      {
         "id": "shopee-22394833120",
         "itemId": "22394833120",
         "shortName": "Microfone Gamer Fifine SuperFrame Edition SFM1 RGB USB Black Com Braço",
@@ -289,18 +301,6 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rd6e-lw7jqzkbnarka2",
         "price": 150.9,
         "priceText": "R$ 150,90",
-        "priceCheckedAt": "2026-12-24T14:19:45+00:00",
-        "priceCheckedText": "24/12/2026 às 11h19"
-      },
-      {
-        "id": "shopee-19898296646",
-        "itemId": "19898296646",
-        "shortName": "Headset Fone Gamer de ouvido com microfone Para PC Ps4 XBOX Computador",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/7VItV6YTdq",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824jb-me7kamrwowsg4a",
-        "price": 39.88,
-        "priceText": "R$ 39,88",
         "priceCheckedAt": "2026-12-24T14:19:45+00:00",
         "priceCheckedText": "24/12/2026 às 11h19"
       }
@@ -1247,9 +1247,33 @@
         "priceText": "a partir de R$ 20,99",
         "priceCheckedAt": "2026-12-24T14:19:45+00:00",
         "priceCheckedText": "24/12/2026 às 11h19"
+      },
+      {
+        "id": "shopee-22192994644",
+        "itemId": "22192994644",
+        "shortName": "Necessaire para viagem organizadora bolsa executivo unissex",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/BWPFC5wwS",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rd4k-lusftem24ygkf6",
+        "price": 29.79,
+        "priceText": "R$ 29,79",
+        "priceCheckedAt": "2026-12-24T17:51:01.044068+00:00",
+        "priceCheckedText": "24/12/2026 às 14h51"
+      },
+      {
+        "id": "shopee-53006855987",
+        "itemId": "53006855987",
+        "shortName": "Tampa De Salto Garrafa Térmica Copo De Água Vedação Acessórios",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/6fjsz7UPRq",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8260l-mlhil0jbdm2tb5",
+        "price": 16.99,
+        "priceText": "R$ 16,99",
+        "priceCheckedAt": "2026-12-24T17:50:43.607536+00:00",
+        "priceCheckedText": "24/12/2026 às 14h50"
       }
     ],
-    "count": 15,
+    "count": 17,
     "thin": false
   },
   "volta-as-aulas": {
@@ -1310,9 +1334,21 @@
         "priceText": "R$ 24,99",
         "priceCheckedAt": "2026-12-24T14:19:45+00:00",
         "priceCheckedText": "24/12/2026 às 11h19"
+      },
+      {
+        "id": "shopee-22293053301",
+        "itemId": "22293053301",
+        "shortName": "24/36/48/60/80 Cores Caneta Marcadora Com Ponta Dupla/Pintura De",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/1LiMdKNm1b",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rd5t-lvj7xgweeojgc0",
+        "price": 10.0,
+        "priceText": "a partir de R$ 10,00",
+        "priceCheckedAt": "2026-12-24T17:50:52.451135+00:00",
+        "priceCheckedText": "24/12/2026 às 14h50"
       }
     ],
-    "count": 4,
+    "count": 5,
     "thin": false
   },
   "bolsas-e-acessorios": {
@@ -2212,6 +2248,18 @@
         "priceCheckedText": "24/12/2026 às 11h19"
       },
       {
+        "id": "shopee-58221711486",
+        "itemId": "58221711486",
+        "shortName": "Placa de Vídeo Zotac RTX 5060 Twin Edge OC 8GB GDDR7 DLSS 4",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/907nlOlqdM",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258j-muv608n1tqfed2",
+        "price": 4352.93,
+        "priceText": "R$ 4.352,93",
+        "priceCheckedAt": "2026-12-24T17:50:36.524050+00:00",
+        "priceCheckedText": "24/12/2026 às 14h50"
+      },
+      {
         "id": "shopee-40084160591",
         "itemId": "40084160591",
         "shortName": "Monitor Gamer LG UltraGear 27\" FHD 144Hz IPS - 27G411B-B",
@@ -2460,18 +2508,6 @@
         "detailUrl": "/oferta/mlb5649300420/",
         "price": 139.9,
         "priceText": "R$ 139,90",
-        "priceCheckedAt": "2026-12-24T15:09:17+00:00",
-        "priceCheckedText": "24/12/2026 às 12h09"
-      },
-      {
-        "id": "MLB4849013383",
-        "shortName": "Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/33RTYB9",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_737140-MLB112939930644_072026-AB.webp",
-        "detailUrl": "/oferta/mlb4849013383/",
-        "price": 305.11,
-        "priceText": "R$ 305,11",
         "priceCheckedAt": "2026-12-24T15:09:17+00:00",
         "priceCheckedText": "24/12/2026 às 12h09"
       }
