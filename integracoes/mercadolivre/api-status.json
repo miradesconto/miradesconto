@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:56:42+00:00",
+  "generatedAt": "2026-12-24T01:23:31+00:00",
   "source": "api.mercadolibre.com",
   "capabilities": {
     "items": {
@@ -11,15 +11,17 @@
       "cached": true
     },
     "trends": {
-      "status": "cache",
-      "checkedAt": "2026-12-23T15:44:41+00:00"
+      "ok": 0,
+      "failed": 1,
+      "status": "requer intervenção",
+      "reason": "oauth_renewal_required"
     }
   },
   "pricesConfirmed": 0,
   "itemsChecked": 0,
   "candidates": [],
-  "status": "atenção",
-  "trendsFound": 5,
-  "catalogTrendMatches": 1,
-  "calls": 0
+  "status": "requer intervenção",
+  "trendsFound": 0,
+  "catalogTrendMatches": 0,
+  "calls": 1
 }

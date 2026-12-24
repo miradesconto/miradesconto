@@ -1,39 +1,9 @@
 {
-  "generatedAt": "2026-12-23T20:56:42+00:00",
+  "generatedAt": "2026-12-24T01:23:31+00:00",
   "trendsCheckedAt": "2026-12-23T15:44:41+00:00",
-  "trends": [
-    {
-      "keyword": "microfone",
-      "categoryId": null,
-      "group": "crescimento"
-    },
-    {
-      "keyword": "consola playstation 5 sony slim standard 1tb bueno",
-      "categoryId": null,
-      "group": "mais_buscadas"
-    },
-    {
-      "keyword": "iphone 15 pro max",
-      "categoryId": null,
-      "group": "mais_buscadas"
-    },
-    {
-      "keyword": "notebook",
-      "categoryId": null,
-      "group": "mais_buscadas"
-    },
-    {
-      "keyword": "iphone 17 pro max",
-      "categoryId": null,
-      "group": "populares"
-    }
-  ],
+  "trends": [],
   "highlights": [],
   "items": {},
-  "matches": {
-    "MLB5988661118": [
-      "iphone 17 pro max"
-    ]
-  },
-  "cursor": 129
+  "matches": {},
+  "cursor": 169
 }
