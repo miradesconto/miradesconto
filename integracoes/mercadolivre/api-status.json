@@ -1,16 +1,8 @@
 {
-  "generatedAt": "2026-12-24T20:44:15+00:00",
+  "generatedAt": "2026-12-25T00:55:37+00:00",
   "source": "api.mercadolibre.com",
   "capabilities": {
     "items": {
-      "status": "bloqueado",
-      "http": 403,
-      "reason": "permission_or_policy_restriction",
-      "lastAttemptAt": "2026-12-23T20:55:30+00:00",
-      "nextRetryAt": "2026-12-24T20:55:30+00:00",
-      "cached": true
-    },
-    "trends": {
       "ok": 0,
       "failed": 1,
       "status": "requer intervenção",
