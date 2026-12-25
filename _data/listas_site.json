@@ -1050,9 +1050,33 @@
         "priceText": "a partir de R$ 24,85",
         "priceCheckedAt": "2026-12-25T06:52:58+00:00",
         "priceCheckedText": "25/12/2026 às 03h52"
+      },
+      {
+        "id": "shopee-58259237106",
+        "itemId": "58259237106",
+        "shortName": "Comedouro e Bebedouro Pet Inox Premium Antiderrapante Vários Tamanhos",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/7AgBB08qTI",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l5-mnacw2j4eby81d",
+        "price": 9.73,
+        "priceText": "R$ 9,73",
+        "priceCheckedAt": "2026-12-25T17:51:46.897578+00:00",
+        "priceCheckedText": "25/12/2026 às 14h51"
+      },
+      {
+        "id": "shopee-18099397513",
+        "itemId": "18099397513",
+        "shortName": "Kit 4 pelucias para cachorro pequeno mordedor macio pet brinquedo",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/1W1oQazDRm",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lb-mwu3s4bbt72b78",
+        "price": 35.99,
+        "priceText": "R$ 35,99",
+        "priceCheckedAt": "2026-12-25T17:51:54.599993+00:00",
+        "priceCheckedText": "25/12/2026 às 14h51"
       }
     ],
-    "count": 9,
+    "count": 11,
     "thin": false
   },
   "viagem": {
@@ -1223,9 +1247,45 @@
         "priceText": "a partir de R$ 19,99",
         "priceCheckedAt": "2026-12-25T06:52:58+00:00",
         "priceCheckedText": "25/12/2026 às 03h52"
+      },
+      {
+        "id": "shopee-22999813867",
+        "itemId": "22999813867",
+        "shortName": "Kit 3 Necessaire Transparente Portátil Q3 | Bolsa de Viagem para",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/8poPA3pe6e",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825ad-mq95s6dwv5709c",
+        "price": 23.99,
+        "priceText": "a partir de R$ 23,99",
+        "priceCheckedAt": "2026-12-25T17:51:44.187400+00:00",
+        "priceCheckedText": "25/12/2026 às 14h51"
+      },
+      {
+        "id": "shopee-58219531152",
+        "itemId": "58219531152",
+        "shortName": "Garrafa térmica inox 350ml / 600ml / 800ml / 1000ml, bico duplo com",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/5VXxBxEmpI",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825bb-mtsgudhcim0w27",
+        "price": 29.9,
+        "priceText": "a partir de R$ 29,90",
+        "priceCheckedAt": "2026-12-25T17:52:01.177676+00:00",
+        "priceCheckedText": "25/12/2026 às 14h52"
+      },
+      {
+        "id": "shopee-19898260451",
+        "itemId": "19898260451",
+        "shortName": "Garrafa Térmica De Viagem Inox 1200ml Com Isolamento A Vácuo",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/4VfQ06NsUy",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ln-mw8wgp7yx4oz3a",
+        "price": 43.99,
+        "priceText": "R$ 43,99",
+        "priceCheckedAt": "2026-12-25T17:51:48.203625+00:00",
+        "priceCheckedText": "25/12/2026 às 14h51"
       }
     ],
-    "count": 13,
+    "count": 16,
     "thin": false
   },
   "volta-as-aulas": {
@@ -1286,9 +1346,21 @@
         "priceText": "R$ 24,99",
         "priceCheckedAt": "2026-12-25T06:52:58+00:00",
         "priceCheckedText": "25/12/2026 às 03h52"
+      },
+      {
+        "id": "shopee-23594203088",
+        "itemId": "23594203088",
+        "shortName": "Caneta Touch Marcadora Avulsa Colorida – Marcador para Desenho",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/1gLEctczlp",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820lv-mwm99vevabk3d6",
+        "price": 2.5,
+        "priceText": "R$ 2,50",
+        "priceCheckedAt": "2026-12-25T17:51:48.920889+00:00",
+        "priceCheckedText": "25/12/2026 às 14h51"
       }
     ],
-    "count": 4,
+    "count": 5,
     "thin": false
   },
   "bolsas-e-acessorios": {
@@ -1398,9 +1470,21 @@
         "priceText": "a partir de R$ 44,99",
         "priceCheckedAt": "2026-12-25T06:52:58+00:00",
         "priceCheckedText": "25/12/2026 às 03h52"
+      },
+      {
+        "id": "shopee-56854823258",
+        "itemId": "56854823258",
+        "shortName": "2026 novo estilo de cabelo enrolado, não cabeça, clipe de bico de",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/9ARFYgS2hJ",
+        "imageUrl": "https://cf.shopee.com.br/file/cn-11134207-820l4-mjlbir48wm4lf0",
+        "price": 12.8,
+        "priceText": "a partir de R$ 12,80",
+        "priceCheckedAt": "2026-12-25T17:51:53.064692+00:00",
+        "priceCheckedText": "25/12/2026 às 14h51"
       }
     ],
-    "count": 8,
+    "count": 9,
     "thin": false
   },
   "carro": {
