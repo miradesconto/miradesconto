@@ -1223,9 +1223,45 @@
         "priceText": "a partir de R$ 19,99",
         "priceCheckedAt": "2026-12-26T13:38:53+00:00",
         "priceCheckedText": "26/12/2026 às 10h38"
+      },
+      {
+        "id": "shopee-58211755364",
+        "itemId": "58211755364",
+        "shortName": "Bolsa De Maquilhagem Grande Capacidade De Armazenamento Cosméticos",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/1qegMBzgvg",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823r8-moy44faaek8xfb",
+        "price": 25.99,
+        "priceText": "a partir de R$ 25,99",
+        "priceCheckedAt": "2026-12-26T16:55:00.481051+00:00",
+        "priceCheckedText": "26/12/2026 às 13h55"
+      },
+      {
+        "id": "shopee-57867217055",
+        "itemId": "57867217055",
+        "shortName": "Nécessaire Grande/ Masculina Feminina / Organizadora Viagem / Bolsa de",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/8fV0UkMXzK",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258v-msmludhom3nr23",
+        "price": 33.55,
+        "priceText": "R$ 33,55",
+        "priceCheckedAt": "2026-12-26T16:54:58.352627+00:00",
+        "priceCheckedText": "26/12/2026 às 13h54"
+      },
+      {
+        "id": "shopee-19210166331",
+        "itemId": "19210166331",
+        "shortName": "Garrafa Térmica Coke Bottle Camp Academia Inox 500ml A Vacuo",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/20y6YVpVgB",
+        "imageUrl": "https://cf.shopee.com.br/file/773410b0168fbf0629c8f71b52e0344d",
+        "price": 29.99,
+        "priceText": "a partir de R$ 29,99",
+        "priceCheckedAt": "2026-12-26T16:55:12.914692+00:00",
+        "priceCheckedText": "26/12/2026 às 13h55"
       }
     ],
-    "count": 13,
+    "count": 16,
     "thin": false
   },
   "volta-as-aulas": {
@@ -1286,9 +1322,45 @@
         "priceText": "R$ 24,99",
         "priceCheckedAt": "2026-12-26T13:38:53+00:00",
         "priceCheckedText": "26/12/2026 às 10h38"
+      },
+      {
+        "id": "shopee-58222060234",
+        "itemId": "58222060234",
+        "shortName": "Kit Material Escolar 50 Itens Volta às Aulas Lápis de Cor 24 Cores",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/2gDnLjIW9u",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mx1nsdj2xe69f7",
+        "price": 35.5,
+        "priceText": "R$ 35,50",
+        "priceCheckedAt": "2026-12-26T16:55:06.435683+00:00",
+        "priceCheckedText": "26/12/2026 às 13h55"
+      },
+      {
+        "id": "shopee-23594396875",
+        "itemId": "23594396875",
+        "shortName": "Kit de 3/6/12 Peça Caneta esferográfica Click Stitch, Refil Preto",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/9V47UIRlnX",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-meilpxj5d6o38f",
+        "price": 10.0,
+        "priceText": "a partir de R$ 10,00",
+        "priceCheckedAt": "2026-12-26T16:55:13.295004+00:00",
+        "priceCheckedText": "26/12/2026 às 13h55"
+      },
+      {
+        "id": "shopee-58266974634",
+        "itemId": "58266974634",
+        "shortName": "Kit Material MasterPrint Escolar - 24 Lápis Colorido+24",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/1D2Ap2PQb",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mscskfjrjk785a",
+        "price": 29.0,
+        "priceText": "R$ 29,00",
+        "priceCheckedAt": "2026-12-26T16:55:00.021809+00:00",
+        "priceCheckedText": "26/12/2026 às 13h55"
       }
     ],
-    "count": 4,
+    "count": 7,
     "thin": false
   },
   "bolsas-e-acessorios": {
@@ -1410,9 +1482,21 @@
         "priceText": "a partir de R$ 12,80",
         "priceCheckedAt": "2026-12-26T13:38:53+00:00",
         "priceCheckedText": "26/12/2026 às 10h38"
+      },
+      {
+        "id": "shopee-19359403620",
+        "itemId": "19359403620",
+        "shortName": "Mini Bag Bolsa Feminina Luxo Transversal Tiracolo Ombro Alça Corrente",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/907qtNGXky",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mvg787cc63nn46",
+        "price": 35.96,
+        "priceText": "a partir de R$ 35,96",
+        "priceCheckedAt": "2026-12-26T16:55:10.993387+00:00",
+        "priceCheckedText": "26/12/2026 às 13h55"
       }
     ],
-    "count": 9,
+    "count": 10,
     "thin": false
   },
   "carro": {
