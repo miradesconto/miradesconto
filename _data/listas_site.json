@@ -1040,6 +1040,30 @@
         "priceCheckedText": "27/12/2026 às 10h53"
       },
       {
+        "id": "shopee-46401220753",
+        "itemId": "46401220753",
+        "shortName": "Bebedouro Automático Comedouro Duplo Anti Formiga Suporte Garrafa Pet",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/2gDoyppg9S",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-822yy-mia8gzr6f4si31",
+        "price": 10.0,
+        "priceText": "a partir de R$ 10,00",
+        "priceCheckedAt": "2026-12-27T17:27:20.963999+00:00",
+        "priceCheckedText": "27/12/2026 às 14h27"
+      },
+      {
+        "id": "shopee-29492638471",
+        "itemId": "29492638471",
+        "shortName": "Comedouro Bebedouro De Patinhas Pata Pet Para Cães E Gatos Pequeno",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/2BHYNvMJPh",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824gk-mfioo6hpz6do0b",
+        "price": 10.0,
+        "priceText": "a partir de R$ 10,00",
+        "priceCheckedAt": "2026-12-27T17:27:28.167803+00:00",
+        "priceCheckedText": "27/12/2026 às 14h27"
+      },
+      {
         "id": "shopee-18099397513",
         "itemId": "18099397513",
         "shortName": "Kit 4 pelucias para cachorro pequeno mordedor macio pet brinquedo",
@@ -1052,7 +1076,7 @@
         "priceCheckedText": "27/12/2026 às 10h53"
       }
     ],
-    "count": 9,
+    "count": 11,
     "thin": false
   },
   "viagem": {
@@ -1223,9 +1247,57 @@
         "priceText": "a partir de R$ 19,99",
         "priceCheckedAt": "2026-12-27T13:53:08+00:00",
         "priceCheckedText": "27/12/2026 às 10h53"
+      },
+      {
+        "id": "shopee-23098922154",
+        "itemId": "23098922154",
+        "shortName": "Bolsa Necessaire Organizador Cosmético Maquiagem Feminino Portátil",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/3VmvyNU5i4",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mevw6bfw5r0h9f",
+        "price": 11.99,
+        "priceText": "a partir de R$ 11,99",
+        "priceCheckedAt": "2026-12-27T17:27:30.464723+00:00",
+        "priceCheckedText": "27/12/2026 às 14h27"
+      },
+      {
+        "id": "shopee-22093891469",
+        "itemId": "22093891469",
+        "shortName": "Necessaire Bolsa Organizadora Viagem Nylon Impermeável Personalizada",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/3VmvyMdIL8",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rena-m80wn3l9thgp3e",
+        "price": 15.9,
+        "priceText": "a partir de R$ 15,90",
+        "priceCheckedAt": "2026-12-27T17:27:18.776661+00:00",
+        "priceCheckedText": "27/12/2026 às 14h27"
+      },
+      {
+        "id": "shopee-18697636642",
+        "itemId": "18697636642",
+        "shortName": "Garrafa Térmica Café Roma 1 Litro ou 500 ml Promoção Leite Chá Tereré",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/5Av9xREwmR",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82597-muhsuv9lc2dd7d",
+        "price": 34.99,
+        "priceText": "a partir de R$ 34,99",
+        "priceCheckedAt": "2026-12-27T17:27:28.755107+00:00",
+        "priceCheckedText": "27/12/2026 às 14h27"
+      },
+      {
+        "id": "shopee-22794488688",
+        "itemId": "22794488688",
+        "shortName": "Estojo para pílulas, organizador portátil de comprimidos, caixa de",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/AKdG6vQxfB",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfda72npvv2dc2",
+        "price": 11.9,
+        "priceText": "R$ 11,90",
+        "priceCheckedAt": "2026-12-27T17:27:22.461670+00:00",
+        "priceCheckedText": "27/12/2026 às 14h27"
       }
     ],
-    "count": 13,
+    "count": 17,
     "thin": false
   },
   "volta-as-aulas": {
@@ -1286,9 +1358,21 @@
         "priceText": "R$ 24,99",
         "priceCheckedAt": "2026-12-27T13:53:08+00:00",
         "priceCheckedText": "27/12/2026 às 10h53"
+      },
+      {
+        "id": "shopee-23593592282",
+        "itemId": "23593592282",
+        "shortName": "Caneta Hidrocor 24 Cores Canetinha Hidrografica - Hidrocolor Escolar",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/W9KOrX7rh",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3xvn1iw4zx718",
+        "price": 10.99,
+        "priceText": "a partir de R$ 10,99",
+        "priceCheckedAt": "2026-12-27T17:27:29.845601+00:00",
+        "priceCheckedText": "27/12/2026 às 14h27"
       }
     ],
-    "count": 4,
+    "count": 5,
     "thin": false
   },
   "bolsas-e-acessorios": {
@@ -1410,9 +1494,33 @@
         "priceText": "a partir de R$ 35,96",
         "priceCheckedAt": "2026-12-27T13:53:08+00:00",
         "priceCheckedText": "27/12/2026 às 10h53"
+      },
+      {
+        "id": "shopee-23094425886",
+        "itemId": "23094425886",
+        "shortName": "oferta especial Kit 12 Acessórios Para Cabelo Mulheres Rosquinha",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/50bjl7bz3g",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mew8dxqt14w0fc",
+        "price": 22.88,
+        "priceText": "a partir de R$ 22,88",
+        "priceCheckedAt": "2026-12-27T17:27:19.671152+00:00",
+        "priceCheckedText": "27/12/2026 às 14h27"
+      },
+      {
+        "id": "shopee-23395178604",
+        "itemId": "23395178604",
+        "shortName": "[ KIT 2 ] Garra/Presilha de cabelo De Gelatina Fosca -Coreana",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/5Av9xR69Cv",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mslg06r391qd9f",
+        "price": 22.5,
+        "priceText": "R$ 22,50",
+        "priceCheckedAt": "2026-12-27T17:27:27.126780+00:00",
+        "priceCheckedText": "27/12/2026 às 14h27"
       }
     ],
-    "count": 9,
+    "count": 11,
     "thin": false
   },
   "carro": {
