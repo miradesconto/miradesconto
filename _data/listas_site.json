@@ -245,6 +245,18 @@
         "priceCheckedText": "29/12/2026 às 04h37"
       },
       {
+        "id": "shopee-58257982786",
+        "itemId": "58257982786",
+        "shortName": "Headset Gamer Bluetooth / Cabo USB - RGB (Sem Fio ou Com fio) com",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/2VuS4SQTXY",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mmhn2vrh998m3c",
+        "price": 98.0,
+        "priceText": "R$ 98,00",
+        "priceCheckedAt": "2026-12-29T18:56:53.216700+00:00",
+        "priceCheckedText": "29/12/2026 às 15h56"
+      },
+      {
         "id": "shopee-23094807799",
         "itemId": "23094807799",
         "shortName": "Microfone Gamer Condensador Fifine SuperFrame Edition SFM2 USB RGB",
@@ -289,18 +301,6 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rd6e-lw7jqzkbnarka2",
         "price": 150.9,
         "priceText": "R$ 150,90",
-        "priceCheckedAt": "2026-12-29T07:37:18+00:00",
-        "priceCheckedText": "29/12/2026 às 04h37"
-      },
-      {
-        "id": "shopee-19898296646",
-        "itemId": "19898296646",
-        "shortName": "Headset Fone Gamer de ouvido com microfone Para PC Ps4 XBOX Computador",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/7VItV6YTdq",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824jb-me7kamrwowsg4a",
-        "price": 39.88,
-        "priceText": "R$ 39,88",
         "priceCheckedAt": "2026-12-29T07:37:18+00:00",
         "priceCheckedText": "29/12/2026 às 04h37"
       }
@@ -1064,6 +1064,18 @@
         "priceCheckedText": "29/12/2026 às 04h37"
       },
       {
+        "id": "shopee-22394179727",
+        "itemId": "22394179727",
+        "shortName": "KIT 2 Comedouro Elevado Anti Engasgo Ergonômico Inclinado Gato",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/6AnkRDGVro",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbea6wkw514pc1",
+        "price": 29.9,
+        "priceText": "R$ 29,90",
+        "priceCheckedAt": "2026-12-29T18:57:07.381729+00:00",
+        "priceCheckedText": "29/12/2026 às 15h57"
+      },
+      {
         "id": "shopee-58212813083",
         "itemId": "58212813083",
         "shortName": "Comedouro Duplo Bebedouro Elevado Ergonômico Madeira Para Cães e Gatos",
@@ -1076,6 +1088,18 @@
         "priceCheckedText": "29/12/2026 às 04h37"
       },
       {
+        "id": "shopee-23193675559",
+        "itemId": "23193675559",
+        "shortName": "Brinquedo Mordedor Pelúcia Macaco Grande Com Apito 40 Cm Pet",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/8AYoot01xd",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m9-muclla78q5tsca",
+        "price": 26.9,
+        "priceText": "R$ 26,90",
+        "priceCheckedAt": "2026-12-29T18:57:06.663144+00:00",
+        "priceCheckedText": "29/12/2026 às 15h57"
+      },
+      {
         "id": "shopee-21799594072",
         "itemId": "21799594072",
         "shortName": "Comedouro ou Bebedouro Pet Duplo Elevado com Regulagem Para Cachorros",
@@ -1086,9 +1110,21 @@
         "priceText": "a partir de R$ 39,99",
         "priceCheckedAt": "2026-12-29T07:37:18+00:00",
         "priceCheckedText": "29/12/2026 às 04h37"
+      },
+      {
+        "id": "shopee-58266866818",
+        "itemId": "58266866818",
+        "shortName": "Comedouro Elevado Pet 15° Ergonômico Anti-Formiga com Tigela Inox",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/40jFrCuMpP",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mc-msb18p7e1mv8e9",
+        "price": 32.98,
+        "priceText": "a partir de R$ 32,98",
+        "priceCheckedAt": "2026-12-29T18:56:48.175033+00:00",
+        "priceCheckedText": "29/12/2026 às 15h56"
       }
     ],
-    "count": 12,
+    "count": 15,
     "thin": false
   },
   "viagem": {
@@ -1237,6 +1273,18 @@
         "priceCheckedText": "29/12/2026 às 04h37"
       },
       {
+        "id": "shopee-17288420955",
+        "itemId": "17288420955",
+        "shortName": "Garrafa 800ml/1000ml Inox Térmica Com Infusor Prata Dourada De Água",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/1gLL4vGW9B",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ly-mnodsxcz1reo16",
+        "price": 31.97,
+        "priceText": "a partir de R$ 31,97",
+        "priceCheckedAt": "2026-12-29T18:56:50.231110+00:00",
+        "priceCheckedText": "29/12/2026 às 15h56"
+      },
+      {
         "id": "shopee-22098082869",
         "itemId": "22098082869",
         "shortName": "Kit Saco A Vácuo Grande Organizador Edredom Coberto Mala Roupa Viagem",
@@ -1259,9 +1307,21 @@
         "priceText": "a partir de R$ 19,00",
         "priceCheckedAt": "2026-12-29T07:37:18+00:00",
         "priceCheckedText": "29/12/2026 às 04h37"
+      },
+      {
+        "id": "shopee-58257199429",
+        "itemId": "58257199429",
+        "shortName": "Kit Mini Necessaire Organizador Porta Remédios Objetos Multiuso Viagem",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/6AnkRCYRkk",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m5-mn1d52skju9u07",
+        "price": 15.89,
+        "priceText": "a partir de R$ 15,89",
+        "priceCheckedAt": "2026-12-29T18:56:58.532741+00:00",
+        "priceCheckedText": "29/12/2026 às 15h56"
       }
     ],
-    "count": 13,
+    "count": 15,
     "thin": false
   },
   "volta-as-aulas": {
@@ -1470,9 +1530,21 @@
         "priceText": "R$ 18,99",
         "priceCheckedAt": "2026-12-29T07:37:18+00:00",
         "priceCheckedText": "29/12/2026 às 04h37"
+      },
+      {
+        "id": "shopee-8053989161",
+        "itemId": "8053989161",
+        "shortName": "Bolsa Viagem Mala de Mão Feminina Masculino Grande",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/8poVc6t5og",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzt6tj246qf528",
+        "price": 74.99,
+        "priceText": "a partir de R$ 74,99",
+        "priceCheckedAt": "2026-12-29T18:57:03.361153+00:00",
+        "priceCheckedText": "29/12/2026 às 15h57"
       }
     ],
-    "count": 9,
+    "count": 10,
     "thin": false
   },
   "carro": {
@@ -2344,6 +2416,18 @@
         "priceCheckedText": "29/12/2026 às 04h37"
       },
       {
+        "id": "shopee-56502417637",
+        "itemId": "56502417637",
+        "shortName": "Placa de Vídeo NVIDIA GeForce MSI RTX3050 LOW Profile OC 6GB - 96 Bits",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/70MrQjn0jg",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8225m-mhqj6tk3b9j772",
+        "price": 1766.9,
+        "priceText": "R$ 1.766,90",
+        "priceCheckedAt": "2026-12-29T18:57:01.373473+00:00",
+        "priceCheckedText": "29/12/2026 às 15h57"
+      },
+      {
         "id": "shopee-58213922919",
         "itemId": "58213922919",
         "shortName": "PC Gamer Forge, AMD Ryzen 5 5500F, RX 580 8GB, 16GB DDR4, SSD 480GB",
@@ -2498,18 +2582,6 @@
         "priceText": "R$ 1.229,90",
         "priceCheckedAt": "2026-12-29T07:37:18+00:00",
         "priceCheckedText": "29/12/2026 às 04h37"
-      },
-      {
-        "id": "MLB5339791448",
-        "shortName": "Conversor Mídia Fibra Óptica Gigabit Rj45 1000 Mb Par A+b",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/2cPnC8v",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_668420-MLB116950397541_082026-AB.webp",
-        "detailUrl": "/oferta/mlb5339791448/",
-        "price": 75.99,
-        "priceText": "R$ 75,99",
-        "priceCheckedAt": "2026-12-29T16:00:40+00:00",
-        "priceCheckedText": "29/12/2026 às 13h00"
       }
     ],
     "count": 24,
