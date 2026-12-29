@@ -1,6 +1,6 @@
 # Fila de conteúdo — MiraDesconto → Pippit
 
-**Radar:** 2026-12-29T07:45:40+00:00
+**Radar:** 2026-12-29T16:00:40+00:00
 **Fila:** 14 vídeos · 2 por dia · 7 dias
 
 Prioridade: Radar real, histórico observado, variedade de categorias e artigo de destino. Não usa referência da loja como histórico.
@@ -12,8 +12,8 @@ Revise a fila de vídeos do MiraDesconto. Aponte apenas afirmações sem evidên
 ## Dia 1 · Vídeo 1 — Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…
 
 **Ângulo:** Menor preço observado: vale aproveitar?
-**Preço:** R$ 5.177,00 · média R$ 5.769,01 · mínimo R$ 5.177,00
-**Base:** 84 dias acompanhados · 598 observações
+**Preço:** R$ 5.177,00 · média R$ 5.768,02 · mínimo R$ 5.177,00
+**Base:** 84 dias acompanhados · 599 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/qual-celular-comprar-2026/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_939755-MLA109096677198_042026-AB.webp
 
@@ -23,13 +23,13 @@ Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera… está no m
 
 **Roteiro**
 
-Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 5.177,00. No Radar, a média foi R$ 5.769,01 e o menor valor observado foi R$ 5.177,00, em 84 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
+Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 5.177,00. No Radar, a média foi R$ 5.768,02 e o menor valor observado foi R$ 5.177,00, em 84 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…
 Hoje: R$ 5.177,00
-Média observada: R$ 5.769,01
+Média observada: R$ 5.768,02
 Menor observado: R$ 5.177,00
 Base: 84 dias acompanhados
 
@@ -40,15 +40,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_939755-MLA109096677198_042026-AB.webp. Hook 0-3s: Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera… está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 5.177,00, média R$ 5.769,01 e menor observado R$ 5.177,00. Narração: Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 5.177,00. No Radar, a média foi R$ 5.769,01 e o menor valor observado foi R$ 5.177,00, em 84 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_939755-MLA109096677198_042026-AB.webp. Hook 0-3s: Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera… está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 5.177,00, média R$ 5.768,02 e menor observado R$ 5.177,00. Narração: Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 5.177,00. No Radar, a média foi R$ 5.768,02 e o menor valor observado foi R$ 5.177,00, em 84 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 1 · Vídeo 2 — Monitor Gamer Acer Nitro Kg243y P1bip 23,8 | Full Hd 144hz 1ms Vrb…
 
 **Ângulo:** Menor preço observado: vale aproveitar?
-**Preço:** R$ 585,00 · média R$ 636,21 · mínimo R$ 585,00
-**Base:** 84 dias acompanhados · 33 observações
+**Preço:** R$ 585,00 · média R$ 634,71 · mínimo R$ 585,00
+**Base:** 84 dias acompanhados · 34 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/monitor-para-setup-como-comparar/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_777139-MLA99536116310_122025-AB.webp
 
@@ -58,13 +58,13 @@ Monitor Gamer Acer Nitro Kg243y P1bip 23,8 | Full Hd 144hz 1ms Vrb… está no m
 
 **Roteiro**
 
-Monitor Gamer Acer Nitro Kg243y P1bip 23,8 | Full Hd 144hz 1ms Vrb… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 585,00. No Radar, a média foi R$ 636,21 e o menor valor observado foi R$ 585,00, em 84 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
+Monitor Gamer Acer Nitro Kg243y P1bip 23,8 | Full Hd 144hz 1ms Vrb… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 585,00. No Radar, a média foi R$ 634,71 e o menor valor observado foi R$ 585,00, em 84 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Monitor Gamer Acer Nitro Kg243y P1bip 23,8 | Full Hd 144hz 1ms Vrb…
 Hoje: R$ 585,00
-Média observada: R$ 636,21
+Média observada: R$ 634,71
 Menor observado: R$ 585,00
 Base: 84 dias acompanhados
 
@@ -75,15 +75,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Monitor Gamer Acer Nitro Kg243y P1bip 23,8 | Full Hd 144hz 1ms Vrb…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_777139-MLA99536116310_122025-AB.webp. Hook 0-3s: Monitor Gamer Acer Nitro Kg243y P1bip 23,8 | Full Hd 144hz 1ms Vrb… está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 585,00, média R$ 636,21 e menor observado R$ 585,00. Narração: Monitor Gamer Acer Nitro Kg243y P1bip 23,8 | Full Hd 144hz 1ms Vrb… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 585,00. No Radar, a média foi R$ 636,21 e o menor valor observado foi R$ 585,00, em 84 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Monitor Gamer Acer Nitro Kg243y P1bip 23,8 | Full Hd 144hz 1ms Vrb…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_777139-MLA99536116310_122025-AB.webp. Hook 0-3s: Monitor Gamer Acer Nitro Kg243y P1bip 23,8 | Full Hd 144hz 1ms Vrb… está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 585,00, média R$ 634,71 e menor observado R$ 585,00. Narração: Monitor Gamer Acer Nitro Kg243y P1bip 23,8 | Full Hd 144hz 1ms Vrb… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 585,00. No Radar, a média foi R$ 634,71 e o menor valor observado foi R$ 585,00, em 84 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 2 · Vídeo 1 — Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor…
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 29,99 · média R$ 32,88 · mínimo R$ 24,43
-**Base:** 100 dias acompanhados · 923 observações
+**Preço:** R$ 29,99 · média R$ 32,87 · mínimo R$ 24,43
+**Base:** 100 dias acompanhados · 924 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/smart-tag-android-rastreador-vale-a-pena/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_688002-MLA115581994404_092026-AB.webp
 
@@ -93,13 +93,13 @@ Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 8.8%
 
 **Roteiro**
 
-Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 8.8% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 29,99. No Radar, a média foi R$ 32,88 e o menor valor observado foi R$ 24,43, em 100 dias acompanhados. O preço atual está 8,8% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 8.8% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 29,99. No Radar, a média foi R$ 32,87 e o menor valor observado foi R$ 24,43, em 100 dias acompanhados. O preço atual está 8,8% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor…
 Hoje: R$ 29,99
-Média observada: R$ 32,88
+Média observada: R$ 32,87
 Menor observado: R$ 24,43
 Base: 100 dias acompanhados
 
@@ -110,42 +110,42 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_688002-MLA115581994404_092026-AB.webp. Hook 0-3s: Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 8.8% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 29,99, média R$ 32,88 e menor observado R$ 24,43. Narração: Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 8.8% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 29,99. No Radar, a média foi R$ 32,88 e o menor valor observado foi R$ 24,43, em 100 dias acompanhados. O preço atual está 8,8% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_688002-MLA115581994404_092026-AB.webp. Hook 0-3s: Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 8.8% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 29,99, média R$ 32,87 e menor observado R$ 24,43. Narração: Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 8.8% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 29,99. No Radar, a média foi R$ 32,87 e o menor valor observado foi R$ 24,43, em 100 dias acompanhados. O preço atual está 8,8% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 2 · Vídeo 2 — Apple iPhone 15 (128 GB)
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 3.721,00 · média R$ 3.947,20 · mínimo R$ 3.499,00
-**Base:** 100 dias acompanhados · 797 observações
+**Preço:** R$ 3.749,00 · média R$ 3.946,95 · mínimo R$ 3.499,00
+**Base:** 100 dias acompanhados · 798 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/iphone-15-vale-a-pena-em-oferta/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp
 
 **Hook**
 
-Apple iPhone 15 (128 GB) está 5.7% abaixo da média observada. É um bom momento de compra?
+Apple iPhone 15 (128 GB) está 5.0% abaixo da média observada. É um bom momento de compra?
 
 **Roteiro**
 
-Apple iPhone 15 (128 GB) está 5.7% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.721,00. No Radar, a média foi R$ 3.947,20 e o menor valor observado foi R$ 3.499,00, em 100 dias acompanhados. O preço atual está 5,7% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Apple iPhone 15 (128 GB) está 5.0% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.749,00. No Radar, a média foi R$ 3.946,95 e o menor valor observado foi R$ 3.499,00, em 100 dias acompanhados. O preço atual está 5,0% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Apple iPhone 15 (128 GB)
-Hoje: R$ 3.721,00
-Média observada: R$ 3.947,20
+Hoje: R$ 3.749,00
+Média observada: R$ 3.946,95
 Menor observado: R$ 3.499,00
 Base: 100 dias acompanhados
 
-O preço atual está 5,7% abaixo da média observada.
+O preço atual está 5,0% abaixo da média observada.
 
 Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/iphone-15-vale-a-pena-em-oferta/
 Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Apple iPhone 15 (128 GB). Imagem: https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp. Hook 0-3s: Apple iPhone 15 (128 GB) está 5.7% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 3.721,00, média R$ 3.947,20 e menor observado R$ 3.499,00. Narração: Apple iPhone 15 (128 GB) está 5.7% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.721,00. No Radar, a média foi R$ 3.947,20 e o menor valor observado foi R$ 3.499,00, em 100 dias acompanhados. O preço atual está 5,7% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Apple iPhone 15 (128 GB). Imagem: https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp. Hook 0-3s: Apple iPhone 15 (128 GB) está 5.0% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 3.749,00, média R$ 3.946,95 e menor observado R$ 3.499,00. Narração: Apple iPhone 15 (128 GB) está 5.0% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.749,00. No Radar, a média foi R$ 3.946,95 e o menor valor observado foi R$ 3.499,00, em 100 dias acompanhados. O preço atual está 5,0% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -153,7 +153,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 21,90 · média R$ 24,98 · mínimo R$ 20,99
-**Base:** 100 dias acompanhados · 919 observações
+**Base:** 100 dias acompanhados · 920 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/kit-para-gravar-videos-com-celular/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_736960-MLA108725614078_032026-AB.webp
 
@@ -187,8 +187,8 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 ## Dia 3 · Vídeo 2 — Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 487,99 · média R$ 500,70 · mínimo R$ 447,06
-**Base:** 67 dias acompanhados · 362 observações
+**Preço:** R$ 487,99 · média R$ 500,66 · mínimo R$ 447,06
+**Base:** 67 dias acompanhados · 363 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/jbl-tune-780nc-vale-a-pena/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_856745-MLB116518663672_092026-V.webp
 
@@ -198,13 +198,13 @@ Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.5% a
 
 **Roteiro**
 
-Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.5% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 487,99. No Radar, a média foi R$ 500,70 e o menor valor observado foi R$ 447,06, em 67 dias acompanhados. O preço atual está 2,5% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.5% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 487,99. No Radar, a média foi R$ 500,66 e o menor valor observado foi R$ 447,06, em 67 dias acompanhados. O preço atual está 2,5% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto
 Hoje: R$ 487,99
-Média observada: R$ 500,70
+Média observada: R$ 500,66
 Menor observado: R$ 447,06
 Base: 67 dias acompanhados
 
@@ -215,7 +215,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_856745-MLB116518663672_092026-V.webp. Hook 0-3s: Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.5% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 487,99, média R$ 500,70 e menor observado R$ 447,06. Narração: Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.5% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 487,99. No Radar, a média foi R$ 500,70 e o menor valor observado foi R$ 447,06, em 67 dias acompanhados. O preço atual está 2,5% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_856745-MLB116518663672_092026-V.webp. Hook 0-3s: Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.5% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 487,99, média R$ 500,66 e menor observado R$ 447,06. Narração: Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.5% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 487,99. No Radar, a média foi R$ 500,66 e o menor valor observado foi R$ 447,06, em 67 dias acompanhados. O preço atual está 2,5% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -223,7 +223,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 61,00 · média R$ 63,53 · mínimo R$ 58,37
-**Base:** 100 dias acompanhados · 947 observações
+**Base:** 100 dias acompanhados · 948 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_888868-MLB117019480199_092026-AB.webp
 
@@ -258,7 +258,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Menor preço observado: vale aproveitar?
 **Preço:** R$ 55,27 · média R$ 55,77 · mínimo R$ 55,27
-**Base:** 84 dias acompanhados · 92 observações
+**Base:** 84 dias acompanhados · 93 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/tv-ou-projetor-para-quarto/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_620798-MLA110430082397_042026-AB.webp
 
@@ -293,7 +293,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Menor preço observado: vale aproveitar?
 **Preço:** R$ 109,20 · média R$ 109,21 · mínimo R$ 109,20
-**Base:** 84 dias acompanhados · 91 observações
+**Base:** 84 dias acompanhados · 92 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/impressora-termica-caneta-3d-ou-filamento/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_930178-MLA100476263505_122025-AB.webp
 
@@ -328,7 +328,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 31,09 · média R$ 31,39 · mínimo R$ 30,87
-**Base:** 100 dias acompanhados · 946 observações
+**Base:** 100 dias acompanhados · 947 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/carregador-usb-c-iphone-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_853083-MLB108107437166_032026-O-carregador-magnetico-fam-magsafe-usbc-15w-p-iphone-12-a-16.webp
 
@@ -362,8 +362,8 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 ## Dia 6 · Vídeo 1 — Smart TV 43" Full HD F6000F 2025 Samsung Bivolt
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 1.859,00 · média R$ 1.839,98 · mínimo R$ 1.839,00
-**Base:** 13 dias acompanhados · 41 observações
+**Preço:** R$ 1.859,00 · média R$ 1.840,43 · mínimo R$ 1.839,00
+**Base:** 13 dias acompanhados · 42 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/tv-ou-projetor-para-quarto/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_780396-MLA123903816173_122026-O.webp
 
@@ -373,13 +373,13 @@ Antes de comprar Smart TV 43" Full HD F6000F 2025 Samsung Bivolt, olha o que o h
 
 **Roteiro**
 
-Antes de comprar Smart TV 43" Full HD F6000F 2025 Samsung Bivolt, olha o que o histórico mostra. Hoje ele aparece por R$ 1.859,00. No Radar, a média foi R$ 1.839,98 e o menor valor observado foi R$ 1.839,00, em 13 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Smart TV 43" Full HD F6000F 2025 Samsung Bivolt, olha o que o histórico mostra. Hoje ele aparece por R$ 1.859,00. No Radar, a média foi R$ 1.840,43 e o menor valor observado foi R$ 1.839,00, em 13 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Smart TV 43" Full HD F6000F 2025 Samsung Bivolt
 Hoje: R$ 1.859,00
-Média observada: R$ 1.839,98
+Média observada: R$ 1.840,43
 Menor observado: R$ 1.839,00
 Base: 13 dias acompanhados
 
@@ -390,7 +390,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smart TV 43" Full HD F6000F 2025 Samsung Bivolt. Imagem: https://http2.mlstatic.com/D_NQ_NP_780396-MLA123903816173_122026-O.webp. Hook 0-3s: Antes de comprar Smart TV 43" Full HD F6000F 2025 Samsung Bivolt, olha o que o histórico mostra. Mostre preço atual R$ 1.859,00, média R$ 1.839,98 e menor observado R$ 1.839,00. Narração: Antes de comprar Smart TV 43" Full HD F6000F 2025 Samsung Bivolt, olha o que o histórico mostra. Hoje ele aparece por R$ 1.859,00. No Radar, a média foi R$ 1.839,98 e o menor valor observado foi R$ 1.839,00, em 13 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smart TV 43" Full HD F6000F 2025 Samsung Bivolt. Imagem: https://http2.mlstatic.com/D_NQ_NP_780396-MLA123903816173_122026-O.webp. Hook 0-3s: Antes de comprar Smart TV 43" Full HD F6000F 2025 Samsung Bivolt, olha o que o histórico mostra. Mostre preço atual R$ 1.859,00, média R$ 1.840,43 e menor observado R$ 1.839,00. Narração: Antes de comprar Smart TV 43" Full HD F6000F 2025 Samsung Bivolt, olha o que o histórico mostra. Hoje ele aparece por R$ 1.859,00. No Radar, a média foi R$ 1.840,43 e o menor valor observado foi R$ 1.839,00, em 13 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -398,7 +398,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 19,29 · média R$ 19,58 · mínimo R$ 18,81
-**Base:** 100 dias acompanhados · 947 observações
+**Base:** 100 dias acompanhados · 948 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/acessorios-ps4-ps5-switch-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_641341-MLB109378980820_042026-O-kit-4-botao-capa-analogico-protetora-compativel-controle-ps5.webp
 
@@ -433,7 +433,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 19,00 · média R$ 18,91 · mínimo R$ 17,48
-**Base:** 100 dias acompanhados · 947 observações
+**Base:** 100 dias acompanhados · 948 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/acessorios-ps4-ps5-switch-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_890540-MLB92255675680_092025-O-kit-8-grip-protetor-analogico-compativel-ps3-ps4-ps5-xbox.webp
 
@@ -468,7 +468,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 305,11 · média R$ 300,83 · mínimo R$ 272,61
-**Base:** 96 dias acompanhados · 792 observações
+**Base:** 96 dias acompanhados · 793 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/impressora-termica-caneta-3d-ou-filamento/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_737140-MLB112939930644_072026-AB.webp
 
