@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T03:47:22+00:00",
+  "atualizado_em": "2026-12-30T18:45:06+00:00",
   "pesos": {
     "demanda": 25,
     "preco": 25,
@@ -10,16 +10,16 @@
   "destaques": [
     "43985198558",
     "56502417637",
+    "58220720751",
     "20999202881",
-    "46360468172",
     "58261537400",
-    "58210059414",
     "23998931607",
     "23592798319",
     "22393975400",
     "58271029499",
     "22194360521",
-    "58267133232"
+    "58267133232",
+    "53815909753"
   ],
   "ordem": {
     "monitor gamer 144hz": [
@@ -28,10 +28,10 @@
       "48950769608",
       "40084160591",
       "58270168537",
-      "54860509865",
       "58212667892",
-      "58213922919",
-      "58216807296"
+      "54860509865",
+      "58216807296",
+      "58213922919"
     ],
     "placa de video rtx": [
       "56502417637",
@@ -47,57 +47,54 @@
       "22894483325",
       "55966860434"
     ],
+    "potes hermeticos": [
+      "58220720751",
+      "58267485793",
+      "49108107903",
+      "22998524934"
+    ],
     "cadeira gamer": [
       "20999202881",
       "23292849464",
       "22092856234",
       "20098202552",
+      "57871390027",
       "43883853910",
-      "41984769263",
       "46850271874",
       "58209387442",
       "23392996315",
       "23598461679",
       "58250548629",
+      "41984769263",
       "58270361666",
       "44204958454",
       "43700210394"
     ],
-    "potes hermeticos": [
-      "46360468172",
-      "58267485793",
-      "49108107903",
-      "22998524934"
-    ],
     "headset gamer": [
       "58261537400",
+      "18199595185",
       "23897906315",
       "51007027249",
       "58257982786",
       "22993137625",
-      "18499319393",
       "19898296646",
+      "18499319393",
       "58220142509",
       "58214867939",
       "22698917835",
-      "53315934582",
       "58202227716",
-      "45114525361",
+      "53315934582",
       "46415108512",
+      "45114525361",
       "28495067095",
-      "18698313097",
       "23299256301",
+      "18698313097",
       "58262237367",
       "58265106071",
       "41082889384",
       "58256157077",
       "22093243578",
       "21197975332"
-    ],
-    "microfone usb": [
-      "58210059414",
-      "23094807799",
-      "22394833120"
     ],
     "ssd nvme 1tb": [
       "23998931607",
@@ -149,17 +146,23 @@
       "18999727561",
       "22798837017"
     ],
-    "hub usb": [
-      "58212351660",
-      "46961279852",
-      "43078858558",
-      "43831244046"
-    ],
     "fita led usb": [
       "44950351451",
       "58219306807",
       "58219306871",
       "58211492666"
+    ],
+    "hub usb": [
+      "58212351660",
+      "16404033482",
+      "46961279852",
+      "43078858558"
+    ],
+    "organizador de cozinha": [
+      "45567953959",
+      "23694145234",
+      "46360468172",
+      "58216648204"
     ],
     "garrafa termica": [
       "45963749827",
@@ -167,7 +170,9 @@
       "22192647025",
       "52858085838",
       "55666184367",
-      "17288420955"
+      "17288420955",
+      "58220969009",
+      "23098123100"
     ],
     "escova limpeza": [
       "58265157481",
@@ -175,24 +180,21 @@
       "22197745981",
       "23197759025",
       "23698372897",
-      "20399893141"
-    ],
-    "organizador de cozinha": [
-      "45567953959",
-      "23694145234",
-      "58216648204"
-    ],
-    "bolsa feminina": [
-      "22998913894",
-      "58255168911",
-      "21099546181",
-      "23497594302"
+      "20399893141",
+      "58264071328"
     ],
     "prateleira decorativa": [
       "58270408904",
       "45468100867",
       "58267804866",
       "58263275180"
+    ],
+    "bolsa feminina": [
+      "22998913894",
+      "23497594302",
+      "58255168911",
+      "21099546181",
+      "21699678046"
     ],
     "organizador de cabos": [
       "23792990266",
@@ -203,26 +205,21 @@
     "comedouro pet": [
       "58210700708",
       "18298157728",
-      "46401220753",
-      "29492638471",
+      "23393930670",
       "22197716365",
-      "19899866990",
-      "21799594072",
-      "58212813083",
-      "22394179727",
-      "58266866818"
+      "19899866990"
     ],
     "suporte notebook": [
       "20298641563",
       "16478390649",
       "58258111675",
-      "58255940256"
+      "58211169130"
     ],
     "brinquedo pet": [
       "58260574058",
       "58208398435",
-      "58251018871",
-      "50018992347"
+      "22099285853",
+      "58251018871"
     ],
     "organizador viagem": [
       "22098082869",
@@ -230,19 +227,20 @@
       "18997458735",
       "13947316032"
     ],
-    "luminaria monitor": [
-      "58260108333",
-      "58254948793",
-      "22794233652",
-      "58258107344"
-    ],
     "material escolar": [
       "20799091918",
       "23693567950",
       "19198263682",
       "23593592282",
       "23698767559",
-      "46613221932"
+      "46613221932",
+      "58221832093"
+    ],
+    "luminaria monitor": [
+      "58260108333",
+      "58254948793",
+      "22794233652",
+      "58258107344"
     ],
     "nicho parede": [
       "22291501948",
@@ -255,6 +253,18 @@
       "22699543344",
       "23798021556",
       "58204231335"
+    ],
+    "necessaire viagem": [
+      "19698719773",
+      "22093928992",
+      "22493344923",
+      "58200266623"
+    ],
+    "suporte celular mesa": [
+      "58216412938",
+      "20798026236",
+      "23499011933",
+      "22497317265"
     ],
     "acessorios cabelo": [
       "22392982563",
@@ -274,18 +284,11 @@
       "58213688315",
       "58252755237"
     ],
-    "necessaire viagem": [
-      "19698719773",
-      "22093928992",
-      "22493344923",
-      "58200266623",
-      "58257199429"
-    ],
-    "suporte celular mesa": [
-      "58216412938",
-      "20798026236",
-      "22497317265",
-      "23499011933"
+    "leitor cartao usb": [
+      "58211744474",
+      "23795144458",
+      "58252023833",
+      "18999562267"
     ],
     "controle dualsense": [
       "23293806366",
@@ -297,12 +300,6 @@
       "23594179432",
       "52307248393"
     ],
-    "leitor cartao usb": [
-      "58211744474",
-      "22497416636",
-      "58252023833",
-      "18999562267"
-    ],
     "controle xbox series": [
       "22893747649",
       "22694224490"
@@ -312,6 +309,10 @@
       "23398082837",
       "58269435813",
       "20797920124"
+    ],
+    "microfone usb": [
+      "23094807799",
+      "22394833120"
     ],
     "mesa gamer": [
       "20460748856"
@@ -333,16 +334,31 @@
     ]
   },
   "itens": {
+    "46360468172": {
+      "nota": 47,
+      "avaliacao": 4.5,
+      "oficial": true,
+      "link_site": "https://s.shopee.com.br/1gL1cfvwHq"
+    },
+    "23694145234": {
+      "nota": 59,
+      "avaliacao": 4.8,
+      "link_site": "https://s.shopee.com.br/2BHIDewxSI"
+    },
+    "58216648204": {
+      "nota": 36,
+      "avaliacao": 4.5,
+      "link_site": "https://s.shopee.com.br/9V4AzqCuQf"
+    },
+    "45567953959": {
+      "nota": 60,
+      "avaliacao": 4.8,
+      "link_site": "https://s.shopee.com.br/6Anh9Xn9gg"
+    },
     "58267485793": {
       "nota": 66,
       "avaliacao": 4.8,
       "link_site": "https://s.shopee.com.br/3qPWCejQdX"
-    },
-    "46360468172": {
-      "nota": 68,
-      "avaliacao": 4.5,
-      "oficial": true,
-      "link_site": "https://s.shopee.com.br/1gL1cfvwHq"
     },
     "49108107903": {
       "nota": 57,
@@ -354,6 +370,11 @@
       "avaliacao": 5.0,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/6VQHNYUsV2"
+    },
+    "58220720751": {
+      "nota": 70,
+      "avaliacao": 4.9,
+      "link_site": "https://s.shopee.com.br/9V4AzqQFIf"
     },
     "22198011069": {
       "nota": 38,
@@ -375,35 +396,35 @@
       "avaliacao": 4.8,
       "link_site": "https://s.shopee.com.br/50bUQlNhmj"
     },
-    "23497594302": {
-      "nota": 50,
-      "avaliacao": 5.0,
-      "link_site": "https://s.shopee.com.br/3g660M5zd5"
-    },
-    "21099546181": {
-      "nota": 54,
-      "avaliacao": 5.0,
-      "link_site": "https://s.shopee.com.br/40iwOy8iAi"
-    },
-    "22998913894": {
-      "nota": 59,
-      "avaliacao": 4.6,
-      "link_site": "https://s.shopee.com.br/A009Xzls3V"
-    },
-    "58255168911": {
-      "nota": 56,
+    "19698719773": {
+      "nota": 53,
       "avaliacao": 4.8,
-      "link_site": "https://s.shopee.com.br/3LTR1T4aB6"
+      "link_site": "https://s.shopee.com.br/7AfyAn5wAG"
     },
-    "23699864355": {
-      "nota": 39,
-      "avaliacao": 4.7,
-      "link_site": "https://s.shopee.com.br/7pvey1Gb8Y"
+    "58200266623": {
+      "nota": 40,
+      "avaliacao": 4.9,
+      "link_site": "https://s.shopee.com.br/3Vmfo3NoW8"
+    },
+    "22093928992": {
+      "nota": 52,
+      "avaliacao": 4.8,
+      "link_site": "https://s.shopee.com.br/1W1bQNZpNp"
+    },
+    "22493344923": {
+      "nota": 52,
+      "avaliacao": 4.9,
+      "link_site": "https://s.shopee.com.br/3qPWCfMxSS"
     },
     "20347814517": {
       "nota": 49,
       "avaliacao": 4.9,
       "link_site": "https://s.shopee.com.br/6q37mBKKxD"
+    },
+    "23699864355": {
+      "nota": 39,
+      "avaliacao": 4.7,
+      "link_site": "https://s.shopee.com.br/7pvey1Gb8Y"
     },
     "23198700796": {
       "nota": 48,
@@ -430,213 +451,31 @@
       "avaliacao": 4.7,
       "link_site": "https://s.shopee.com.br/20xyoj834j"
     },
-    "50018992347": {
-      "nota": 41,
-      "avaliacao": 4.9,
-      "oficial": true,
-      "link_site": "https://s.shopee.com.br/60U0mewdaE"
-    },
-    "58064800976": {
-      "nota": 48,
-      "avaliacao": 4.9,
-      "link_site": "https://s.shopee.com.br/2gDh41SzTW"
-    },
-    "13947316032": {
-      "nota": 47,
-      "avaliacao": 4.8,
-      "link_site": "https://s.shopee.com.br/7fcEllxXMC"
-    },
-    "22098082869": {
-      "nota": 55,
-      "avaliacao": 4.9,
-      "link_site": "https://s.shopee.com.br/qmCfvWRA4"
-    },
-    "18997458735": {
+    "22099285853": {
       "nota": 48,
       "avaliacao": 4.8,
-      "link_site": "https://s.shopee.com.br/9AR2YWnq4x"
+      "link_site": "https://s.shopee.com.br/8poXCC4vjZ"
     },
-    "22497317265": {
-      "nota": 46,
-      "avaliacao": 4.7,
-      "link_site": "https://s.shopee.com.br/2qWz0qzUPu"
-    },
-    "23499011933": {
-      "nota": 45,
-      "avaliacao": 4.7,
-      "link_site": "https://s.shopee.com.br/4qI3OWnc8K"
-    },
-    "58216412938": {
-      "nota": 50,
-      "avaliacao": 4.8,
-      "link_site": "https://s.shopee.com.br/2VuN9kxTCV"
-    },
-    "20798026236": {
-      "nota": 47,
-      "avaliacao": 4.8,
-      "link_site": "https://s.shopee.com.br/qludBBdmI"
-    },
-    "22393975400": {
-      "nota": 64,
-      "avaliacao": 4.9,
-      "link_site": "https://s.shopee.com.br/1CndeEkCt"
-    },
-    "22598826303": {
-      "nota": 39,
-      "avaliacao": 4.8,
-      "link_site": "https://s.shopee.com.br/8fUlxZm59f"
-    },
-    "43050661409": {
-      "nota": 50,
-      "avaliacao": 5.0,
-      "link_site": "https://s.shopee.com.br/2Vu8cFDxQy"
-    },
-    "58250947403": {
-      "nota": 62,
-      "avaliacao": 4.8,
-      "link_site": "https://s.shopee.com.br/8KrvYxrPJn"
-    },
-    "23398082837": {
-      "nota": 43,
-      "avaliacao": 4.9,
-      "link_site": "https://s.shopee.com.br/6L6rBI8ETJ"
-    },
-    "23898672363": {
-      "nota": 46,
-      "avaliacao": 4.8,
-      "link_site": "https://s.shopee.com.br/AAJZkKpAfD"
-    },
-    "58269435813": {
-      "nota": 43,
-      "avaliacao": 4.9,
-      "link_site": "https://s.shopee.com.br/6L6rBICDgj"
-    },
-    "20797920124": {
-      "nota": 43,
-      "avaliacao": 4.9,
-      "link_site": "https://s.shopee.com.br/70Mcu73DB4"
-    },
-    "23798021556": {
-      "nota": 43,
-      "avaliacao": 4.9,
-      "link_site": "https://s.shopee.com.br/30qPDATJDx"
-    },
-    "23994837393": {
+    "18298157728": {
       "nota": 54,
       "avaliacao": 4.8,
-      "link_site": "https://s.shopee.com.br/3qPoFS30tj"
+      "link_site": "https://s.shopee.com.br/8AYVMdoWnC"
     },
-    "22699543344": {
-      "nota": 53,
-      "avaliacao": 4.9,
-      "link_site": "https://s.shopee.com.br/7KzON8HYZk"
-    },
-    "58204231335": {
-      "nota": 38,
-      "avaliacao": 4.8,
-      "link_site": "https://s.shopee.com.br/6AnQyzQSw6"
-    },
-    "46961279852": {
-      "nota": 52,
-      "avaliacao": 4.8,
-      "link_site": "https://s.shopee.com.br/9KkSkqDfgX"
-    },
-    "58212351660": {
-      "nota": 62,
-      "avaliacao": 4.8,
-      "link_site": "https://s.shopee.com.br/70MXyWNIGS"
-    },
-    "43078858558": {
+    "19899866990": {
       "nota": 47,
       "avaliacao": 4.8,
-      "link_site": "https://s.shopee.com.br/BWDpzmQo6"
+      "link_site": "https://s.shopee.com.br/20xs1JGP1C"
     },
-    "43831244046": {
-      "nota": 47,
-      "avaliacao": 4.8,
-      "link_site": "https://s.shopee.com.br/8KsF2OzYSj"
-    },
-    "50168767939": {
-      "nota": 49,
-      "avaliacao": 4.9,
-      "link_site": "https://s.shopee.com.br/6q37mDwiH8"
-    },
-    "58213688315": {
-      "nota": 45,
-      "avaliacao": 4.8,
-      "link_site": "https://s.shopee.com.br/7AfyAq0FxY"
-    },
-    "58204923624": {
-      "nota": 52,
-      "avaliacao": 4.9,
-      "link_site": "https://s.shopee.com.br/907cMCxg1z"
-    },
-    "58252755237": {
-      "nota": 34,
-      "avaliacao": 4.9,
-      "link_site": "https://s.shopee.com.br/5frTrVIqj5"
-    },
-    "58210059414": {
-      "nota": 65,
-      "avaliacao": 4.9,
-      "link_site": "https://s.shopee.com.br/5AvDGaPI3P"
-    },
-    "22394833120": {
-      "nota": 45,
-      "avaliacao": 5.0,
-      "oficial": true,
-      "link_site": "https://s.shopee.com.br/gSUQtl05y"
-    },
-    "23094807799": {
-      "nota": 57,
-      "avaliacao": 5.0,
-      "oficial": true,
-      "link_site": "https://s.shopee.com.br/3B9pPUfx2V"
-    },
-    "23694145234": {
-      "nota": 49,
-      "avaliacao": 4.8,
-      "link_site": "https://s.shopee.com.br/2BHIDewxSI"
-    },
-    "58216648204": {
-      "nota": 36,
-      "avaliacao": 4.5,
-      "link_site": "https://s.shopee.com.br/9V4AzqCuQf"
-    },
-    "45567953959": {
-      "nota": 59,
-      "avaliacao": 4.8,
-      "link_site": "https://s.shopee.com.br/6Anh9Xn9gg"
-    },
-    "45963749827": {
-      "nota": 59,
-      "avaliacao": 5.0,
-      "link_site": "https://s.shopee.com.br/5qAaaMEWkT"
-    },
-    "22192647025": {
-      "nota": 57,
+    "58210700708": {
+      "nota": 56,
       "avaliacao": 4.7,
-      "link_site": "https://s.shopee.com.br/3LTFblK3eC"
+      "link_site": "https://s.shopee.com.br/1qeRp0LMtM"
     },
-    "26980788215": {
-      "nota": 58,
-      "avaliacao": 5.0,
-      "link_site": "https://s.shopee.com.br/7pvey26ul7"
-    },
-    "55666184367": {
-      "nota": 55,
-      "avaliacao": 5.0,
-      "link_site": "https://s.shopee.com.br/LpfoTtqzz"
-    },
-    "22993693932": {
-      "nota": 35,
+    "23393930670": {
+      "nota": 49,
       "avaliacao": 4.8,
-      "link_site": "https://s.shopee.com.br/4qI3OZD4CN"
-    },
-    "22193197244": {
-      "nota": 35,
-      "avaliacao": 4.6,
-      "link_site": "https://s.shopee.com.br/1gL1ckOmHu"
+      "oficial": true,
+      "link_site": "https://s.shopee.com.br/1W1wSifeBC"
     },
     "23597689185": {
       "nota": 41,
@@ -673,30 +512,273 @@
       "avaliacao": 4.6,
       "link_site": "https://s.shopee.com.br/4VfCzy58HB"
     },
-    "58255940256": {
-      "nota": 41,
+    "58211169130": {
+      "nota": 42,
+      "avaliacao": 4.6,
+      "link_site": "https://s.shopee.com.br/9Kknn7TQPG"
+    },
+    "22393975400": {
+      "nota": 64,
       "avaliacao": 4.9,
-      "link_site": "https://s.shopee.com.br/6AnRosFfi5"
+      "link_site": "https://s.shopee.com.br/1CndeEkCt"
+    },
+    "22598826303": {
+      "nota": 39,
+      "avaliacao": 4.8,
+      "link_site": "https://s.shopee.com.br/8fUlxZm59f"
+    },
+    "43050661409": {
+      "nota": 50,
+      "avaliacao": 5.0,
+      "link_site": "https://s.shopee.com.br/2Vu8cFDxQy"
+    },
+    "58250947403": {
+      "nota": 62,
+      "avaliacao": 4.8,
+      "link_site": "https://s.shopee.com.br/8KrvYxrPJn"
+    },
+    "23798021556": {
+      "nota": 43,
+      "avaliacao": 4.9,
+      "link_site": "https://s.shopee.com.br/30qPDATJDx"
+    },
+    "23994837393": {
+      "nota": 54,
+      "avaliacao": 4.8,
+      "link_site": "https://s.shopee.com.br/3qPoFS30tj"
+    },
+    "22699543344": {
+      "nota": 53,
+      "avaliacao": 4.9,
+      "link_site": "https://s.shopee.com.br/7KzON8HYZk"
+    },
+    "58204231335": {
+      "nota": 38,
+      "avaliacao": 4.8,
+      "link_site": "https://s.shopee.com.br/6AnQyzQSw6"
+    },
+    "46961279852": {
+      "nota": 40,
+      "avaliacao": 4.8,
+      "link_site": "https://s.shopee.com.br/9KkSkqDfgX"
+    },
+    "58212351660": {
+      "nota": 61,
+      "avaliacao": 4.8,
+      "link_site": "https://s.shopee.com.br/70MXyWNIGS"
+    },
+    "16404033482": {
+      "nota": 57,
+      "avaliacao": 4.8,
+      "link_site": "https://s.shopee.com.br/9ph4O2nWLi"
+    },
+    "43078858558": {
+      "nota": 36,
+      "avaliacao": 4.8,
+      "link_site": "https://s.shopee.com.br/BWDpzmQo6"
     },
     "18999562267": {
-      "nota": 38,
+      "nota": 42,
       "avaliacao": 4.9,
       "link_site": "https://s.shopee.com.br/6VQHNbXaFc"
     },
     "58252023833": {
-      "nota": 40,
+      "nota": 44,
       "avaliacao": 4.9,
       "link_site": "https://s.shopee.com.br/4VfHvWYesa"
     },
     "58211744474": {
-      "nota": 48,
+      "nota": 51,
       "avaliacao": 4.6,
       "link_site": "https://s.shopee.com.br/907uOx0o6E"
     },
-    "22497416636": {
-      "nota": 44,
+    "23795144458": {
+      "nota": 45,
+      "avaliacao": 4.9,
+      "link_site": "https://s.shopee.com.br/W9PGtaO7R"
+    },
+    "53815909753": {
+      "nota": 62,
+      "avaliacao": 4.9,
+      "link_site": "https://s.shopee.com.br/70MXyYe9bE"
+    },
+    "18999727561": {
+      "nota": 47,
+      "avaliacao": 4.9,
+      "oficial": true,
+      "link_site": "https://s.shopee.com.br/7VIoZTgeLq"
+    },
+    "22798837017": {
+      "nota": 35,
+      "avaliacao": 4.8,
+      "link_site": "https://s.shopee.com.br/3LTFbp5AoL"
+    },
+    "20098316406": {
+      "nota": 60,
+      "avaliacao": 4.7,
+      "link_site": "https://s.shopee.com.br/1gL8Q9Li1s"
+    },
+    "22394833120": {
+      "nota": 43,
+      "avaliacao": 5.0,
+      "oficial": true,
+      "link_site": "https://s.shopee.com.br/gSUQtl05y"
+    },
+    "23094807799": {
+      "nota": 45,
+      "avaliacao": 5.0,
+      "oficial": true,
+      "link_site": "https://s.shopee.com.br/3B9pPUfx2V"
+    },
+    "23899159653": {
+      "nota": 56,
+      "avaliacao": 4.8,
+      "link_site": "https://s.shopee.com.br/3qPWCim8zH"
+    },
+    "58267133232": {
+      "nota": 63,
+      "avaliacao": 4.9,
+      "link_site": "https://s.shopee.com.br/6VQHNcXaoT"
+    },
+    "58215279978": {
+      "nota": 59,
+      "avaliacao": 4.9,
+      "link_site": "https://s.shopee.com.br/5VXkBmbT4T"
+    },
+    "23999431820": {
+      "nota": 40,
+      "avaliacao": 4.5,
+      "link_site": "https://s.shopee.com.br/40j7oj9YV7"
+    },
+    "23497594302": {
+      "nota": 50,
+      "avaliacao": 5.0,
+      "link_site": "https://s.shopee.com.br/3g660M5zd5"
+    },
+    "21099546181": {
+      "nota": 47,
+      "avaliacao": 5.0,
+      "link_site": "https://s.shopee.com.br/40iwOy8iAi"
+    },
+    "22998913894": {
+      "nota": 58,
       "avaliacao": 4.6,
-      "link_site": "https://s.shopee.com.br/2gDiecAEZq"
+      "link_site": "https://s.shopee.com.br/A009Xzls3V"
+    },
+    "58255168911": {
+      "nota": 50,
+      "avaliacao": 4.8,
+      "link_site": "https://s.shopee.com.br/3LTR1T4aB6"
+    },
+    "58064800976": {
+      "nota": 48,
+      "avaliacao": 4.9,
+      "link_site": "https://s.shopee.com.br/2gDh41SzTW"
+    },
+    "13947316032": {
+      "nota": 47,
+      "avaliacao": 4.8,
+      "link_site": "https://s.shopee.com.br/7fcEllxXMC"
+    },
+    "22098082869": {
+      "nota": 55,
+      "avaliacao": 4.9,
+      "link_site": "https://s.shopee.com.br/qmCfvWRA4"
+    },
+    "18997458735": {
+      "nota": 48,
+      "avaliacao": 4.8,
+      "link_site": "https://s.shopee.com.br/9AR2YWnq4x"
+    },
+    "22497317265": {
+      "nota": 38,
+      "avaliacao": 4.7,
+      "link_site": "https://s.shopee.com.br/2qWz0qzUPu"
+    },
+    "23499011933": {
+      "nota": 48,
+      "avaliacao": 4.7,
+      "link_site": "https://s.shopee.com.br/4qI3OWnc8K"
+    },
+    "58216412938": {
+      "nota": 53,
+      "avaliacao": 4.8,
+      "link_site": "https://s.shopee.com.br/2VuN9kxTCV"
+    },
+    "20798026236": {
+      "nota": 50,
+      "avaliacao": 4.8,
+      "link_site": "https://s.shopee.com.br/qludBBdmI"
+    },
+    "23398082837": {
+      "nota": 43,
+      "avaliacao": 4.9,
+      "link_site": "https://s.shopee.com.br/6L6rBI8ETJ"
+    },
+    "23898672363": {
+      "nota": 46,
+      "avaliacao": 4.8,
+      "link_site": "https://s.shopee.com.br/AAJZkKpAfD"
+    },
+    "58269435813": {
+      "nota": 43,
+      "avaliacao": 4.9,
+      "link_site": "https://s.shopee.com.br/6L6rBICDgj"
+    },
+    "20797920124": {
+      "nota": 43,
+      "avaliacao": 4.9,
+      "link_site": "https://s.shopee.com.br/70Mcu73DB4"
+    },
+    "50168767939": {
+      "nota": 49,
+      "avaliacao": 4.9,
+      "link_site": "https://s.shopee.com.br/6q37mDwiH8"
+    },
+    "58213688315": {
+      "nota": 45,
+      "avaliacao": 4.8,
+      "link_site": "https://s.shopee.com.br/7AfyAq0FxY"
+    },
+    "58204923624": {
+      "nota": 52,
+      "avaliacao": 4.9,
+      "link_site": "https://s.shopee.com.br/907cMCxg1z"
+    },
+    "58252755237": {
+      "nota": 34,
+      "avaliacao": 4.9,
+      "link_site": "https://s.shopee.com.br/5frTrVIqj5"
+    },
+    "45963749827": {
+      "nota": 59,
+      "avaliacao": 5.0,
+      "link_site": "https://s.shopee.com.br/5qAaaMEWkT"
+    },
+    "22192647025": {
+      "nota": 57,
+      "avaliacao": 4.7,
+      "link_site": "https://s.shopee.com.br/3LTFblK3eC"
+    },
+    "26980788215": {
+      "nota": 58,
+      "avaliacao": 5.0,
+      "link_site": "https://s.shopee.com.br/7pvey26ul7"
+    },
+    "55666184367": {
+      "nota": 55,
+      "avaliacao": 5.0,
+      "link_site": "https://s.shopee.com.br/LpfoTtqzz"
+    },
+    "22993693932": {
+      "nota": 36,
+      "avaliacao": 4.8,
+      "link_site": "https://s.shopee.com.br/4qI3OZD4CN"
+    },
+    "22193197244": {
+      "nota": 35,
+      "avaliacao": 4.6,
+      "link_site": "https://s.shopee.com.br/1gL1ckOmHu"
     },
     "58254948793": {
       "nota": 51,
@@ -758,47 +840,6 @@
       "avaliacao": 4.9,
       "link_site": "https://s.shopee.com.br/5qAaaPeC9X"
     },
-    "53815909753": {
-      "nota": 62,
-      "avaliacao": 4.9,
-      "link_site": "https://s.shopee.com.br/70MXyYe9bE"
-    },
-    "18999727561": {
-      "nota": 47,
-      "avaliacao": 4.9,
-      "oficial": true,
-      "link_site": "https://s.shopee.com.br/7VIoZTgeLq"
-    },
-    "22798837017": {
-      "nota": 35,
-      "avaliacao": 4.8,
-      "link_site": "https://s.shopee.com.br/3LTFbp5AoL"
-    },
-    "20098316406": {
-      "nota": 60,
-      "avaliacao": 4.7,
-      "link_site": "https://s.shopee.com.br/1gL8Q9Li1s"
-    },
-    "19698719773": {
-      "nota": 51,
-      "avaliacao": 4.8,
-      "link_site": "https://s.shopee.com.br/7AfyAn5wAG"
-    },
-    "58200266623": {
-      "nota": 40,
-      "avaliacao": 4.9,
-      "link_site": "https://s.shopee.com.br/3Vmfo3NoW8"
-    },
-    "22093928992": {
-      "nota": 49,
-      "avaliacao": 4.8,
-      "link_site": "https://s.shopee.com.br/1W1bQNZpNp"
-    },
-    "22493344923": {
-      "nota": 49,
-      "avaliacao": 4.9,
-      "link_site": "https://s.shopee.com.br/3qPWCfMxSS"
-    },
     "58265157481": {
       "nota": 59,
       "avaliacao": 4.5,
@@ -810,12 +851,12 @@
       "link_site": "https://s.shopee.com.br/115KpSy4c2"
     },
     "22298759200": {
-      "nota": 51,
+      "nota": 52,
       "avaliacao": 4.7,
       "link_site": "https://s.shopee.com.br/AKd6k2OmVf"
     },
     "22197745981": {
-      "nota": 47,
+      "nota": 48,
       "avaliacao": 4.5,
       "link_site": "https://s.shopee.com.br/6q3KmnmpE5"
     },
@@ -859,38 +900,23 @@
       "avaliacao": 5.0,
       "link_site": "https://s.shopee.com.br/5frHBSPMR5"
     },
-    "18298157728": {
-      "nota": 54,
-      "avaliacao": 4.8,
-      "link_site": "https://s.shopee.com.br/8AYVMdoWnC"
-    },
-    "19899866990": {
-      "nota": 47,
-      "avaliacao": 4.8,
-      "link_site": "https://s.shopee.com.br/20xs1JGP1C"
-    },
-    "58210700708": {
-      "nota": 56,
-      "avaliacao": 4.7,
-      "link_site": "https://s.shopee.com.br/1qeRp0LMtM"
-    },
     "22197716365": {
       "nota": 48,
       "avaliacao": 4.9,
       "link_site": "https://s.shopee.com.br/1CnddRw4s"
     },
     "23693567950": {
-      "nota": 52,
+      "nota": 53,
       "avaliacao": 4.9,
       "link_site": "https://s.shopee.com.br/50bTapQyqG"
     },
     "19198263682": {
-      "nota": 47,
+      "nota": 48,
       "avaliacao": 4.7,
       "link_site": "https://s.shopee.com.br/6q37mCK0A0"
     },
     "20799091918": {
-      "nota": 54,
+      "nota": 55,
       "avaliacao": 4.8,
       "link_site": "https://s.shopee.com.br/9V3sx6IAQt"
     },
@@ -918,26 +944,6 @@
       "nota": 50,
       "avaliacao": 4.9,
       "link_site": "https://s.shopee.com.br/7pvey4Aqhi"
-    },
-    "58215279978": {
-      "nota": 59,
-      "avaliacao": 4.9,
-      "link_site": "https://s.shopee.com.br/5VXkBmbT4T"
-    },
-    "58267133232": {
-      "nota": 63,
-      "avaliacao": 4.9,
-      "link_site": "https://s.shopee.com.br/6VQHNcXaoT"
-    },
-    "23899159653": {
-      "nota": 56,
-      "avaliacao": 4.8,
-      "link_site": "https://s.shopee.com.br/3qPWCim8zH"
-    },
-    "23999431820": {
-      "nota": 40,
-      "avaliacao": 4.5,
-      "link_site": "https://s.shopee.com.br/40j7oj9YV7"
     },
     "52307248393": {
       "nota": 41,
@@ -1035,7 +1041,7 @@
       "link_site": "https://s.shopee.com.br/907cMFRb8e"
     },
     "58212667892": {
-      "nota": 47,
+      "nota": 48,
       "avaliacao": 4.9,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/5VXkBoevHF"
@@ -1050,7 +1056,7 @@
       "nota": 8
     },
     "18499319393": {
-      "nota": 52,
+      "nota": 51,
       "avaliacao": 4.9,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/A009Y5WagA"
@@ -1074,7 +1080,7 @@
       "link_site": "https://s.shopee.com.br/9KkSkrhzvO"
     },
     "58270168537": {
-      "nota": 53,
+      "nota": 54,
       "avaliacao": 5.0,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/7AfyAsuESX"
@@ -1141,7 +1147,7 @@
       "link_site": "https://s.shopee.com.br/A009Y6Rr6t"
     },
     "53315934582": {
-      "nota": 46,
+      "nota": 45,
       "avaliacao": 4.9,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/1BOl1s3TG5"
@@ -1153,7 +1159,7 @@
       "link_site": "https://s.shopee.com.br/2qWz0w20Xd"
     },
     "45114525361": {
-      "nota": 44,
+      "nota": 43,
       "avaliacao": 4.9,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/7pvey7mtI8"
@@ -1165,7 +1171,7 @@
       "link_site": "https://s.shopee.com.br/6AnQz3xyks"
     },
     "23299256301": {
-      "nota": 38,
+      "nota": 39,
       "avaliacao": 5.0,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/8fUlxeoShe"
@@ -1218,7 +1224,7 @@
       "link_site": "https://s.shopee.com.br/5qAaaSLJca"
     },
     "54860509865": {
-      "nota": 49,
+      "nota": 47,
       "avaliacao": 5.0,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/2BHIDidbaF"
@@ -1242,7 +1248,7 @@
       "link_site": "https://s.shopee.com.br/4fydCKG8nA"
     },
     "58216807296": {
-      "nota": 42,
+      "nota": 43,
       "avaliacao": 5.0,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/30qPDGMpWq"
@@ -1254,7 +1260,7 @@
       "link_site": "https://s.shopee.com.br/4fydCKKsvz"
     },
     "58202227716": {
-      "nota": 45,
+      "nota": 46,
       "avaliacao": 4.9,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/60U0mmxSkg"
@@ -1266,7 +1272,7 @@
       "link_site": "https://s.shopee.com.br/3B9pPaHSao"
     },
     "41984769263": {
-      "nota": 57,
+      "nota": 45,
       "avaliacao": 4.8,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/40iwP7EDgs"
@@ -1278,7 +1284,7 @@
       "link_site": "https://s.shopee.com.br/1LiBEDSlpR"
     },
     "58214867939": {
-      "nota": 49,
+      "nota": 48,
       "avaliacao": 4.7,
       "link_site": "https://s.shopee.com.br/4VfD03BytC"
     },
@@ -1294,19 +1300,19 @@
       "link_site": "https://s.shopee.com.br/BWEfvfJ0O"
     },
     "43985198558": {
-      "nota": 71,
+      "nota": 72,
       "avaliacao": 5.0,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/gSVGqmGof"
     },
     "58257535348": {
-      "nota": 65,
+      "nota": 64,
       "avaliacao": 4.9,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/5LEKpQU1XA"
     },
     "58261537400": {
-      "nota": 66,
+      "nota": 65,
       "avaliacao": 4.9,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/7Ag1UPU08o"
@@ -1317,7 +1323,7 @@
       "link_site": "https://s.shopee.com.br/7VItV6YTdq"
     },
     "48950769608": {
-      "nota": 66,
+      "nota": 67,
       "avaliacao": 4.9,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/7Ag36UecxD"
@@ -1329,7 +1335,7 @@
       "link_site": "https://s.shopee.com.br/7pvjtigLp7"
     },
     "40084160591": {
-      "nota": 59,
+      "nota": 60,
       "avaliacao": 4.9,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/7VIvMvbt7Q"
@@ -1370,7 +1376,7 @@
       "link_site": "https://s.shopee.com.br/qm2sk2gEK"
     },
     "46850271874": {
-      "nota": 57,
+      "nota": 56,
       "avaliacao": 4.8,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/20y0Gt2hsJ"
@@ -1392,21 +1398,16 @@
       "link_site": "https://s.shopee.com.br/2LatpjaHdx"
     },
     "23292849464": {
-      "nota": 65,
+      "nota": 64,
       "avaliacao": 4.9,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/20y520C0OK"
     },
     "43883853910": {
-      "nota": 59,
+      "nota": 58,
       "avaliacao": 4.7,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/3BA3x4se5x"
-    },
-    "46401220753": {
-      "nota": 54,
-      "avaliacao": 4.9,
-      "link_site": "https://s.shopee.com.br/6Anh9eoesy"
     },
     "22092856234": {
       "nota": 61,
@@ -1414,13 +1415,8 @@
       "oficial": true,
       "link_site": "https://s.shopee.com.br/3BA5a904zG"
     },
-    "29492638471": {
-      "nota": 53,
-      "avaliacao": 4.9,
-      "link_site": "https://s.shopee.com.br/7KzeXnoga0"
-    },
     "23593592282": {
-      "nota": 39,
+      "nota": 41,
       "avaliacao": 4.9,
       "link_site": "https://s.shopee.com.br/8AYlXKlNQ0"
     },
@@ -1440,30 +1436,15 @@
       "avaliacao": 4.6,
       "link_site": "https://s.shopee.com.br/115csKpEwb"
     },
-    "21799594072": {
-      "nota": 36,
-      "avaliacao": 4.9,
-      "link_site": "https://s.shopee.com.br/9ph1OZQ4G1"
-    },
-    "58212813083": {
-      "nota": 33,
-      "avaliacao": 4.9,
-      "link_site": "https://s.shopee.com.br/7fcWoad3ky"
-    },
     "23698767559": {
-      "nota": 38,
+      "nota": 40,
       "avaliacao": 4.9,
       "link_site": "https://s.shopee.com.br/6Anj1piQWm"
     },
     "20399893141": {
-      "nota": 39,
+      "nota": 40,
       "avaliacao": 4.8,
       "link_site": "https://s.shopee.com.br/gSnuPZSbh"
-    },
-    "58266866818": {
-      "nota": 30,
-      "avaliacao": 4.9,
-      "link_site": "https://s.shopee.com.br/8VBfEo5dj4"
     },
     "17288420955": {
       "nota": 54,
@@ -1474,11 +1455,6 @@
       "nota": 53,
       "avaliacao": 4.8,
       "link_site": "https://s.shopee.com.br/7KzhqfJ19c"
-    },
-    "58257199429": {
-      "nota": 40,
-      "avaliacao": 4.9,
-      "link_site": "https://s.shopee.com.br/qmE6ihlN2"
     },
     "56502417637": {
       "nota": 71,
@@ -1491,10 +1467,41 @@
       "avaliacao": 4.8,
       "link_site": "https://s.shopee.com.br/5VY3fIYnSO"
     },
-    "22394179727": {
-      "nota": 31,
+    "57871390027": {
+      "nota": 60,
+      "avaliacao": 5.0,
+      "oficial": true,
+      "link_site": "https://s.shopee.com.br/4LM7q1su6G"
+    },
+    "58264071328": {
+      "nota": 33,
       "avaliacao": 4.9,
-      "link_site": "https://s.shopee.com.br/4LM6H9hV4k"
+      "link_site": "https://s.shopee.com.br/1W1wSp3l8E"
+    },
+    "58220969009": {
+      "nota": 54,
+      "avaliacao": 5.0,
+      "link_site": "https://s.shopee.com.br/5VY5EAsvnD"
+    },
+    "18199595185": {
+      "nota": 59,
+      "avaliacao": 4.8,
+      "link_site": "https://s.shopee.com.br/20yD3kAAr5"
+    },
+    "21699678046": {
+      "nota": 43,
+      "avaliacao": 4.8,
+      "link_site": "https://s.shopee.com.br/BWYsNHUvX"
+    },
+    "23098123100": {
+      "nota": 28,
+      "avaliacao": 4.8,
+      "link_site": "https://s.shopee.com.br/AUwlBMihD7"
+    },
+    "58221832093": {
+      "nota": 31,
+      "avaliacao": 4.8,
+      "link_site": "https://s.shopee.com.br/7AgJDEvFRd"
     }
   }
 }
