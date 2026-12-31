@@ -1540,16 +1540,28 @@
     ],
     "items": [
       {
+        "id": "MLB4408547152",
+        "shortName": "Apple iPhone 15 (128 GB) - Azul",
+        "store": "Mercado Livre",
+        "affiliateUrl": "https://meli.la/2fjdF1E",
+        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp",
+        "detailUrl": "/oferta/mlb4408547152/",
+        "price": 3737.0,
+        "priceText": "R$ 3.737,00",
+        "priceCheckedAt": "2026-12-31T11:41:29+00:00",
+        "priceCheckedText": "31/12/2026 às 08h41"
+      },
+      {
         "id": "MLB3931271317",
         "shortName": "Apple iPhone 16 (128 GB) - Verde-acinzentado",
         "store": "Mercado Livre",
         "affiliateUrl": "https://meli.la/2rdCTEV",
         "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_687325-MLA96079610055_102025-O.webp",
         "detailUrl": "/oferta/mlb3931271317/",
-        "price": 4965.0,
-        "priceText": "R$ 4.965,00",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
+        "price": 5002.0,
+        "priceText": "R$ 5.002,00",
+        "priceCheckedAt": "2026-12-31T11:41:29+00:00",
+        "priceCheckedText": "31/12/2026 às 08h41"
       },
       {
         "id": "MLB6472092088",
@@ -1560,8 +1572,8 @@
         "detailUrl": "/oferta/mlb6472092088/",
         "price": 31.09,
         "priceText": "R$ 31,09",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
+        "priceCheckedAt": "2026-12-31T11:41:29+00:00",
+        "priceCheckedText": "31/12/2026 às 08h41"
       },
       {
         "id": "MLB6618891208",
@@ -1572,8 +1584,8 @@
         "detailUrl": "/oferta/mlb6618891208/",
         "price": 51.25,
         "priceText": "R$ 51,25",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
+        "priceCheckedAt": "2026-12-31T11:41:29+00:00",
+        "priceCheckedText": "31/12/2026 às 08h41"
       },
       {
         "id": "MLB4171634813",
@@ -1584,8 +1596,8 @@
         "detailUrl": "/oferta/mlb4171634813/",
         "price": 44.0,
         "priceText": "R$ 44,00",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
+        "priceCheckedAt": "2026-12-31T11:41:29+00:00",
+        "priceCheckedText": "31/12/2026 às 08h41"
       },
       {
         "id": "MLB4887696253",
@@ -1596,20 +1608,8 @@
         "detailUrl": "/oferta/mlb4887696253/",
         "price": 20.97,
         "priceText": "R$ 20,97",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
-      },
-      {
-        "id": "MLB4408547152",
-        "shortName": "Apple iPhone 15 (128 GB) - Azul",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/2fjdF1E",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp",
-        "detailUrl": "/oferta/mlb4408547152/",
-        "price": 3737.0,
-        "priceText": "R$ 3.737,00",
-        "priceCheckedAt": "2026-12-30T10:02:00+00:00",
-        "priceCheckedText": "30/12/2026 às 07h02"
+        "priceCheckedAt": "2026-12-31T11:41:29+00:00",
+        "priceCheckedText": "31/12/2026 às 08h41"
       },
       {
         "id": "MLB4079715491",
@@ -1731,8 +1731,8 @@
         "detailUrl": "/oferta/mlb5381954840/",
         "price": 61.0,
         "priceText": "R$ 61,00",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
+        "priceCheckedAt": "2026-12-31T11:41:29+00:00",
+        "priceCheckedText": "31/12/2026 às 08h41"
       },
       {
         "id": "MLB4235386613",
@@ -1743,8 +1743,8 @@
         "detailUrl": "/oferta/mlb4235386613/",
         "price": 505.0,
         "priceText": "R$ 505,00",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
+        "priceCheckedAt": "2026-12-31T11:41:29+00:00",
+        "priceCheckedText": "31/12/2026 às 08h41"
       },
       {
         "id": "MLB5559182464",
@@ -1755,8 +1755,8 @@
         "detailUrl": "/oferta/mlb5559182464/",
         "price": 57.67,
         "priceText": "R$ 57,67",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
+        "priceCheckedAt": "2026-12-31T11:41:29+00:00",
+        "priceCheckedText": "31/12/2026 às 08h41"
       },
       {
         "id": "MLB5619970196",
@@ -1767,8 +1767,8 @@
         "detailUrl": "/oferta/mlb5619970196/",
         "price": 24.99,
         "priceText": "R$ 24,99",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
+        "priceCheckedAt": "2026-12-31T11:41:29+00:00",
+        "priceCheckedText": "31/12/2026 às 08h41"
       },
       {
         "id": "MLB4609951889",
@@ -1779,8 +1779,8 @@
         "detailUrl": "/oferta/mlb4609951889/",
         "price": 68.1,
         "priceText": "R$ 68,10",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
+        "priceCheckedAt": "2026-12-31T11:41:29+00:00",
+        "priceCheckedText": "31/12/2026 às 08h41"
       },
       {
         "id": "MLB5378454342",
@@ -1791,8 +1791,8 @@
         "detailUrl": "/oferta/mlb5378454342/",
         "price": 159.0,
         "priceText": "R$ 159,00",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
+        "priceCheckedAt": "2026-12-31T11:41:29+00:00",
+        "priceCheckedText": "31/12/2026 às 08h41"
       },
       {
         "id": "MLB4508706691",
@@ -1803,8 +1803,8 @@
         "detailUrl": "/oferta/mlb4508706691/",
         "price": 487.99,
         "priceText": "R$ 487,99",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
+        "priceCheckedAt": "2026-12-31T11:41:29+00:00",
+        "priceCheckedText": "31/12/2026 às 08h41"
       },
       {
         "id": "MLB7477193852",
@@ -1842,8 +1842,8 @@
         "detailUrl": "/oferta/mlb4415801503/",
         "price": 29.99,
         "priceText": "R$ 29,99",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
+        "priceCheckedAt": "2026-12-31T11:41:29+00:00",
+        "priceCheckedText": "31/12/2026 às 08h41"
       },
       {
         "id": "MLB4027229133",
@@ -1854,20 +1854,8 @@
         "detailUrl": "/oferta/mlb4027229133/",
         "price": 1799.0,
         "priceText": "R$ 1.799,00",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
-      },
-      {
-        "id": "MLB5765125576",
-        "shortName": "Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E Camera",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/2zfQjut",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_793349-MLA91806774304_092025-AB.webp",
-        "detailUrl": "/oferta/mlb5765125576/",
-        "price": 894.06,
-        "priceText": "R$ 894,06",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
+        "priceCheckedAt": "2026-12-31T11:41:29+00:00",
+        "priceCheckedText": "31/12/2026 às 08h41"
       },
       {
         "id": "MLB6287289882",
@@ -1878,8 +1866,20 @@
         "detailUrl": "/oferta/mlb6287289882/",
         "price": 5698.0,
         "priceText": "R$ 5.698,00",
-        "priceCheckedAt": "2026-12-30T22:59:51+00:00",
-        "priceCheckedText": "30/12/2026 às 19h59"
+        "priceCheckedAt": "2026-12-31T11:41:29+00:00",
+        "priceCheckedText": "31/12/2026 às 08h41"
+      },
+      {
+        "id": "MLB5765125576",
+        "shortName": "Smartphone Motorola Moto G06 - 256gb 4gb Ram + 8gb Ram Boost, E Camera",
+        "store": "Mercado Livre",
+        "affiliateUrl": "https://meli.la/2zfQjut",
+        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_793349-MLA91806774304_092025-AB.webp",
+        "detailUrl": "/oferta/mlb5765125576/",
+        "price": 894.06,
+        "priceText": "R$ 894,06",
+        "priceCheckedAt": "2026-12-31T11:41:29+00:00",
+        "priceCheckedText": "31/12/2026 às 08h41"
       },
       {
         "id": "MLB6064737210",
@@ -2079,8 +2079,8 @@
         "detailUrl": "/oferta/mlb5811879470/",
         "price": 59.9,
         "priceText": "R$ 59,90",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
+        "priceCheckedAt": "2026-12-31T11:41:29+00:00",
+        "priceCheckedText": "31/12/2026 às 08h41"
       },
       {
         "id": "MLB4595951147",
@@ -2091,8 +2091,8 @@
         "detailUrl": "/oferta/mlb4595951147/",
         "price": 19.29,
         "priceText": "R$ 19,29",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
+        "priceCheckedAt": "2026-12-31T11:41:29+00:00",
+        "priceCheckedText": "31/12/2026 às 08h41"
       },
       {
         "id": "MLB4032151473",
@@ -2103,8 +2103,8 @@
         "detailUrl": "/oferta/mlb4032151473/",
         "price": 19.0,
         "priceText": "R$ 19,00",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
+        "priceCheckedAt": "2026-12-31T11:41:29+00:00",
+        "priceCheckedText": "31/12/2026 às 08h41"
       },
       {
         "id": "MLB6501175600",
@@ -2547,8 +2547,8 @@
         "detailUrl": "/oferta/mlb4559210619/",
         "price": 55.27,
         "priceText": "R$ 55,27",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
+        "priceCheckedAt": "2026-12-31T11:41:29+00:00",
+        "priceCheckedText": "31/12/2026 às 08h41"
       },
       {
         "id": "MLB4422182615",
@@ -2559,8 +2559,8 @@
         "detailUrl": "/oferta/mlb4422182615/",
         "price": 219.99,
         "priceText": "R$ 219,99",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
+        "priceCheckedAt": "2026-12-31T11:41:29+00:00",
+        "priceCheckedText": "31/12/2026 às 08h41"
       },
       {
         "id": "MLB5720245564",
@@ -2571,8 +2571,8 @@
         "detailUrl": "/oferta/mlb5720245564/",
         "price": 1859.0,
         "priceText": "R$ 1.859,00",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
+        "priceCheckedAt": "2026-12-31T11:41:29+00:00",
+        "priceCheckedText": "31/12/2026 às 08h41"
       },
       {
         "id": "MLB6739753074",
