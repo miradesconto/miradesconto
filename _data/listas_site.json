@@ -197,6 +197,18 @@
         "priceCheckedText": "31/12/2026 às 04h11"
       },
       {
+        "id": "shopee-58262386663",
+        "itemId": "58262386663",
+        "shortName": "Mouse Gamer H'Maston MS10 RGB Sem Fio 2.4G Bluetooth Recarregável PC",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/1gLOGVdqGO",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134211-820mb-mvws2xc4czr5df",
+        "price": 32.99,
+        "priceText": "a partir de R$ 32,99",
+        "priceCheckedAt": "2026-12-31T18:53:59.040700+00:00",
+        "priceCheckedText": "31/12/2026 às 15h53"
+      },
+      {
         "id": "shopee-22395055369",
         "itemId": "22395055369",
         "shortName": "Suporte de Parede para Headset Fone de Ouvido Gamer Organizador",
@@ -289,18 +301,6 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zuj-mifyfx5pv9q894",
         "price": 378.81,
         "priceText": "R$ 378,81",
-        "priceCheckedAt": "2026-12-31T07:11:28+00:00",
-        "priceCheckedText": "31/12/2026 às 04h11"
-      },
-      {
-        "id": "shopee-22993137625",
-        "itemId": "22993137625",
-        "shortName": "Headset Gamer Fone ouvido EPH222 preto/Vermelho Multimidia G-Fire",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/AAJgXpabW3",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdyd-lxlqlnlkh95r8e",
-        "price": 38.64,
-        "priceText": "R$ 38,64",
         "priceCheckedAt": "2026-12-31T07:11:28+00:00",
         "priceCheckedText": "31/12/2026 às 04h11"
       }
@@ -1050,9 +1050,33 @@
         "priceText": "a partir de R$ 16,69",
         "priceCheckedAt": "2026-12-31T07:11:28+00:00",
         "priceCheckedText": "31/12/2026 às 04h11"
+      },
+      {
+        "id": "shopee-23098883298",
+        "itemId": "23098883298",
+        "shortName": "Gato Molas Brinquedos Corda Tubulação Com Pena Primavera Elástico",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/3LTcFafkur",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mehd4mpjhszmf7",
+        "price": 11.6,
+        "priceText": "a partir de R$ 11,60",
+        "priceCheckedAt": "2026-12-31T18:54:15.420605+00:00",
+        "priceCheckedText": "31/12/2026 às 15h54"
+      },
+      {
+        "id": "shopee-58272871464",
+        "itemId": "58272871464",
+        "shortName": "LojaPata Tapete Silicone para Comedouro de Gato Antiderrapante À Prova",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/70MucK13Qr",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b0-mvfg9cl78oau16",
+        "price": 26.98,
+        "priceText": "R$ 26,98",
+        "priceCheckedAt": "2026-12-31T18:54:08.889584+00:00",
+        "priceCheckedText": "31/12/2026 às 15h54"
       }
     ],
-    "count": 9,
+    "count": 11,
     "thin": false
   },
   "viagem": {
@@ -1249,6 +1273,18 @@
         "priceCheckedText": "31/12/2026 às 04h11"
       },
       {
+        "id": "shopee-22597338162",
+        "itemId": "22597338162",
+        "shortName": "Necessaire bolsa viagem organizadora executivo unissex",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/5AvGQxPydC",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rce1-lrntuimqxmhqd9",
+        "price": 29.89,
+        "priceText": "R$ 29,89",
+        "priceCheckedAt": "2026-12-31T18:54:14.367951+00:00",
+        "priceCheckedText": "31/12/2026 às 15h54"
+      },
+      {
         "id": "shopee-23098123100",
         "itemId": "23098123100",
         "shortName": "Garrafa Térmica 900 ml parede dupla | personalizada com nome | bico",
@@ -1259,9 +1295,33 @@
         "priceText": "a partir de R$ 62,85",
         "priceCheckedAt": "2026-12-31T07:11:28+00:00",
         "priceCheckedText": "31/12/2026 às 04h11"
+      },
+      {
+        "id": "shopee-58260825926",
+        "itemId": "58260825926",
+        "shortName": "Garrafa Térmica Com Canudo 800ml espacial Quente & Frio Com Isolamento",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/3BAC3HkRhA",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-mpdb3aumrif5b1",
+        "price": 39.99,
+        "priceText": "a partir de R$ 39,99",
+        "priceCheckedAt": "2026-12-31T18:54:16.275137+00:00",
+        "priceCheckedText": "31/12/2026 às 15h54"
+      },
+      {
+        "id": "shopee-18199333225",
+        "itemId": "18199333225",
+        "shortName": "Garrafa Térmica 500ml Mundial Termolar Chá Café Leite",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/5LEgdGCDBL",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdxn-lze9jcglwdx0c2",
+        "price": 45.9,
+        "priceText": "R$ 45,90",
+        "priceCheckedAt": "2026-12-31T18:54:09.533558+00:00",
+        "priceCheckedText": "31/12/2026 às 15h54"
       }
     ],
-    "count": 16,
+    "count": 19,
     "thin": false
   },
   "volta-as-aulas": {
@@ -1358,9 +1418,21 @@
         "priceText": "a partir de R$ 13,99",
         "priceCheckedAt": "2026-12-31T07:11:28+00:00",
         "priceCheckedText": "31/12/2026 às 04h11"
+      },
+      {
+        "id": "shopee-58259979420",
+        "itemId": "58259979420",
+        "shortName": "5 Metrtos de Tecido Bagun Napa Bagum Impermeável para Bolsas Material",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/70MucKafGv",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ls-mnqiumurme4ka7",
+        "price": 59.89,
+        "priceText": "R$ 59,89",
+        "priceCheckedAt": "2026-12-31T18:54:18.520361+00:00",
+        "priceCheckedText": "31/12/2026 às 15h54"
       }
     ],
-    "count": 7,
+    "count": 8,
     "thin": false
   },
   "bolsas-e-acessorios": {
@@ -1482,9 +1554,33 @@
         "priceText": "R$ 44,90",
         "priceCheckedAt": "2026-12-31T07:11:28+00:00",
         "priceCheckedText": "31/12/2026 às 04h11"
+      },
+      {
+        "id": "shopee-22593709706",
+        "itemId": "22593709706",
+        "shortName": "Bolsa Feminina Veludo Tiracolo Mensageiro Casual Fashion Sólido[W-201]",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/7Kzl0vrT1i",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m67ddphgczut5c",
+        "price": 31.0,
+        "priceText": "R$ 31,00",
+        "priceCheckedAt": "2026-12-31T18:54:06.844733+00:00",
+        "priceCheckedText": "31/12/2026 às 15h54"
+      },
+      {
+        "id": "shopee-23699493451",
+        "itemId": "23699493451",
+        "shortName": "Kit Laços Infantis Menina Luxo, Laços de Cabelo Infantil, Presilhas",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/80FRo9SrY1",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134201-820ls-mwdjn6x7iq6bec",
+        "price": 19.99,
+        "priceText": "a partir de R$ 19,99",
+        "priceCheckedAt": "2026-12-31T18:54:02.129189+00:00",
+        "priceCheckedText": "31/12/2026 às 15h54"
       }
     ],
-    "count": 9,
+    "count": 11,
     "thin": false
   },
   "carro": {
@@ -2248,6 +2344,18 @@
         "priceCheckedText": "31/12/2026 às 04h11"
       },
       {
+        "id": "shopee-58221107025",
+        "itemId": "58221107025",
+        "shortName": "Monitor Gamer AOC 27\" Full HD 144Hz Agon G50 IPS 0,5ms 27G50F/57 HDMI",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/30qlqxd1r4",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259b-mum32k6dv85ifc",
+        "price": 825.55,
+        "priceText": "R$ 825,55",
+        "priceCheckedAt": "2026-12-31T18:53:59.881025+00:00",
+        "priceCheckedText": "31/12/2026 às 15h53"
+      },
+      {
         "id": "shopee-48950769608",
         "itemId": "48950769608",
         "shortName": "Monitor Gamer AOC AGON G50 27\" 144Hz 0,5ms IPS HDR10 G-SYNC 27G50F",
@@ -2508,18 +2616,6 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82635-mlqcdy4li3nkf1",
         "price": 6069.24,
         "priceText": "R$ 6.069,24",
-        "priceCheckedAt": "2026-12-31T07:11:28+00:00",
-        "priceCheckedText": "31/12/2026 às 04h11"
-      },
-      {
-        "id": "shopee-58216807296",
-        "itemId": "58216807296",
-        "shortName": "Monitor Gamer AOC Agon G50, 27 Pol, IPS, FHD, 0.5ms, 144Hz, G-Sync",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/30qPDGMpWq",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825a6-ms9wj98942rs93",
-        "price": 1229.9,
-        "priceText": "R$ 1.229,90",
         "priceCheckedAt": "2026-12-31T07:11:28+00:00",
         "priceCheckedText": "31/12/2026 às 04h11"
       }
