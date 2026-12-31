@@ -25,8 +25,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82602-mmdcdzfop4oy2e",
         "price": 20.9,
         "priceText": "a partir de R$ 20,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-22598826303",
@@ -35,10 +35,10 @@
         "store": "Shopee",
         "affiliateUrl": "https://s.shopee.com.br/8fUlxZm59f",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820le-mnwytrtoaeis3d",
-        "price": 64.99,
-        "priceText": "a partir de R$ 64,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "price": 79.99,
+        "priceText": "R$ 79,99",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-43050661409",
@@ -47,22 +47,10 @@
         "store": "Shopee",
         "affiliateUrl": "https://s.shopee.com.br/2Vu8cFDxQy",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l4-murqr7kyornme5",
-        "price": 63.48,
-        "priceText": "a partir de R$ 63,48",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
-      },
-      {
-        "id": "shopee-58250947403",
-        "itemId": "58250947403",
-        "shortName": "Mouse Pad RGB Grande Gamer Personalizado Apoio Ergonômico Confortável",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/8KrvYxrPJn",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgz5o43odp1ha5",
-        "price": 19.56,
-        "priceText": "a partir de R$ 19,56",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "price": 63.44,
+        "priceText": "a partir de R$ 63,44",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-52307248393",
@@ -73,8 +61,20 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ll-mlveq5qwu39je0",
         "price": 14.97,
         "priceText": "a partir de R$ 14,97",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
+        "id": "shopee-58250947403",
+        "itemId": "58250947403",
+        "shortName": "Mouse Pad RGB Grande Gamer Personalizado Apoio Ergonômico Confortável",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/8KrvYxrPJn",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgz5o43odp1ha5",
+        "price": 19.56,
+        "priceText": "a partir de R$ 19,56",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-23398082837",
@@ -85,8 +85,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3wfdg89ffhx9a",
         "price": 11.58,
         "priceText": "a partir de R$ 11,58",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-22194360521",
@@ -97,8 +97,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ls-mqeqor4mxm2o65",
         "price": 94.9,
         "priceText": "R$ 94,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-23899159653",
@@ -109,8 +109,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgwn55av4zk757",
         "price": 53.88,
         "priceText": "a partir de R$ 53,88",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58267133232",
@@ -121,8 +121,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mtonighvpgqrb2",
         "price": 69.99,
         "priceText": "a partir de R$ 69,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58215279978",
@@ -133,8 +133,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8259j-mr9pv671vz0k79",
         "price": 34.95,
         "priceText": "R$ 34,95",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-23898672363",
@@ -145,8 +145,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjk93yf9p3pd94",
         "price": 9.97,
         "priceText": "a partir de R$ 9,97",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-23999431820",
@@ -157,8 +157,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ls-mq6gdzjywbgh5d",
         "price": 99.99,
         "priceText": "R$ 99,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-18199595185",
@@ -169,8 +169,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7renm-m1rcug7xr2a02f",
         "price": 24.99,
         "priceText": "a partir de R$ 24,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-23594179432",
@@ -181,8 +181,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztu-ml52wy21ff9haa",
         "price": 16.99,
         "priceText": "a partir de R$ 16,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58261537400",
@@ -193,8 +193,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mrshcewqmvpjc8",
         "price": 119.0,
         "priceText": "R$ 119,00",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-22395055369",
@@ -205,8 +205,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lv-mqnfics4bocga0",
         "price": 14.8,
         "priceText": "R$ 14,80",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-22992852843",
@@ -217,8 +217,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lryviq7bu6n8b5",
         "price": 10.0,
         "priceText": "R$ 10,00",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58269435813",
@@ -229,8 +229,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825af-mtqzl7ksyyo31c",
         "price": 9.87,
         "priceText": "a partir de R$ 9,87",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-20797920124",
@@ -241,8 +241,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0xftuo9upuuf9",
         "price": 10.49,
         "priceText": "R$ 10,49",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-22394833120",
@@ -253,8 +253,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8261m-mjpulxpgx5vqd6",
         "price": 264.99,
         "priceText": "R$ 264,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58257982786",
@@ -265,8 +265,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mmhn2vrh998m3c",
         "price": 98.0,
         "priceText": "R$ 98,00",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-23094807799",
@@ -277,20 +277,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8262s-mj8qh8f4zc3m6e",
         "price": 186.82,
         "priceText": "R$ 186,82",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
-      },
-      {
-        "id": "shopee-22993137625",
-        "itemId": "22993137625",
-        "shortName": "Headset Gamer Fone ouvido EPH222 preto/Vermelho Multimidia G-Fire",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/AAJgXpabW3",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdyd-lxlqlnlkh95r8e",
-        "price": 38.64,
-        "priceText": "R$ 38,64",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58202227716",
@@ -301,8 +289,20 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zuj-mifyfx5pv9q894",
         "price": 378.81,
         "priceText": "R$ 378,81",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
+        "id": "shopee-22993137625",
+        "itemId": "22993137625",
+        "shortName": "Headset Gamer Fone ouvido EPH222 preto/Vermelho Multimidia G-Fire",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/AAJgXpabW3",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdyd-lxlqlnlkh95r8e",
+        "price": 38.64,
+        "priceText": "R$ 38,64",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       }
     ],
     "count": 24,
@@ -331,66 +331,6 @@
     ],
     "items": [
       {
-        "id": "MLB6824618506",
-        "shortName": "Ring Light Iluminador Led Profissional 26cm Tripé 2,10m Luz Branco",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/17RbS8M",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_691904-MLA111125430926_052026-AB.webp",
-        "detailUrl": "/oferta/mlb6824618506/",
-        "price": 49.99,
-        "priceText": "R$ 49,99",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
-      },
-      {
-        "id": "MLB5932934872",
-        "shortName": "Kit Chave Precisão Profissional 115 Peças Magnético Manutenção Celular",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/24rJmtM",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_751055-MLA112428593866_062026-AB.webp",
-        "detailUrl": "/oferta/mlb5932934872/",
-        "price": 32.9,
-        "priceText": "R$ 32,90",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
-      },
-      {
-        "id": "MLB6538401302",
-        "shortName": "Apresentador Controle Passador Slide Caneta Laser Profissional Sem Fio",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/32RGtBJ",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_736960-MLA108725614078_032026-AB.webp",
-        "detailUrl": "/oferta/mlb6538401302/",
-        "price": 21.9,
-        "priceText": "R$ 21,90",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
-      },
-      {
-        "id": "MLB4355217835",
-        "shortName": "Mouse Branco Sem Fio Gamer Attack Shark R1 Paw3311 Dpi 18000",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/1Fzp477",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_716493-MLA99488982532_112025-AB.webp",
-        "detailUrl": "/oferta/mlb4355217835/",
-        "price": 179.0,
-        "priceText": "R$ 179,00",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
-      },
-      {
-        "id": "MLB5530406762",
-        "shortName": "Monitor Gamer Acer Nitro Kg243y P1bip 23,8 | Full Hd 144hz 1ms Vrb Ips",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/1CiNg5W",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_777139-MLA99536116310_122025-AB.webp",
-        "detailUrl": "/oferta/mlb5530406762/",
-        "price": 598.0,
-        "priceText": "R$ 598,00",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
-      },
-      {
         "id": "shopee-23597689185",
         "itemId": "23597689185",
         "shortName": "KIT 20 ~ 100 Organizador de Fios e Cabos Autoadesivo Transparente",
@@ -399,8 +339,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mukrde8iaghuc8",
         "price": 10.9,
         "priceText": "a partir de R$ 10,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-46961279852",
@@ -411,8 +351,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mf-morfy26i7cate5",
         "price": 54.99,
         "priceText": "a partir de R$ 54,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-53815909753",
@@ -423,20 +363,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mrtmodbi86bp8b",
         "price": 13.99,
         "priceText": "a partir de R$ 13,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
-      },
-      {
-        "id": "shopee-18999727561",
-        "itemId": "18999727561",
-        "shortName": "Suporte Articulado Para Monitor 13 a 32 Pistão a Gás Ajustável Zinnia",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/7VIoZTgeLq",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk9la20m7sw180",
-        "price": 109.9,
-        "priceText": "R$ 109,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58214709722",
@@ -447,8 +375,20 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mqxsuo18zll2f0",
         "price": 6.99,
         "priceText": "a partir de R$ 6,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
+        "id": "shopee-18999727561",
+        "itemId": "18999727561",
+        "shortName": "Suporte Articulado Para Monitor 13 a 32 Pistão a Gás Ajustável Zinnia",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/7VIoZTgeLq",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk9la20m7sw180",
+        "price": 109.9,
+        "priceText": "R$ 109,90",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-22194189573",
@@ -459,8 +399,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbe0wjoe54zzfb",
         "price": 9.99,
         "priceText": "a partir de R$ 9,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-22497317265",
@@ -469,10 +409,10 @@
         "store": "Shopee",
         "affiliateUrl": "https://s.shopee.com.br/2qWz0qzUPu",
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rcc2-lr3g3dlptvd917",
-        "price": 15.49,
-        "priceText": "a partir de R$ 15,49",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "price": 22.99,
+        "priceText": "a partir de R$ 22,99",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-23499011933",
@@ -483,8 +423,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824gc-mfprp3yzdrm497",
         "price": 18.88,
         "priceText": "a partir de R$ 18,88",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58219306871",
@@ -495,8 +435,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825b3-mw8yeccrcsub57",
         "price": 32.9,
         "priceText": "a partir de R$ 32,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-23792990266",
@@ -507,20 +447,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjiinqivq58j4a",
         "price": 5.0,
         "priceText": "a partir de R$ 5,00",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
-      },
-      {
-        "id": "shopee-58216412938",
-        "itemId": "58216412938",
-        "shortName": "PROMOÇÃO！Atualizar！Suporte Para Celular e Tablet Dobrável Portátil",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/2VuN9kxTCV",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l7-ms15piw1st8kcf",
-        "price": 13.99,
-        "priceText": "a partir de R$ 13,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-20798026236",
@@ -531,8 +459,20 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rblb-m5vls4uurod3e2",
         "price": 14.99,
         "priceText": "a partir de R$ 14,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
+        "id": "shopee-58216412938",
+        "itemId": "58216412938",
+        "shortName": "PROMOÇÃO！Atualizar！Suporte Para Celular e Tablet Dobrável Portátil",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/2VuN9kxTCV",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l7-ms15piw1st8kcf",
+        "price": 13.99,
+        "priceText": "a partir de R$ 13,99",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58258111675",
@@ -543,8 +483,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgo8hndm5ukn6e",
         "price": 18.98,
         "priceText": "a partir de R$ 18,98",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58219306807",
@@ -555,8 +495,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258l-mw8yb8k7g8wcbc",
         "price": 32.9,
         "priceText": "a partir de R$ 32,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-16478390649",
@@ -567,8 +507,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mf-mncxnab1mfb64f",
         "price": 19.98,
         "priceText": "R$ 19,98",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58211492666",
@@ -579,8 +519,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mb-mor4f3o761hh10",
         "price": 29.99,
         "priceText": "a partir de R$ 29,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58212351660",
@@ -591,8 +531,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lx-mpck0ivdjgn93a",
         "price": 19.99,
         "priceText": "a partir de R$ 19,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-22798837017",
@@ -603,8 +543,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zv2-mirboqfikagwc3",
         "price": 44.9,
         "priceText": "R$ 44,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-23798021556",
@@ -615,8 +555,68 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2iitztf98lyf9",
         "price": 15.99,
         "priceText": "R$ 15,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
+        "id": "shopee-16404033482",
+        "itemId": "16404033482",
+        "shortName": "Hub USB com 4/7 Entradas USB 2.0 de Alta Velocidade com Botão",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/9ph4O2nWLi",
+        "imageUrl": "https://cf.shopee.com.br/file/699e8e716d41ba772a4e8e4192d0dae2",
+        "price": 14.99,
+        "priceText": "R$ 14,99",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
+        "id": "shopee-43078858558",
+        "itemId": "43078858558",
+        "shortName": "Mobilador Gamer para Celular Free Fire Roblox com Teclado RGB Mouse",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/BWDpzmQo6",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-moreilp0h4ao43",
+        "price": 56.99,
+        "priceText": "a partir de R$ 56,99",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
+        "id": "shopee-20098316406",
+        "itemId": "20098316406",
+        "shortName": "Suporte de Babá Eletrônica Para Berço Universal Ajustável Flexível",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/1gL8Q9Li1s",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf8ltapeboqu5e",
+        "price": 13.97,
+        "priceText": "a partir de R$ 13,97",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
+        "id": "shopee-44950351451",
+        "itemId": "44950351451",
+        "shortName": "Fita de LED RGB 5050 com Controle Bluetooth, Aplicativo, Luz de Fundo",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/AKd3G9G2yh",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-823ph-mp4lwoum213h99",
+        "price": 19.59,
+        "priceText": "a partir de R$ 19,59",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
+        "id": "shopee-20298641563",
+        "itemId": "20298641563",
+        "shortName": "Amplificador / Suporte Notebook De Imagem Da Tela Do Celular Lupa 3D",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/4VfCzy58HB",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82597-mwdxyzk2pmhbe4",
+        "price": 11.99,
+        "priceText": "a partir de R$ 11,99",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       }
     ],
     "count": 24,
@@ -648,8 +648,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-ms990bs5pmo485",
         "price": 13.99,
         "priceText": "a partir de R$ 13,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-45468100867",
@@ -660,8 +660,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lg-mwk3fle7x4htb6",
         "price": 11.87,
         "priceText": "a partir de R$ 11,87",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-23197759025",
@@ -672,8 +672,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdnnrqywav9t35",
         "price": 67.89,
         "priceText": "R$ 67,89",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58265157481",
@@ -684,8 +684,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258r-mr7oaqamszd17b",
         "price": 8.99,
         "priceText": "a partir de R$ 8,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58267485793",
@@ -696,8 +696,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mso4uf7pu0p11c",
         "price": 69.23,
         "priceText": "R$ 69,23",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-22298759200",
@@ -708,8 +708,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdxt-mcgup18fzck45f",
         "price": 14.87,
         "priceText": "R$ 14,87",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-22197745981",
@@ -720,8 +720,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdyw-lzcksj98pb0nf8",
         "price": 15.88,
         "priceText": "R$ 15,88",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-23298244757",
@@ -732,8 +732,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mnnpvyw0dji8b5",
         "price": 25.99,
         "priceText": "a partir de R$ 25,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-23698372897",
@@ -744,8 +744,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ly-mqrtbpr5o83lc0",
         "price": 67.49,
         "priceText": "R$ 67,49",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-46360468172",
@@ -756,8 +756,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l7-mvxm7h21pp1f23",
         "price": 39.99,
         "priceText": "R$ 39,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-19177106635",
@@ -768,8 +768,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825bc-mx42pmwefjtkbb",
         "price": 28.9,
         "priceText": "R$ 28,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-23694145234",
@@ -780,20 +780,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rauu-mawskugsfvjqc2",
         "price": 16.88,
         "priceText": "a partir de R$ 16,88",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
-      },
-      {
-        "id": "shopee-49108107903",
-        "itemId": "49108107903",
-        "shortName": "Kit 10 Pote Hermético Empilháveis Porta Mantimento Cozinha Organizador",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/1gL1cfw0bN",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l4-mmje77j1jpc068",
-        "price": 79.9,
-        "priceText": "R$ 79,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58270408904",
@@ -804,8 +792,20 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mwrnlqvqgr9ef2",
         "price": 10.49,
         "priceText": "a partir de R$ 10,49",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
+        "id": "shopee-49108107903",
+        "itemId": "49108107903",
+        "shortName": "Kit 10 Pote Hermético Empilháveis Porta Mantimento Cozinha Organizador",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/1gL1cfw0bN",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l4-mmje77j1jpc068",
+        "price": 79.9,
+        "priceText": "R$ 79,90",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58267804866",
@@ -816,8 +816,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mugfslf3bj0j9d",
         "price": 12.9,
         "priceText": "a partir de R$ 12,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-22894045367",
@@ -826,10 +826,10 @@
         "store": "Shopee",
         "affiliateUrl": "https://s.shopee.com.br/5frHBSPMR5",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdn5xvzwk2c10f",
-        "price": 68.9,
-        "priceText": "R$ 68,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "price": 45.9,
+        "priceText": "R$ 45,90",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-22198011069",
@@ -840,8 +840,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7renk-m1xc44ie67goa3",
         "price": 55.97,
         "priceText": "a partir de R$ 55,97",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58216648204",
@@ -852,8 +852,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mc-ms50cvatu32d4f",
         "price": 72.99,
         "priceText": "R$ 72,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58263275180",
@@ -864,8 +864,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ld-mpxsvl6f6kg27f",
         "price": 14.9,
         "priceText": "R$ 14,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-22998524934",
@@ -876,8 +876,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rauf-ma39wll0a7ipe4",
         "price": 109.9,
         "priceText": "R$ 109,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58220720751",
@@ -888,8 +888,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mb-muhuonha8zk0f0",
         "price": 36.25,
         "priceText": "a partir de R$ 36,25",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-45567953959",
@@ -900,8 +900,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mt7jfq9lynes39",
         "price": 8.99,
         "priceText": "a partir de R$ 8,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-22693482091",
@@ -912,8 +912,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdx1-m1egwx31u1x61f",
         "price": 33.99,
         "priceText": "a partir de R$ 33,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58266614870",
@@ -924,8 +924,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ly-ms4p36x6dzpi8d",
         "price": 34.98,
         "priceText": "a partir de R$ 34,98",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       }
     ],
     "count": 24,
@@ -952,8 +952,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-81zuo-mms7khm4mxol83",
         "price": 11.49,
         "priceText": "R$ 11,49",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-18298157728",
@@ -964,8 +964,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mh-mvhexdhp63gg34",
         "price": 13.0,
         "priceText": "a partir de R$ 13,00",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58260574058",
@@ -976,8 +976,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820l6-mo69xuj0581tc0",
         "price": 8.99,
         "priceText": "a partir de R$ 8,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-19899866990",
@@ -988,8 +988,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ls-mqni5t3phaf47c",
         "price": 16.85,
         "priceText": "R$ 16,85",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58210700708",
@@ -998,10 +998,10 @@
         "store": "Shopee",
         "affiliateUrl": "https://s.shopee.com.br/1qeRp0LMtM",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m5-mo8pi14oozyc51",
-        "price": 10.9,
-        "priceText": "a partir de R$ 10,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "price": 39.0,
+        "priceText": "R$ 39,00",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58251018871",
@@ -1010,10 +1010,10 @@
         "store": "Shopee",
         "affiliateUrl": "https://s.shopee.com.br/20xyoj834j",
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lo-mnrabuidx9mqe5",
-        "price": 13.99,
-        "priceText": "a partir de R$ 13,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "price": 13.9,
+        "priceText": "a partir de R$ 13,90",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-22099285853",
@@ -1024,8 +1024,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mio4meb5vj7q60",
         "price": 13.99,
         "priceText": "a partir de R$ 13,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-23393930670",
@@ -1036,8 +1036,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7reo2-m926ynh1suyo8b",
         "price": 19.88,
         "priceText": "R$ 19,88",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-22197716365",
@@ -1048,8 +1048,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2s2fzf7xtl18d",
         "price": 16.69,
         "priceText": "a partir de R$ 16,69",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       }
     ],
     "count": 9,
@@ -1077,8 +1077,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mtgcw2meqoeac6",
         "price": 39.98,
         "priceText": "a partir de R$ 39,98",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-22192647025",
@@ -1089,8 +1089,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rfgr-m9srcfiqmq8s1a",
         "price": 29.98,
         "priceText": "a partir de R$ 29,98",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-19698719773",
@@ -1101,8 +1101,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdx7-lzqwk9yllpreef",
         "price": 15.66,
         "priceText": "a partir de R$ 15,66",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-26980788215",
@@ -1113,8 +1113,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lw-mrsfn2n1nkec7c",
         "price": 39.98,
         "priceText": "a partir de R$ 39,98",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-55666184367",
@@ -1125,8 +1125,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m6-muvpgy6h648z59",
         "price": 44.98,
         "priceText": "R$ 44,98",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58200266623",
@@ -1137,8 +1137,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mrk8yepb9edida",
         "price": 34.33,
         "priceText": "a partir de R$ 34,33",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-22093928992",
@@ -1149,8 +1149,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7req1-m8meqquciglt58",
         "price": 15.66,
         "priceText": "a partir de R$ 15,66",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-52858085838",
@@ -1161,8 +1161,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ma-mvd7eu0ozvuo27",
         "price": 44.99,
         "priceText": "R$ 44,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-22493344923",
@@ -1173,8 +1173,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m0-mm9n38usw7wn9a",
         "price": 19.68,
         "priceText": "a partir de R$ 19,68",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58064800976",
@@ -1185,8 +1185,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258c-mrkoelcpaxa89c",
         "price": 20.99,
         "priceText": "a partir de R$ 20,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-13947316032",
@@ -1197,8 +1197,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2mzj8to2xw392",
         "price": 20.98,
         "priceText": "a partir de R$ 20,98",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-17288420955",
@@ -1209,8 +1209,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ly-mnodsxcz1reo16",
         "price": 31.97,
         "priceText": "a partir de R$ 31,97",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-22098082869",
@@ -1221,8 +1221,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lm-mnxmb48q96o1d1",
         "price": 16.95,
         "priceText": "a partir de R$ 16,95",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-18997458735",
@@ -1233,8 +1233,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rbla-lnahroe7sn1sc0",
         "price": 19.0,
         "priceText": "a partir de R$ 19,00",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58220969009",
@@ -1245,8 +1245,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258x-muk0iut800sne4",
         "price": 35.8,
         "priceText": "a partir de R$ 35,80",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-23098123100",
@@ -1257,8 +1257,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m2-mn6ja4ebwu84cd",
         "price": 62.85,
         "priceText": "a partir de R$ 62,85",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       }
     ],
     "count": 16,
@@ -1284,8 +1284,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rfib-m3c7plunjd9h83",
         "price": 10.0,
         "priceText": "a partir de R$ 10,00",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-19198263682",
@@ -1296,8 +1296,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdxg-mbr3wvnehn9120",
         "price": 9.99,
         "priceText": "R$ 9,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-20799091918",
@@ -1308,8 +1308,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-lzroh7qjyq7942",
         "price": 7.98,
         "priceText": "a partir de R$ 7,98",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-46613221932",
@@ -1320,8 +1320,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lr-mqcnkpm2bdog30",
         "price": 40.0,
         "priceText": "R$ 40,00",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-23698767559",
@@ -1332,8 +1332,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcyqgc6j3h2q82",
         "price": 12.99,
         "priceText": "R$ 12,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-23593592282",
@@ -1344,8 +1344,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3xvn1iw4zx718",
         "price": 10.99,
         "priceText": "a partir de R$ 10,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58221832093",
@@ -1356,8 +1356,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mh-muwg4rsrpuypbf",
         "price": 13.99,
         "priceText": "a partir de R$ 13,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       }
     ],
     "count": 7,
@@ -1382,10 +1382,10 @@
         "store": "Shopee",
         "affiliateUrl": "https://s.shopee.com.br/6q37mBKKxD",
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-822z3-mia3axopljpdd9",
-        "price": 10.87,
-        "priceText": "a partir de R$ 10,87",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "price": 10.99,
+        "priceText": "R$ 10,99",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-23699864355",
@@ -1396,8 +1396,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82594-mvdi12den5zb72",
         "price": 22.82,
         "priceText": "R$ 22,82",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-23198700796",
@@ -1408,8 +1408,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdwp-mbtiqsbui15x24",
         "price": 10.0,
         "priceText": "a partir de R$ 10,00",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-23497594302",
@@ -1420,8 +1420,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820la-mu7g0m7pk9vl21",
         "price": 99.98,
         "priceText": "R$ 99,98",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-22392982563",
@@ -1432,8 +1432,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8kmmzfn5zip25",
         "price": 10.0,
         "priceText": "a partir de R$ 10,00",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-21099546181",
@@ -1444,8 +1444,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lk-mwaxz4a3uigxd5",
         "price": 69.98,
         "priceText": "a partir de R$ 69,98",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-22998913894",
@@ -1456,8 +1456,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mg-mvzz6c5t7h8h47",
         "price": 23.4,
         "priceText": "R$ 23,40",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58255168911",
@@ -1468,8 +1468,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mb-mqqimvptk3k1e2",
         "price": 44.89,
         "priceText": "a partir de R$ 44,89",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-21699678046",
@@ -1480,8 +1480,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ly-mn4a5qqkkxs4cd",
         "price": 44.9,
         "priceText": "R$ 44,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       }
     ],
     "count": 9,
@@ -1507,8 +1507,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lp-mwtngcdnzs3l44",
         "price": 22.89,
         "priceText": "a partir de R$ 22,89",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-22193197244",
@@ -1519,8 +1519,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7rdvu-lycbgd0fjbp7ca",
         "price": 16.4,
         "priceText": "R$ 16,40",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       }
     ],
     "count": 2,
@@ -1963,6 +1963,114 @@
     ],
     "items": [
       {
+        "id": "shopee-50168767939",
+        "itemId": "50168767939",
+        "shortName": "Boneco de pelúcia Gamer monstrinho verde ou preto de 23 cm",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/6q37mDwiH8",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258r-mtwzcofr6wao36",
+        "price": 27.16,
+        "priceText": "R$ 27,16",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
+        "id": "shopee-22694224490",
+        "itemId": "22694224490",
+        "shortName": "Controle Compativel Xbox One Series S X Sem Fio PC Gamer Manete",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/9fNJ9T7bCB",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-meatbj9mu60x2a",
+        "price": 135.9,
+        "priceText": "a partir de R$ 135,90",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
+        "id": "shopee-58213688315",
+        "itemId": "58213688315",
+        "shortName": "Boneco 15cm Herói Aracnídeo Teioso de Roupão Decorativo Geek",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/7AfyAq0FxY",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mq918mf0qpkz4b",
+        "price": 29.9,
+        "priceText": "a partir de R$ 29,90",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
+        "id": "shopee-58204923624",
+        "itemId": "58204923624",
+        "shortName": "Boneco Hollow Knight - Action Figure Decorativa (Colecionável",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/907cMCxg1z",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ma-mlg2vjhellvo1c",
+        "price": 18.9,
+        "priceText": "R$ 18,90",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
+        "id": "shopee-22893747649",
+        "itemId": "22893747649",
+        "shortName": "Controle Sem Fio Microsoft Xbox Wireless Series X|s Cor Carbon Black",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/9fNJ9TBrRE",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6uhvgr4n4o72b",
+        "price": 409.9,
+        "priceText": "R$ 409,90",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
+        "id": "shopee-58252755237",
+        "itemId": "58252755237",
+        "shortName": "Boneco Cadres Athos Lopers Turma Do Problems 25cm Youtuber Gamer",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/5frTrVIqj5",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj5r7g4mups6a5",
+        "price": 59.9,
+        "priceText": "a partir de R$ 59,90",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
+        "id": "shopee-23293806366",
+        "itemId": "23293806366",
+        "shortName": "Controle PS5 Dualsense Midnight Black Preto Sem Fio Sony Original",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/7VIoZUBNXc",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc6mtam4rfs7a7",
+        "price": 444.9,
+        "priceText": "R$ 444,90",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
+        "id": "shopee-44816369718",
+        "itemId": "44816369718",
+        "shortName": "Controle Sem Fio Sony DualSense Para PlayStation 5 Branco",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/1W1bQSYDl9",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mb-mrj1324bez2f25",
+        "price": 499.0,
+        "priceText": "R$ 499,00",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
+        "id": "shopee-23093823316",
+        "itemId": "23093823316",
+        "shortName": "Console PlayStation 5 Edição Slim Digital 825GB Novo Lacrado",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/gSUQvkC5h",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-md3avl51a04y3d",
+        "price": 7899.9,
+        "priceText": "R$ 7.899,90",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
         "id": "MLB5811879470",
         "shortName": "Controle Sem Fio Joystick Bluetooth Para Ps4 Videogame Tv Samsung Pc",
         "store": "Mercado Livre",
@@ -1997,114 +2105,6 @@
         "priceText": "R$ 19,00",
         "priceCheckedAt": "2026-12-31T03:39:48+00:00",
         "priceCheckedText": "31/12/2026 às 00h39"
-      },
-      {
-        "id": "shopee-50168767939",
-        "itemId": "50168767939",
-        "shortName": "Boneco de pelúcia Gamer monstrinho verde ou preto de 23 cm",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/6q37mDwiH8",
-        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258r-mtwzcofr6wao36",
-        "price": 27.16,
-        "priceText": "R$ 27,16",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
-      },
-      {
-        "id": "shopee-22694224490",
-        "itemId": "22694224490",
-        "shortName": "Controle Compativel Xbox One Series S X Sem Fio PC Gamer Manete",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/9fNJ9T7bCB",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-meatbj9mu60x2a",
-        "price": 135.9,
-        "priceText": "a partir de R$ 135,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
-      },
-      {
-        "id": "shopee-58213688315",
-        "itemId": "58213688315",
-        "shortName": "Boneco 15cm Herói Aracnídeo Teioso de Roupão Decorativo Geek",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/7AfyAq0FxY",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lh-mq918mf0qpkz4b",
-        "price": 29.9,
-        "priceText": "a partir de R$ 29,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
-      },
-      {
-        "id": "shopee-58204923624",
-        "itemId": "58204923624",
-        "shortName": "Boneco Hollow Knight - Action Figure Decorativa (Colecionável",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/907cMCxg1z",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820ma-mlg2vjhellvo1c",
-        "price": 18.9,
-        "priceText": "R$ 18,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
-      },
-      {
-        "id": "shopee-22893747649",
-        "itemId": "22893747649",
-        "shortName": "Controle Sem Fio Microsoft Xbox Wireless Series X|s Cor Carbon Black",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/9fNJ9TBrRE",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6uhvgr4n4o72b",
-        "price": 409.9,
-        "priceText": "R$ 409,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
-      },
-      {
-        "id": "shopee-23293806366",
-        "itemId": "23293806366",
-        "shortName": "Controle PS5 Dualsense Midnight Black Preto Sem Fio Sony Original",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/7VIoZUBNXc",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc6mtam4rfs7a7",
-        "price": 444.9,
-        "priceText": "R$ 444,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
-      },
-      {
-        "id": "shopee-58252755237",
-        "itemId": "58252755237",
-        "shortName": "Boneco Cadres Athos Lopers Turma Do Problems 25cm Youtuber Gamer",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/5frTrVIqj5",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj5r7g4mups6a5",
-        "price": 59.9,
-        "priceText": "a partir de R$ 59,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
-      },
-      {
-        "id": "shopee-44816369718",
-        "itemId": "44816369718",
-        "shortName": "Controle Sem Fio Sony DualSense Para PlayStation 5 Branco",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/1W1bQSYDl9",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820mb-mrj1324bez2f25",
-        "price": 499.0,
-        "priceText": "R$ 499,00",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
-      },
-      {
-        "id": "shopee-23093823316",
-        "itemId": "23093823316",
-        "shortName": "Console PlayStation 5 Edição Slim Digital 825GB Novo Lacrado",
-        "store": "Shopee",
-        "affiliateUrl": "https://s.shopee.com.br/gSUQvkC5h",
-        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-7r98o-md3avl51a04y3d",
-        "price": 7899.9,
-        "priceText": "R$ 7.899,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
       },
       {
         "id": "MLB6501175600",
@@ -2236,90 +2236,6 @@
     ],
     "items": [
       {
-        "id": "MLB5339791448",
-        "shortName": "Conversor Mídia Fibra Óptica Gigabit Rj45 1000 Mb Par A+b",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/2cPnC8v",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_668420-MLB116950397541_082026-AB.webp",
-        "detailUrl": "/oferta/mlb5339791448/",
-        "price": 77.13,
-        "priceText": "R$ 77,13",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
-      },
-      {
-        "id": "MLB5649300420",
-        "shortName": "Caneta 3d Impressora Profissional + Refil Filamento + Usb",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/2XcyA5y",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_816284-MLB111134362535_052026-AB-caneta-3d-impressora-profissional-refil-filamento-usb.webp",
-        "detailUrl": "/oferta/mlb5649300420/",
-        "price": 139.9,
-        "priceText": "R$ 139,90",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
-      },
-      {
-        "id": "MLB4849013383",
-        "shortName": "Mini Impressora Etiquetas Térmica Bluetooth Portatil Armazém Preto",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/33RTYB9",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_737140-MLB112939930644_072026-AB.webp",
-        "detailUrl": "/oferta/mlb4849013383/",
-        "price": 305.11,
-        "priceText": "R$ 305,11",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
-      },
-      {
-        "id": "MLB5885831406",
-        "shortName": "Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/2ZscFu8",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_727317-MLA101294168698_122025-T.webp",
-        "detailUrl": "/oferta/mlb5885831406/",
-        "price": 9499.0,
-        "priceText": "R$ 9.499,00",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
-      },
-      {
-        "id": "MLB5879140276",
-        "shortName": "Notebook Acer Aspire 5 A515-45-R043 - AMD Ryzen 5 5500U • 16 GB DDR4 •",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/2b5LzSZ",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_872069-MLA96255973058_102025-T.webp",
-        "detailUrl": "/oferta/mlb5879140276/",
-        "price": 5086.0,
-        "priceText": "R$ 5.086,00",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
-      },
-      {
-        "id": "MLB5472135448",
-        "shortName": "Filamento Pla Premium 1kg Granito High Speed Impressora 3d",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/1ACaFUf",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_930178-MLA100476263505_122025-AB.webp",
-        "detailUrl": "/oferta/mlb5472135448/",
-        "price": 109.2,
-        "priceText": "R$ 109,20",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
-      },
-      {
-        "id": "MLB3914161563",
-        "shortName": "Notebook Asus Vivobook Go 15 Amd Ryzen 5 7520u 16gb 512ssd Mixed Black",
-        "store": "Mercado Livre",
-        "affiliateUrl": "https://meli.la/1opSoTs",
-        "imageUrl": "https://http2.mlstatic.com/D_Q_NP_2X_722728-MLA110061030541_042026-T.webp",
-        "detailUrl": "/oferta/mlb3914161563/",
-        "price": 3752.0,
-        "priceText": "R$ 3.752,00",
-        "priceCheckedAt": "2026-12-31T03:39:48+00:00",
-        "priceCheckedText": "31/12/2026 às 00h39"
-      },
-      {
         "id": "shopee-58220043404",
         "itemId": "58220043404",
         "shortName": "SSD Kingston NV3, 1TB, M.2 2280, PCIe 4.0 x4, NVMe, Leitura: 6000",
@@ -2328,8 +2244,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825am-mu2ft35bpwjq15",
         "price": 1352.93,
         "priceText": "R$ 1.352,93",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-48950769608",
@@ -2340,8 +2256,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-821f9-mgmb619lvk098d",
         "price": 919.0,
         "priceText": "R$ 919,00",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58221711486",
@@ -2350,10 +2266,10 @@
         "store": "Shopee",
         "affiliateUrl": "https://s.shopee.com.br/2LatpjaHdx",
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258j-muv608n1tqfed2",
-        "price": 4588.22,
-        "priceText": "R$ 4.588,22",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "price": 5563.3,
+        "priceText": "R$ 5.563,30",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-40084160591",
@@ -2364,8 +2280,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820me-msmwwza1qebpc7",
         "price": 1119.9,
         "priceText": "R$ 1.119,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-43985198558",
@@ -2376,8 +2292,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82590-muchi6jlkr9f11",
         "price": 629.9,
         "priceText": "R$ 629,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-48356045331",
@@ -2388,8 +2304,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8261d-mkinyqffb01yd7",
         "price": 7140.9,
         "priceText": "R$ 7.140,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-50659436659",
@@ -2400,8 +2316,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-820oi-mnfs5zllfbb6bd",
         "price": 1399.0,
         "priceText": "R$ 1.399,00",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-22494188044",
@@ -2412,8 +2328,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-7ra31-mbh5dw4zmq6yc6",
         "price": 4305.99,
         "priceText": "R$ 4.305,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-23099201597",
@@ -2424,8 +2340,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lz-mqnc8afjw2ki1a",
         "price": 605.99,
         "priceText": "R$ 605,99",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-23998931607",
@@ -2436,8 +2352,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m7-mn3rxvtcvw1w90",
         "price": 798.93,
         "priceText": "R$ 798,93",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-56502417637",
@@ -2448,8 +2364,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8225m-mhqj6tk3b9j772",
         "price": 1766.9,
         "priceText": "R$ 1.766,90",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58213922919",
@@ -2460,8 +2376,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8258y-mqf3uikftogd20",
         "price": 5179.0,
         "priceText": "R$ 5.179,00",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58257535348",
@@ -2472,8 +2388,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-8262u-mm7v8phfa1agc8",
         "price": 3105.87,
         "priceText": "R$ 3.105,87",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-58203395564",
@@ -2484,8 +2400,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82606-mjjay1gfkrnkb4",
         "price": 2099.0,
         "priceText": "R$ 2.099,00",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-54412838741",
@@ -2496,8 +2412,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824id-mpx4r6n8sagx7c",
         "price": 11999.0,
         "priceText": "R$ 11.999,00",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-18199896152",
@@ -2508,8 +2424,8 @@
         "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82585-mvci44ybxts865",
         "price": 3399.0,
         "priceText": "R$ 3.399,00",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       },
       {
         "id": "shopee-54860509865",
@@ -2520,8 +2436,92 @@
         "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820m1-mo8mynz7mtxd8e",
         "price": 1155.75,
         "priceText": "R$ 1.155,75",
-        "priceCheckedAt": "2026-12-30T19:51:41+00:00",
-        "priceCheckedText": "30/12/2026 às 16h51"
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
+        "id": "shopee-58212667892",
+        "itemId": "58212667892",
+        "shortName": "Monitor Gamer 27 AGON 27G50F 144Hz G-Sync 0,5ms HDR10 AOC",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/5VXkBoevHF",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824gl-mpkvabpp5q1714",
+        "price": 1049.44,
+        "priceText": "R$ 1.049,44",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
+        "id": "shopee-58270168537",
+        "itemId": "58270168537",
+        "shortName": "Monitor Gamer Husky Boreal 25\", FHD, 144Hz, IPS, Adaptive Sync",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/7AfyAsuESX",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82597-mu2fqf3nijuy9d",
+        "price": 777.77,
+        "priceText": "R$ 777,77",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
+        "id": "shopee-22894483325",
+        "itemId": "22894483325",
+        "shortName": "Placa de Video GeForce NVIDIA MSI RTX5060TI 16g Shadow 2x Oc Plus 16gb",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/1LiBEDSlpR",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-824gc-mfd3nejmpssq5c",
+        "price": 6903.9,
+        "priceText": "R$ 6.903,90",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
+        "id": "shopee-54309290782",
+        "itemId": "54309290782",
+        "shortName": "Placa de Vídeo Zotac RTX 5060 Twin Edge OC, 8GB, GDDR7, 128-bit",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/Lpe2Lp7ar",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-820og-mncfz10yxhc5e2",
+        "price": 4599.0,
+        "priceText": "R$ 4.599,00",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
+        "id": "shopee-55563851252",
+        "itemId": "55563851252",
+        "shortName": "SSD Winmemory, 1TB, M.2 2280, PCIe 3.0 NVMe, Leitura 2460MB/s",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/3Vmfo9CahH",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-820lx-mqlbe8dr9f5vf0",
+        "price": 1169.0,
+        "priceText": "R$ 1.169,00",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
+        "id": "shopee-57007125136",
+        "itemId": "57007125136",
+        "shortName": "Placa de Vídeo MSI GeForce RTX 5060 Ventus 2X OC White, 8GB GDDR7",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/6fjhZxwY99",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-82635-mlqcdy4li3nkf1",
+        "price": 6069.24,
+        "priceText": "R$ 6.069,24",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
+      },
+      {
+        "id": "shopee-58216807296",
+        "itemId": "58216807296",
+        "shortName": "Monitor Gamer AOC Agon G50, 27 Pol, IPS, FHD, 0.5ms, 144Hz, G-Sync",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/30qPDGMpWq",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825a6-ms9wj98942rs93",
+        "price": 1229.9,
+        "priceText": "R$ 1.229,90",
+        "priceCheckedAt": "2026-12-31T03:55:17+00:00",
+        "priceCheckedText": "31/12/2026 às 00h55"
       }
     ],
     "count": 24,
