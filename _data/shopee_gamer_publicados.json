@@ -2889,5 +2889,83 @@
     "checked_at": "2027-01-01T07:32:09+00:00",
     "affiliate_url": "https://s.shopee.com.br/3BAC3HkRhA",
     "sales": 59
+  },
+  {
+    "item_id": "58210682215",
+    "shop_id": "1557393295",
+    "title": "Organizador De Mala De Bagagem Viagem Kit 6 Necessaire Bolsa SusStore",
+    "merchant": "Sol  eletro",
+    "price_min_brl": "19.99",
+    "price_max_brl": "20.99",
+    "image_url": "https://cf.shopee.com.br/file/sg-11134201-822za-mo8kat13e9s3ed",
+    "keyword": "necessaire viagem",
+    "checked_at": "2027-01-01T18:55:40.107866+00:00",
+    "affiliate_url": "https://s.shopee.com.br/9ph7aWWlKq",
+    "sales": 61
+  },
+  {
+    "item_id": "58216063039",
+    "shop_id": "1045150428",
+    "title": "KIT Grampos De Cabelo Com Estrela Colorida Para Meninas , Da Moda , Franja Lateral , Acessórios Infantil",
+    "merchant": "KEEP SHOP",
+    "price_min_brl": "7.99",
+    "price_max_brl": "26.88",
+    "image_url": "https://cf.shopee.com.br/file/sg-11134201-825aj-mrsuhgflqlfp14",
+    "keyword": "acessorios cabelo",
+    "checked_at": "2027-01-01T18:55:40.996199+00:00",
+    "affiliate_url": "https://s.shopee.com.br/6q3W10mVvN",
+    "sales": 152
+  },
+  {
+    "item_id": "58260967808",
+    "shop_id": "1658198528",
+    "title": "Escova Sanitária para Vaso com Suporte Preto / Branco Cabo Aço Inox Limpeza Banheiro",
+    "merchant": "Luz da Lua Presentes e Utilidades",
+    "price_min_brl": "29.90",
+    "price_max_brl": "29.90",
+    "image_url": "https://cf.shopee.com.br/file/br-11134207-820m3-mt9x3jaf8qo292",
+    "keyword": "escova limpeza",
+    "checked_at": "2027-01-01T18:55:42.079947+00:00",
+    "affiliate_url": "https://s.shopee.com.br/40jKdo1Hrx",
+    "sales": 91
+  },
+  {
+    "item_id": "47450735876",
+    "shop_id": "1502507067",
+    "title": "Escova de Limpeza de Vidro Automotivo 120ml + Fluido 50ml Kit Removedor de Filme de Óleo Para Carro Uso Diário",
+    "merchant": "LojaMix.",
+    "price_min_brl": "13.99",
+    "price_max_brl": "50.97",
+    "image_url": "https://cf.shopee.com.br/file/cn-11134211-820l4-mwl6kevy5gcm53",
+    "keyword": "escova limpeza",
+    "checked_at": "2027-01-01T18:55:46.703785+00:00",
+    "affiliate_url": "https://s.shopee.com.br/3g6UFCOy1u",
+    "sales": 376
+  },
+  {
+    "item_id": "19997724868",
+    "shop_id": "315931898",
+    "title": "Bolsa Feminina de Lateral Pequena Brilho Mina-Bolsa Festa Lançamento",
+    "merchant": "ShopDuart´s",
+    "price_min_brl": "26.90",
+    "price_max_brl": "26.90",
+    "image_url": "https://cf.shopee.com.br/file/br-11134207-81z1k-mdz6gjes8s1v08",
+    "keyword": "bolsa feminina",
+    "checked_at": "2027-01-01T18:55:50.274367+00:00",
+    "affiliate_url": "https://s.shopee.com.br/A00XmqI2jc",
+    "sales": 61
+  },
+  {
+    "item_id": "58221780034",
+    "shop_id": "627750190",
+    "title": "Combo Gamer Netuno V3 4x1 Teclado Mecanico ABNT2, Mouse 12800DPI, Mousepad Medio, Headset Drivers 50mm, PG-NTNG-RBW01",
+    "merchant": "Pichau",
+    "price_min_brl": "273.67",
+    "price_max_brl": "273.67",
+    "image_url": "https://cf.shopee.com.br/file/sg-11134201-8258k-muw7htph36dl1c",
+    "keyword": "headset gamer",
+    "checked_at": "2027-01-01T18:55:53.043231+00:00",
+    "affiliate_url": "https://s.shopee.com.br/Lq2H527mZ",
+    "sales": 69
   }
 ]

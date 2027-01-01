@@ -1261,6 +1261,18 @@
         "priceCheckedText": "01/01/2027 às 04h32"
       },
       {
+        "id": "shopee-58210682215",
+        "itemId": "58210682215",
+        "shortName": "Organizador De Mala De Bagagem Viagem Kit 6 Necessaire Bolsa SusStore",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/9ph7aWWlKq",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-822za-mo8kat13e9s3ed",
+        "price": 19.99,
+        "priceText": "a partir de R$ 19,99",
+        "priceCheckedAt": "2027-01-01T18:55:40.107866+00:00",
+        "priceCheckedText": "01/01/2027 às 15h55"
+      },
+      {
         "id": "shopee-58260825926",
         "itemId": "58260825926",
         "shortName": "Garrafa Térmica Com Canudo 800ml espacial Quente & Frio Com Isolamento",
@@ -1285,7 +1297,7 @@
         "priceCheckedText": "01/01/2027 às 04h32"
       }
     ],
-    "count": 18,
+    "count": 19,
     "thin": false
   },
   "volta-as-aulas": {
@@ -1458,9 +1470,33 @@
         "priceText": "a partir de R$ 44,89",
         "priceCheckedAt": "2027-01-01T07:32:09+00:00",
         "priceCheckedText": "01/01/2027 às 04h32"
+      },
+      {
+        "id": "shopee-58216063039",
+        "itemId": "58216063039",
+        "shortName": "KIT Grampos De Cabelo Com Estrela Colorida Para Meninas , Da Moda",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/6q3W10mVvN",
+        "imageUrl": "https://cf.shopee.com.br/file/sg-11134201-825aj-mrsuhgflqlfp14",
+        "price": 7.99,
+        "priceText": "a partir de R$ 7,99",
+        "priceCheckedAt": "2027-01-01T18:55:40.996199+00:00",
+        "priceCheckedText": "01/01/2027 às 15h55"
+      },
+      {
+        "id": "shopee-19997724868",
+        "itemId": "19997724868",
+        "shortName": "Bolsa Feminina de Lateral Pequena Brilho Mina-Bolsa Festa Lançamento",
+        "store": "Shopee",
+        "affiliateUrl": "https://s.shopee.com.br/A00XmqI2jc",
+        "imageUrl": "https://cf.shopee.com.br/file/br-11134207-81z1k-mdz6gjes8s1v08",
+        "price": 26.9,
+        "priceText": "R$ 26,90",
+        "priceCheckedAt": "2027-01-01T18:55:50.274367+00:00",
+        "priceCheckedText": "01/01/2027 às 15h55"
       }
     ],
-    "count": 8,
+    "count": 10,
     "thin": false
   },
   "carro": {
