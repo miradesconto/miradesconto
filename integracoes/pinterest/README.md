@@ -61,6 +61,7 @@ Documentação: https://developers.pinterest.com/docs/getting-started/set-up-aut
 
 ### Envio incerto (`"status": "uncertain"` em `estado_escala.json`)
 Significa que a execução gravou a intenção de publicar e parou antes de confirmar o pin. Todas as execuções seguintes param de propósito, para não repostar.
+Se o Pinterest recusar o envio com erro 4xx (por exemplo HTTP 429, limite de uso), o pin não foi criado: a automação apaga o registro sozinha e tenta de novo na próxima execução. O registro incerto só fica para erros de servidor, rede ou resposta sem confirmação.
 1. Abrir a pasta "Ofertas de Tecnologia e Achadinhos | MiraDesconto" no Pinterest e procurar um pin com o link (`link`) do registro.
 2. Se o pin existir: trocar o registro para `"status": "published"` e preencher `"pinId"` com o ID do pin.
 3. Se não existir: apagar o registro.

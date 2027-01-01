@@ -17,7 +17,7 @@ from urllib.request import Request, urlopen
 if __name__ == "__main__":  # execução direta: torna integracoes/pinterest importável
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from api import pinterest_request  # noqa: E402
+from api import PinterestHTTPError, pinterest_request  # noqa: E402
 from escala.arte import imagem_ok, render  # noqa: E402
 from escala.candidatos import candidatos, tem_termo_comercial, vendas_txt  # noqa: E402
 from escala.gemini import revisar, titulo_curto  # noqa: E402
@@ -198,11 +198,21 @@ def run(rows, state, token, gemini_key, publish=False, save=None, baixar=baixar_
         board = api.find_board(token, PASTA)
         sha = hashlib.sha256(png).hexdigest()
         marcar(chave, {"status": "uncertain", "link": link, **extra, "sha256": sha}, gravar=True)  # antes do POST
-        criado = api.request(token, "/pins", {
-            "board_id": board, "title": titulo, "description": descricao, "link": link,
-            "alt_text": f"{titulo} — divulgação de afiliado MiraDesconto",
-            "media_source": {"source_type": "image_base64", "content_type": "image/png",
-                             "data": base64.b64encode(png).decode("ascii")}})
+        try:
+            criado = api.request(token, "/pins", {
+                "board_id": board, "title": titulo, "description": descricao, "link": link,
+                "alt_text": f"{titulo} — divulgação de afiliado MiraDesconto",
+                "media_source": {"source_type": "image_base64", "content_type": "image/png",
+                                 "data": base64.b64encode(png).decode("ascii")}})
+        except PinterestHTTPError as erro:
+            # 4xx (ex.: 429, limite de uso) é recusa: o pin não foi criado. Apaga o registro incerto
+            # para a próxima execução tentar de novo, em vez de travar a automação.
+            if 400 <= erro.code < 500 and erro.code != 408:
+                posts.pop(chave, None)
+                save(state)
+                raise RuntimeError(f"Pinterest recusou o pin (HTTP {erro.code}); nada foi publicado. "
+                                   "A próxima execução tenta de novo.") from None
+            raise
         pin_id = str(criado.get("id", "")) if isinstance(criado, dict) else ""
         if not pin_id.isdigit():
             raise RuntimeError("Resposta incerta: verificar Pinterest antes de repetir.")
