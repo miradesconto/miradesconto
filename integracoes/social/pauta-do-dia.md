@@ -1,6 +1,6 @@
 # Fila de conteúdo — MiraDesconto → Pippit
 
-**Radar:** 2026-12-31T19:06:39+00:00
+**Radar:** 2027-01-01T00:28:08+00:00
 **Fila:** 14 vídeos · 2 por dia · 7 dias
 
 Prioridade: Radar real, histórico observado, variedade de categorias e artigo de destino. Não usa referência da loja como histórico.
@@ -12,8 +12,8 @@ Revise a fila de vídeos do MiraDesconto. Aponte apenas afirmações sem evidên
 ## Dia 1 · Vídeo 1 — Ring Light Iluminador Led Profissional 26cm Tripé 2,10m Luz Branco…
 
 **Ângulo:** Menor preço observado: vale aproveitar?
-**Preço:** R$ 39,99 · média R$ 46,95 · mínimo R$ 39,99
-**Base:** 102 dias acompanhados · 941 observações
+**Preço:** R$ 39,99 · média R$ 46,94 · mínimo R$ 39,99
+**Base:** 102 dias acompanhados · 942 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/kit-para-gravar-videos-com-celular/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_691904-MLA111125430926_052026-AB.webp
 
@@ -23,13 +23,13 @@ Ring Light Iluminador Led Profissional 26cm Tripé 2,10m Luz Branco… está no 
 
 **Roteiro**
 
-Ring Light Iluminador Led Profissional 26cm Tripé 2,10m Luz Branco… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 39,99. No Radar, a média foi R$ 46,95 e o menor valor observado foi R$ 39,99, em 102 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
+Ring Light Iluminador Led Profissional 26cm Tripé 2,10m Luz Branco… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 39,99. No Radar, a média foi R$ 46,94 e o menor valor observado foi R$ 39,99, em 102 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Ring Light Iluminador Led Profissional 26cm Tripé 2,10m Luz Branco…
 Hoje: R$ 39,99
-Média observada: R$ 46,95
+Média observada: R$ 46,94
 Menor observado: R$ 39,99
 Base: 102 dias acompanhados
 
@@ -40,7 +40,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Ring Light Iluminador Led Profissional 26cm Tripé 2,10m Luz Branco…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_691904-MLA111125430926_052026-AB.webp. Hook 0-3s: Ring Light Iluminador Led Profissional 26cm Tripé 2,10m Luz Branco… está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 39,99, média R$ 46,95 e menor observado R$ 39,99. Narração: Ring Light Iluminador Led Profissional 26cm Tripé 2,10m Luz Branco… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 39,99. No Radar, a média foi R$ 46,95 e o menor valor observado foi R$ 39,99, em 102 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Ring Light Iluminador Led Profissional 26cm Tripé 2,10m Luz Branco…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_691904-MLA111125430926_052026-AB.webp. Hook 0-3s: Ring Light Iluminador Led Profissional 26cm Tripé 2,10m Luz Branco… está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 39,99, média R$ 46,94 e menor observado R$ 39,99. Narração: Ring Light Iluminador Led Profissional 26cm Tripé 2,10m Luz Branco… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 39,99. No Radar, a média foi R$ 46,94 e o menor valor observado foi R$ 39,99, em 102 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -48,7 +48,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 29,99 · média R$ 32,85 · mínimo R$ 24,43
-**Base:** 102 dias acompanhados · 932 observações
+**Base:** 102 dias acompanhados · 933 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/smart-tag-android-rastreador-vale-a-pena/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_688002-MLA115581994404_092026-AB.webp
 
@@ -82,8 +82,8 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 ## Dia 2 · Vídeo 1 — Apple iPhone 15 (128 GB)
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 3.737,00 · média R$ 3.945,65 · mínimo R$ 3.499,00
-**Base:** 102 dias acompanhados · 803 observações
+**Preço:** R$ 3.737,00 · média R$ 3.945,39 · mínimo R$ 3.499,00
+**Base:** 102 dias acompanhados · 804 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/iphone-15-vale-a-pena-em-oferta/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp
 
@@ -93,13 +93,13 @@ Apple iPhone 15 (128 GB) está 5.3% abaixo da média observada. É um bom moment
 
 **Roteiro**
 
-Apple iPhone 15 (128 GB) está 5.3% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.737,00. No Radar, a média foi R$ 3.945,65 e o menor valor observado foi R$ 3.499,00, em 102 dias acompanhados. O preço atual está 5,3% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Apple iPhone 15 (128 GB) está 5.3% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.737,00. No Radar, a média foi R$ 3.945,39 e o menor valor observado foi R$ 3.499,00, em 102 dias acompanhados. O preço atual está 5,3% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Apple iPhone 15 (128 GB)
 Hoje: R$ 3.737,00
-Média observada: R$ 3.945,65
+Média observada: R$ 3.945,39
 Menor observado: R$ 3.499,00
 Base: 102 dias acompanhados
 
@@ -110,7 +110,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Apple iPhone 15 (128 GB). Imagem: https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp. Hook 0-3s: Apple iPhone 15 (128 GB) está 5.3% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 3.737,00, média R$ 3.945,65 e menor observado R$ 3.499,00. Narração: Apple iPhone 15 (128 GB) está 5.3% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.737,00. No Radar, a média foi R$ 3.945,65 e o menor valor observado foi R$ 3.499,00, em 102 dias acompanhados. O preço atual está 5,3% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Apple iPhone 15 (128 GB). Imagem: https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp. Hook 0-3s: Apple iPhone 15 (128 GB) está 5.3% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 3.737,00, média R$ 3.945,39 e menor observado R$ 3.499,00. Narração: Apple iPhone 15 (128 GB) está 5.3% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.737,00. No Radar, a média foi R$ 3.945,39 e o menor valor observado foi R$ 3.499,00, em 102 dias acompanhados. O preço atual está 5,3% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -118,7 +118,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 21,90 · média R$ 24,95 · mínimo R$ 20,99
-**Base:** 102 dias acompanhados · 928 observações
+**Base:** 102 dias acompanhados · 929 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/kit-para-gravar-videos-com-celular/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_736960-MLA108725614078_032026-AB.webp
 
@@ -152,8 +152,8 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 ## Dia 3 · Vídeo 1 — Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 487,99 · média R$ 500,39 · mínimo R$ 447,06
-**Base:** 69 dias acompanhados · 371 observações
+**Preço:** R$ 487,99 · média R$ 500,35 · mínimo R$ 447,06
+**Base:** 70 dias acompanhados · 372 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/jbl-tune-780nc-vale-a-pena/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_856745-MLB116518663672_092026-V.webp
 
@@ -163,15 +163,15 @@ Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.5% a
 
 **Roteiro**
 
-Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.5% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 487,99. No Radar, a média foi R$ 500,39 e o menor valor observado foi R$ 447,06, em 69 dias acompanhados. O preço atual está 2,5% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.5% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 487,99. No Radar, a média foi R$ 500,35 e o menor valor observado foi R$ 447,06, em 70 dias acompanhados. O preço atual está 2,5% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto
 Hoje: R$ 487,99
-Média observada: R$ 500,39
+Média observada: R$ 500,35
 Menor observado: R$ 447,06
-Base: 69 dias acompanhados
+Base: 70 dias acompanhados
 
 O preço atual está 2,5% abaixo da média observada.
 
@@ -180,31 +180,31 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_856745-MLB116518663672_092026-V.webp. Hook 0-3s: Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.5% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 487,99, média R$ 500,39 e menor observado R$ 447,06. Narração: Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.5% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 487,99. No Radar, a média foi R$ 500,39 e o menor valor observado foi R$ 447,06, em 69 dias acompanhados. O preço atual está 2,5% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_856745-MLB116518663672_092026-V.webp. Hook 0-3s: Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.5% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 487,99, média R$ 500,35 e menor observado R$ 447,06. Narração: Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.5% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 487,99. No Radar, a média foi R$ 500,35 e o menor valor observado foi R$ 447,06, em 70 dias acompanhados. O preço atual está 2,5% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 3 · Vídeo 2 — Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 61,00 · média R$ 63,51 · mínimo R$ 58,37
-**Base:** 102 dias acompanhados · 956 observações
+**Preço:** R$ 61,00 · média R$ 63,50 · mínimo R$ 58,37
+**Base:** 102 dias acompanhados · 957 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_888868-MLB117019480199_092026-AB.webp
 
 **Hook**
 
-Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.0% abaixo da média observada. É um bom momento de compra?
+Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 3.9% abaixo da média observada. É um bom momento de compra?
 
 **Roteiro**
 
-Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.0% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 61,00. No Radar, a média foi R$ 63,51 e o menor valor observado foi R$ 58,37, em 102 dias acompanhados. O preço atual está 3,9% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 3.9% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 61,00. No Radar, a média foi R$ 63,50 e o menor valor observado foi R$ 58,37, em 102 dias acompanhados. O preço atual está 3,9% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto
 Hoje: R$ 61,00
-Média observada: R$ 63,51
+Média observada: R$ 63,50
 Menor observado: R$ 58,37
 Base: 102 dias acompanhados
 
@@ -215,15 +215,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_888868-MLB117019480199_092026-AB.webp. Hook 0-3s: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.0% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 61,00, média R$ 63,51 e menor observado R$ 58,37. Narração: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 4.0% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 61,00. No Radar, a média foi R$ 63,51 e o menor valor observado foi R$ 58,37, em 102 dias acompanhados. O preço atual está 3,9% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_888868-MLB117019480199_092026-AB.webp. Hook 0-3s: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 3.9% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 61,00, média R$ 63,50 e menor observado R$ 58,37. Narração: Fone Esportivo Bluetooth Corrida Sem Fio Prova Àgua Ciclismo Preto está 3.9% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 61,00. No Radar, a média foi R$ 63,50 e o menor valor observado foi R$ 58,37, em 102 dias acompanhados. O preço atual está 3,9% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 4 · Vídeo 1 — Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza
 
 **Ângulo:** Menor preço observado: vale aproveitar?
-**Preço:** R$ 55,27 · média R$ 55,73 · mínimo R$ 55,27
-**Base:** 87 dias acompanhados · 101 observações
+**Preço:** R$ 55,27 · média R$ 55,72 · mínimo R$ 55,27
+**Base:** 87 dias acompanhados · 102 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/tv-ou-projetor-para-quarto/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_620798-MLA110430082397_042026-AB.webp
 
@@ -233,13 +233,13 @@ Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor
 
 **Roteiro**
 
-Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 55,27. No Radar, a média foi R$ 55,73 e o menor valor observado foi R$ 55,27, em 87 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
+Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 55,27. No Radar, a média foi R$ 55,72 e o menor valor observado foi R$ 55,27, em 87 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza
 Hoje: R$ 55,27
-Média observada: R$ 55,73
+Média observada: R$ 55,72
 Menor observado: R$ 55,27
 Base: 87 dias acompanhados
 
@@ -250,7 +250,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_620798-MLA110430082397_042026-AB.webp. Hook 0-3s: Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 55,27, média R$ 55,73 e menor observado R$ 55,27. Narração: Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 55,27. No Radar, a média foi R$ 55,73 e o menor valor observado foi R$ 55,27, em 87 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_620798-MLA110430082397_042026-AB.webp. Hook 0-3s: Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 55,27, média R$ 55,72 e menor observado R$ 55,27. Narração: Tela Reflexiva Para Projetor 16:9 100 Polegadas Salange Cor Cinza está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 55,27. No Radar, a média foi R$ 55,72 e o menor valor observado foi R$ 55,27, em 87 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -258,7 +258,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Menor preço observado: vale aproveitar?
 **Preço:** R$ 109,20 · média R$ 109,21 · mínimo R$ 109,20
-**Base:** 87 dias acompanhados · 100 observações
+**Base:** 87 dias acompanhados · 101 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/impressora-termica-caneta-3d-ou-filamento/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_930178-MLA100476263505_122025-AB.webp
 
@@ -292,8 +292,8 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 ## Dia 5 · Vídeo 1 — Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 5.698,00 · média R$ 5.767,21 · mínimo R$ 5.177,00
-**Base:** 87 dias acompanhados · 606 observações
+**Preço:** R$ 5.698,00 · média R$ 5.767,10 · mínimo R$ 5.177,00
+**Base:** 87 dias acompanhados · 607 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/qual-celular-comprar-2026/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_939755-MLA109096677198_042026-AB.webp
 
@@ -303,13 +303,13 @@ Antes de comprar Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câm
 
 **Roteiro**
 
-Antes de comprar Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…, olha o que o histórico mostra. Hoje ele aparece por R$ 5.698,00. No Radar, a média foi R$ 5.767,21 e o menor valor observado foi R$ 5.177,00, em 87 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…, olha o que o histórico mostra. Hoje ele aparece por R$ 5.698,00. No Radar, a média foi R$ 5.767,10 e o menor valor observado foi R$ 5.177,00, em 87 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…
 Hoje: R$ 5.698,00
-Média observada: R$ 5.767,21
+Média observada: R$ 5.767,10
 Menor observado: R$ 5.177,00
 Base: 87 dias acompanhados
 
@@ -320,7 +320,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_939755-MLA109096677198_042026-AB.webp. Hook 0-3s: Antes de comprar Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…, olha o que o histórico mostra. Mostre preço atual R$ 5.698,00, média R$ 5.767,21 e menor observado R$ 5.177,00. Narração: Antes de comprar Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…, olha o que o histórico mostra. Hoje ele aparece por R$ 5.698,00. No Radar, a média foi R$ 5.767,21 e o menor valor observado foi R$ 5.177,00, em 87 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_939755-MLA109096677198_042026-AB.webp. Hook 0-3s: Antes de comprar Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…, olha o que o histórico mostra. Mostre preço atual R$ 5.698,00, média R$ 5.767,10 e menor observado R$ 5.177,00. Narração: Antes de comprar Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…, olha o que o histórico mostra. Hoje ele aparece por R$ 5.698,00. No Radar, a média foi R$ 5.767,10 e o menor valor observado foi R$ 5.177,00, em 87 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -328,7 +328,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 31,09 · média R$ 31,38 · mínimo R$ 30,87
-**Base:** 102 dias acompanhados · 955 observações
+**Base:** 102 dias acompanhados · 956 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/carregador-usb-c-iphone-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_853083-MLB108107437166_032026-O-carregador-magnetico-fam-magsafe-usbc-15w-p-iphone-12-a-16.webp
 
@@ -362,8 +362,8 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 ## Dia 6 · Vídeo 1 — Smart TV 43" Full HD F6000F 2025 Samsung Bivolt
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 1.859,00 · média R$ 1.843,08 · mínimo R$ 1.839,00
-**Base:** 15 dias acompanhados · 49 observações
+**Preço:** R$ 1.859,00 · média R$ 1.843,40 · mínimo R$ 1.839,00
+**Base:** 16 dias acompanhados · 50 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/tv-ou-projetor-para-quarto/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_780396-MLA123903816173_122026-O.webp
 
@@ -373,15 +373,15 @@ Antes de comprar Smart TV 43" Full HD F6000F 2025 Samsung Bivolt, olha o que o h
 
 **Roteiro**
 
-Antes de comprar Smart TV 43" Full HD F6000F 2025 Samsung Bivolt, olha o que o histórico mostra. Hoje ele aparece por R$ 1.859,00. No Radar, a média foi R$ 1.843,08 e o menor valor observado foi R$ 1.839,00, em 15 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Smart TV 43" Full HD F6000F 2025 Samsung Bivolt, olha o que o histórico mostra. Hoje ele aparece por R$ 1.859,00. No Radar, a média foi R$ 1.843,40 e o menor valor observado foi R$ 1.839,00, em 16 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Smart TV 43" Full HD F6000F 2025 Samsung Bivolt
 Hoje: R$ 1.859,00
-Média observada: R$ 1.843,08
+Média observada: R$ 1.843,40
 Menor observado: R$ 1.839,00
-Base: 15 dias acompanhados
+Base: 16 dias acompanhados
 
 O preço atual está próximo da média observada.
 
@@ -390,7 +390,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smart TV 43" Full HD F6000F 2025 Samsung Bivolt. Imagem: https://http2.mlstatic.com/D_NQ_NP_780396-MLA123903816173_122026-O.webp. Hook 0-3s: Antes de comprar Smart TV 43" Full HD F6000F 2025 Samsung Bivolt, olha o que o histórico mostra. Mostre preço atual R$ 1.859,00, média R$ 1.843,08 e menor observado R$ 1.839,00. Narração: Antes de comprar Smart TV 43" Full HD F6000F 2025 Samsung Bivolt, olha o que o histórico mostra. Hoje ele aparece por R$ 1.859,00. No Radar, a média foi R$ 1.843,08 e o menor valor observado foi R$ 1.839,00, em 15 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smart TV 43" Full HD F6000F 2025 Samsung Bivolt. Imagem: https://http2.mlstatic.com/D_NQ_NP_780396-MLA123903816173_122026-O.webp. Hook 0-3s: Antes de comprar Smart TV 43" Full HD F6000F 2025 Samsung Bivolt, olha o que o histórico mostra. Mostre preço atual R$ 1.859,00, média R$ 1.843,40 e menor observado R$ 1.839,00. Narração: Antes de comprar Smart TV 43" Full HD F6000F 2025 Samsung Bivolt, olha o que o histórico mostra. Hoje ele aparece por R$ 1.859,00. No Radar, a média foi R$ 1.843,40 e o menor valor observado foi R$ 1.839,00, em 16 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -398,7 +398,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 19,29 · média R$ 19,58 · mínimo R$ 18,81
-**Base:** 102 dias acompanhados · 956 observações
+**Base:** 102 dias acompanhados · 957 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/acessorios-ps4-ps5-switch-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_641341-MLB109378980820_042026-O-kit-4-botao-capa-analogico-protetora-compativel-controle-ps5.webp
 
@@ -433,7 +433,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 19,00 · média R$ 18,91 · mínimo R$ 17,48
-**Base:** 102 dias acompanhados · 956 observações
+**Base:** 102 dias acompanhados · 957 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/acessorios-ps4-ps5-switch-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_890540-MLB92255675680_092025-O-kit-8-grip-protetor-analogico-compativel-ps3-ps4-ps5-xbox.webp
 
@@ -468,7 +468,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 305,11 · média R$ 300,88 · mínimo R$ 272,61
-**Base:** 99 dias acompanhados · 801 observações
+**Base:** 99 dias acompanhados · 802 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/impressora-termica-caneta-3d-ou-filamento/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_737140-MLB112939930644_072026-AB.webp
 
