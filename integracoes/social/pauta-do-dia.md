@@ -1,6 +1,6 @@
 # Fila de conteúdo — MiraDesconto → Pippit
 
-**Radar:** 2027-01-01T22:12:42+00:00
+**Radar:** 2027-01-02T02:46:24+00:00
 **Fila:** 14 vídeos · 2 por dia · 7 dias
 
 Prioridade: Radar real, histórico observado, variedade de categorias e artigo de destino. Não usa referência da loja como histórico.
@@ -12,8 +12,8 @@ Revise a fila de vídeos do MiraDesconto. Aponte apenas afirmações sem evidên
 ## Dia 1 · Vídeo 1 — Ring Light Iluminador Led Profissional 26cm Tripé 2,10m Luz Branco…
 
 **Ângulo:** Menor preço observado: vale aproveitar?
-**Preço:** R$ 39,99 · média R$ 46,91 · mínimo R$ 39,99
-**Base:** 103 dias acompanhados · 947 observações
+**Preço:** R$ 39,99 · média R$ 46,90 · mínimo R$ 39,99
+**Base:** 104 dias acompanhados · 948 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/kit-para-gravar-videos-com-celular/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_691904-MLA111125430926_052026-AB.webp
 
@@ -23,15 +23,15 @@ Ring Light Iluminador Led Profissional 26cm Tripé 2,10m Luz Branco… está no 
 
 **Roteiro**
 
-Ring Light Iluminador Led Profissional 26cm Tripé 2,10m Luz Branco… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 39,99. No Radar, a média foi R$ 46,91 e o menor valor observado foi R$ 39,99, em 103 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
+Ring Light Iluminador Led Profissional 26cm Tripé 2,10m Luz Branco… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 39,99. No Radar, a média foi R$ 46,90 e o menor valor observado foi R$ 39,99, em 104 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Ring Light Iluminador Led Profissional 26cm Tripé 2,10m Luz Branco…
 Hoje: R$ 39,99
-Média observada: R$ 46,91
+Média observada: R$ 46,90
 Menor observado: R$ 39,99
-Base: 103 dias acompanhados
+Base: 104 dias acompanhados
 
 O preço atual está no menor valor observado neste anúncio durante o período acompanhado.
 
@@ -40,7 +40,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Ring Light Iluminador Led Profissional 26cm Tripé 2,10m Luz Branco…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_691904-MLA111125430926_052026-AB.webp. Hook 0-3s: Ring Light Iluminador Led Profissional 26cm Tripé 2,10m Luz Branco… está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 39,99, média R$ 46,91 e menor observado R$ 39,99. Narração: Ring Light Iluminador Led Profissional 26cm Tripé 2,10m Luz Branco… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 39,99. No Radar, a média foi R$ 46,91 e o menor valor observado foi R$ 39,99, em 103 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Ring Light Iluminador Led Profissional 26cm Tripé 2,10m Luz Branco…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_691904-MLA111125430926_052026-AB.webp. Hook 0-3s: Ring Light Iluminador Led Profissional 26cm Tripé 2,10m Luz Branco… está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 39,99, média R$ 46,90 e menor observado R$ 39,99. Narração: Ring Light Iluminador Led Profissional 26cm Tripé 2,10m Luz Branco… está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 39,99. No Radar, a média foi R$ 46,90 e o menor valor observado foi R$ 39,99, em 104 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -48,7 +48,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 37,13 · média R$ 43,37 · mínimo R$ 33,42
-**Base:** 103 dias acompanhados · 855 observações
+**Base:** 104 dias acompanhados · 856 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/carregador-usb-c-iphone-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_989431-MLA113963894617_062026-O.webp
 
@@ -58,7 +58,7 @@ Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte… está 14.4%
 
 **Roteiro**
 
-Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte… está 14.4% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 37,13. No Radar, a média foi R$ 43,37 e o menor valor observado foi R$ 33,42, em 103 dias acompanhados. O preço atual está 14,4% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte… está 14.4% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 37,13. No Radar, a média foi R$ 43,37 e o menor valor observado foi R$ 33,42, em 104 dias acompanhados. O preço atual está 14,4% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
@@ -66,7 +66,7 @@ PREÇO NA MIRA — Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max F
 Hoje: R$ 37,13
 Média observada: R$ 43,37
 Menor observado: R$ 33,42
-Base: 103 dias acompanhados
+Base: 104 dias acompanhados
 
 O preço atual está 14,4% abaixo da média observada.
 
@@ -75,25 +75,60 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte…. Imagem: https://http2.mlstatic.com/D_NQ_NP_989431-MLA113963894617_062026-O.webp. Hook 0-3s: Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte… está 14.4% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 37,13, média R$ 43,37 e menor observado R$ 33,42. Narração: Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte… está 14.4% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 37,13. No Radar, a média foi R$ 43,37 e o menor valor observado foi R$ 33,42, em 103 dias acompanhados. O preço atual está 14,4% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte…. Imagem: https://http2.mlstatic.com/D_NQ_NP_989431-MLA113963894617_062026-O.webp. Hook 0-3s: Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte… está 14.4% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 37,13, média R$ 43,37 e menor observado R$ 33,42. Narração: Carregador 30w Turbo Para iPhone 8 X Xr 11 12 13 14 Pro Max Fonte… está 14.4% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 37,13. No Radar, a média foi R$ 43,37 e o menor valor observado foi R$ 33,42, em 104 dias acompanhados. O preço atual está 14,4% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
-## Dia 2 · Vídeo 1 — Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor…
+## Dia 2 · Vídeo 1 — Apple iPhone 15 (128 Gb)
+
+**Ângulo:** Abaixo da média observada: vale agora?
+**Preço:** R$ 3.709,00 · média R$ 4.078,68 · mínimo R$ 3.699,00
+**Base:** 88 dias acompanhados · 556 observações
+**Destino:** https://miradesconto.github.io/miradesconto/blog/celulares-da-vitrine-armazenamento-e-perfil/
+**Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_680991-MLA95497804976_102025-AB.webp
+
+**Hook**
+
+Apple iPhone 15 (128 Gb) está 9.1% abaixo da média observada. É um bom momento de compra?
+
+**Roteiro**
+
+Apple iPhone 15 (128 Gb) está 9.1% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.709,00. No Radar, a média foi R$ 4.078,68 e o menor valor observado foi R$ 3.699,00, em 88 dias acompanhados. O preço atual está 9,1% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+
+**Legenda**
+
+PREÇO NA MIRA — Apple iPhone 15 (128 Gb)
+Hoje: R$ 3.709,00
+Média observada: R$ 4.078,68
+Menor observado: R$ 3.699,00
+Base: 88 dias acompanhados
+
+O preço atual está 9,1% abaixo da média observada.
+
+Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/celulares-da-vitrine-armazenamento-e-perfil/
+Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
+
+**Prompt Pippit**
+
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Apple iPhone 15 (128 Gb). Imagem: https://http2.mlstatic.com/D_Q_NP_2X_680991-MLA95497804976_102025-AB.webp. Hook 0-3s: Apple iPhone 15 (128 Gb) está 9.1% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 3.709,00, média R$ 4.078,68 e menor observado R$ 3.699,00. Narração: Apple iPhone 15 (128 Gb) está 9.1% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.709,00. No Radar, a média foi R$ 4.078,68 e o menor valor observado foi R$ 3.699,00, em 88 dias acompanhados. O preço atual está 9,1% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+
+---
+
+## Dia 2 · Vídeo 2 — Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor…
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 29,99 · média R$ 32,83 · mínimo R$ 24,43
-**Base:** 103 dias acompanhados · 938 observações
+**Base:** 104 dias acompanhados · 939 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/smart-tag-android-rastreador-vale-a-pena/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_688002-MLA115581994404_092026-AB.webp
 
 **Hook**
 
-Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 8.7% abaixo da média observada. É um bom momento de compra?
+Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 8.6% abaixo da média observada. É um bom momento de compra?
 
 **Roteiro**
 
-Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 8.7% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 29,99. No Radar, a média foi R$ 32,83 e o menor valor observado foi R$ 24,43, em 103 dias acompanhados. O preço atual está 8,7% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 8.6% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 29,99. No Radar, a média foi R$ 32,83 e o menor valor observado foi R$ 24,43, em 104 dias acompanhados. O preço atual está 8,6% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
@@ -101,24 +136,24 @@ PREÇO NA MIRA — Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveir
 Hoje: R$ 29,99
 Média observada: R$ 32,83
 Menor observado: R$ 24,43
-Base: 103 dias acompanhados
+Base: 104 dias acompanhados
 
-O preço atual está 8,7% abaixo da média observada.
+O preço atual está 8,6% abaixo da média observada.
 
 Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/smart-tag-android-rastreador-vale-a-pena/
 Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_688002-MLA115581994404_092026-AB.webp. Hook 0-3s: Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 8.7% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 29,99, média R$ 32,83 e menor observado R$ 24,43. Narração: Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 8.7% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 29,99. No Radar, a média foi R$ 32,83 e o menor valor observado foi R$ 24,43, em 103 dias acompanhados. O preço atual está 8,7% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_688002-MLA115581994404_092026-AB.webp. Hook 0-3s: Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 8.6% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 29,99, média R$ 32,83 e menor observado R$ 24,43. Narração: Mini Localizador Rastreador Smart Tag Gps Com Cordão Chaveiro Cor… está 8.6% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 29,99. No Radar, a média foi R$ 32,83 e o menor valor observado foi R$ 24,43, em 104 dias acompanhados. O preço atual está 8,6% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
-## Dia 2 · Vídeo 2 — Apresentador Controle Passador Slide Caneta Laser Profissional Sem…
+## Dia 3 · Vídeo 1 — Apresentador Controle Passador Slide Caneta Laser Profissional Sem…
 
 **Ângulo:** Abaixo da média observada: vale agora?
 **Preço:** R$ 21,90 · média R$ 24,93 · mínimo R$ 20,99
-**Base:** 103 dias acompanhados · 934 observações
+**Base:** 104 dias acompanhados · 935 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/kit-para-gravar-videos-com-celular/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_736960-MLA108725614078_032026-AB.webp
 
@@ -128,7 +163,7 @@ Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 12.2
 
 **Roteiro**
 
-Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 12.2% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 21,90. No Radar, a média foi R$ 24,93 e o menor valor observado foi R$ 20,99, em 103 dias acompanhados. O preço atual está 12,2% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 12.2% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 21,90. No Radar, a média foi R$ 24,93 e o menor valor observado foi R$ 20,99, em 104 dias acompanhados. O preço atual está 12,1% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
@@ -136,59 +171,24 @@ PREÇO NA MIRA — Apresentador Controle Passador Slide Caneta Laser Profissiona
 Hoje: R$ 21,90
 Média observada: R$ 24,93
 Menor observado: R$ 20,99
-Base: 103 dias acompanhados
+Base: 104 dias acompanhados
 
-O preço atual está 12,2% abaixo da média observada.
+O preço atual está 12,1% abaixo da média observada.
 
 Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/kit-para-gravar-videos-com-celular/
 Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Apresentador Controle Passador Slide Caneta Laser Profissional Sem…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_736960-MLA108725614078_032026-AB.webp. Hook 0-3s: Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 12.2% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 21,90, média R$ 24,93 e menor observado R$ 20,99. Narração: Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 12.2% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 21,90. No Radar, a média foi R$ 24,93 e o menor valor observado foi R$ 20,99, em 103 dias acompanhados. O preço atual está 12,2% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
-
----
-
-## Dia 3 · Vídeo 1 — Apple iPhone 15 (128 GB)
-
-**Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 3.850,00 · média R$ 3.944,52 · mínimo R$ 3.499,00
-**Base:** 103 dias acompanhados · 809 observações
-**Destino:** https://miradesconto.github.io/miradesconto/blog/iphone-15-vale-a-pena-em-oferta/
-**Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp
-
-**Hook**
-
-Apple iPhone 15 (128 GB) está 2.4% abaixo da média observada. É um bom momento de compra?
-
-**Roteiro**
-
-Apple iPhone 15 (128 GB) está 2.4% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.850,00. No Radar, a média foi R$ 3.944,52 e o menor valor observado foi R$ 3.499,00, em 103 dias acompanhados. O preço atual está 2,4% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
-
-**Legenda**
-
-PREÇO NA MIRA — Apple iPhone 15 (128 GB)
-Hoje: R$ 3.850,00
-Média observada: R$ 3.944,52
-Menor observado: R$ 3.499,00
-Base: 103 dias acompanhados
-
-O preço atual está 2,4% abaixo da média observada.
-
-Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/iphone-15-vale-a-pena-em-oferta/
-Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
-
-**Prompt Pippit**
-
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Apple iPhone 15 (128 GB). Imagem: https://http2.mlstatic.com/D_Q_NP_2X_831434-MLA96401363339_102025-AB.webp. Hook 0-3s: Apple iPhone 15 (128 GB) está 2.4% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 3.850,00, média R$ 3.944,52 e menor observado R$ 3.499,00. Narração: Apple iPhone 15 (128 GB) está 2.4% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 3.850,00. No Radar, a média foi R$ 3.944,52 e o menor valor observado foi R$ 3.499,00, em 103 dias acompanhados. O preço atual está 2,4% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Apresentador Controle Passador Slide Caneta Laser Profissional Sem…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_736960-MLA108725614078_032026-AB.webp. Hook 0-3s: Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 12.2% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 21,90, média R$ 24,93 e menor observado R$ 20,99. Narração: Apresentador Controle Passador Slide Caneta Laser Profissional Sem… está 12.2% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 21,90. No Radar, a média foi R$ 24,93 e o menor valor observado foi R$ 20,99, em 104 dias acompanhados. O preço atual está 12,1% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 3 · Vídeo 2 — Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto
 
 **Ângulo:** Abaixo da média observada: vale agora?
-**Preço:** R$ 487,99 · média R$ 500,19 · mínimo R$ 447,06
-**Base:** 71 dias acompanhados · 377 observações
+**Preço:** R$ 487,99 · média R$ 500,16 · mínimo R$ 447,06
+**Base:** 71 dias acompanhados · 378 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/jbl-tune-780nc-vale-a-pena/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_856745-MLB116518663672_092026-V.webp
 
@@ -198,13 +198,13 @@ Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.4% a
 
 **Roteiro**
 
-Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.4% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 487,99. No Radar, a média foi R$ 500,19 e o menor valor observado foi R$ 447,06, em 71 dias acompanhados. O preço atual está 2,4% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.4% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 487,99. No Radar, a média foi R$ 500,16 e o menor valor observado foi R$ 447,06, em 71 dias acompanhados. O preço atual está 2,4% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto
 Hoje: R$ 487,99
-Média observada: R$ 500,19
+Média observada: R$ 500,16
 Menor observado: R$ 447,06
 Base: 71 dias acompanhados
 
@@ -215,42 +215,42 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_856745-MLB116518663672_092026-V.webp. Hook 0-3s: Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.4% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 487,99, média R$ 500,19 e menor observado R$ 447,06. Narração: Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.4% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 487,99. No Radar, a média foi R$ 500,19 e o menor valor observado foi R$ 447,06, em 71 dias acompanhados. O preço atual está 2,4% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_856745-MLB116518663672_092026-V.webp. Hook 0-3s: Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.4% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 487,99, média R$ 500,16 e menor observado R$ 447,06. Narração: Fone Ouvido Jbl Tune 780nc Headphone Bluetooth Cancela Ruído Preto está 2.4% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 487,99. No Radar, a média foi R$ 500,16 e o menor valor observado foi R$ 447,06, em 71 dias acompanhados. O preço atual está 2,4% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
-## Dia 4 · Vídeo 1 — Alaxe Caixa De Som Inteligente Comando Voz Portátil Bluetoot Preto
+## Dia 4 · Vídeo 1 — Fone De Ouvido Bluetooth 5.1 Sem Fio Tws Wireless Bateria Longa…
 
-**Ângulo:** Menor preço observado: vale aproveitar?
-**Preço:** R$ 68,10 · média R$ 68,87 · mínimo R$ 68,10
+**Ângulo:** Abaixo da média observada: vale agora?
+**Preço:** R$ 24,70 · média R$ 25,10 · mínimo R$ 24,40
 **Base:** 88 dias acompanhados · 106 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/
-**Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_735807-MLB115518695981_082026-AB.webp
+**Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_960127-MLA109738568733_032026-AB.webp
 
 **Hook**
 
-Alaxe Caixa De Som Inteligente Comando Voz Portátil Bluetoot Preto está no menor valor observado neste anúncio. Mas vale comprar agora?
+Fone De Ouvido Bluetooth 5.1 Sem Fio Tws Wireless Bateria Longa… está 1.6% abaixo da média observada. É um bom momento de compra?
 
 **Roteiro**
 
-Alaxe Caixa De Som Inteligente Comando Voz Portátil Bluetoot Preto está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 68,10. No Radar, a média foi R$ 68,87 e o menor valor observado foi R$ 68,10, em 88 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar.
+Fone De Ouvido Bluetooth 5.1 Sem Fio Tws Wireless Bateria Longa… está 1.6% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 24,70. No Radar, a média foi R$ 25,10 e o menor valor observado foi R$ 24,40, em 88 dias acompanhados. O preço atual está 1,6% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
-PREÇO NA MIRA — Alaxe Caixa De Som Inteligente Comando Voz Portátil Bluetoot Preto
-Hoje: R$ 68,10
-Média observada: R$ 68,87
-Menor observado: R$ 68,10
+PREÇO NA MIRA — Fone De Ouvido Bluetooth 5.1 Sem Fio Tws Wireless Bateria Longa…
+Hoje: R$ 24,70
+Média observada: R$ 25,10
+Menor observado: R$ 24,40
 Base: 88 dias acompanhados
 
-O preço atual está no menor valor observado neste anúncio durante o período acompanhado.
+O preço atual está 1,6% abaixo da média observada.
 
 Veja o guia no MiraDesconto: https://miradesconto.github.io/miradesconto/blog/fone-bluetooth-ou-caixa-de-som-como-escolher/
 Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Alaxe Caixa De Som Inteligente Comando Voz Portátil Bluetoot Preto. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_735807-MLB115518695981_082026-AB.webp. Hook 0-3s: Alaxe Caixa De Som Inteligente Comando Voz Portátil Bluetoot Preto está no menor valor observado neste anúncio. Mas vale comprar agora? Mostre preço atual R$ 68,10, média R$ 68,87 e menor observado R$ 68,10. Narração: Alaxe Caixa De Som Inteligente Comando Voz Portátil Bluetoot Preto está no menor valor observado neste anúncio. Mas vale comprar agora? Hoje ele aparece por R$ 68,10. No Radar, a média foi R$ 68,87 e o menor valor observado foi R$ 68,10, em 88 dias acompanhados. O preço atual está no menor valor observado neste anúncio durante o período acompanhado. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Fone De Ouvido Bluetooth 5.1 Sem Fio Tws Wireless Bateria Longa…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_960127-MLA109738568733_032026-AB.webp. Hook 0-3s: Fone De Ouvido Bluetooth 5.1 Sem Fio Tws Wireless Bateria Longa… está 1.6% abaixo da média observada. É um bom momento de compra? Mostre preço atual R$ 24,70, média R$ 25,10 e menor observado R$ 24,40. Narração: Fone De Ouvido Bluetooth 5.1 Sem Fio Tws Wireless Bateria Longa… está 1.6% abaixo da média observada. É um bom momento de compra? Hoje ele aparece por R$ 24,70. No Radar, a média foi R$ 25,10 e o menor valor observado foi R$ 24,40, em 88 dias acompanhados. O preço atual está 1,6% abaixo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -258,7 +258,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Menor preço observado: vale aproveitar?
 **Preço:** R$ 55,27 · média R$ 55,70 · mínimo R$ 55,27
-**Base:** 88 dias acompanhados · 107 observações
+**Base:** 88 dias acompanhados · 108 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/tv-ou-projetor-para-quarto/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_620798-MLA110430082397_042026-AB.webp
 
@@ -292,8 +292,8 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 ## Dia 5 · Vídeo 1 — Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 5.698,00 · média R$ 5.766,53 · mínimo R$ 5.177,00
-**Base:** 88 dias acompanhados · 612 observações
+**Preço:** R$ 5.698,00 · média R$ 5.766,42 · mínimo R$ 5.177,00
+**Base:** 88 dias acompanhados · 613 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/qual-celular-comprar-2026/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_939755-MLA109096677198_042026-AB.webp
 
@@ -303,13 +303,13 @@ Antes de comprar Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câm
 
 **Roteiro**
 
-Antes de comprar Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…, olha o que o histórico mostra. Hoje ele aparece por R$ 5.698,00. No Radar, a média foi R$ 5.766,53 e o menor valor observado foi R$ 5.177,00, em 88 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…, olha o que o histórico mostra. Hoje ele aparece por R$ 5.698,00. No Radar, a média foi R$ 5.766,42 e o menor valor observado foi R$ 5.177,00, em 88 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…
 Hoje: R$ 5.698,00
-Média observada: R$ 5.766,53
+Média observada: R$ 5.766,42
 Menor observado: R$ 5.177,00
 Base: 88 dias acompanhados
 
@@ -320,15 +320,15 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_939755-MLA109096677198_042026-AB.webp. Hook 0-3s: Antes de comprar Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…, olha o que o histórico mostra. Mostre preço atual R$ 5.698,00, média R$ 5.766,53 e menor observado R$ 5.177,00. Narração: Antes de comprar Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…, olha o que o histórico mostra. Hoje ele aparece por R$ 5.698,00. No Radar, a média foi R$ 5.766,53 e o menor valor observado foi R$ 5.177,00, em 88 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_939755-MLA109096677198_042026-AB.webp. Hook 0-3s: Antes de comprar Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…, olha o que o histórico mostra. Mostre preço atual R$ 5.698,00, média R$ 5.766,42 e menor observado R$ 5.177,00. Narração: Antes de comprar Celular Samsung Galaxy S26 5g, 512gb, 12gb Ram, Galaxy Ai, Câmera…, olha o que o histórico mostra. Hoje ele aparece por R$ 5.698,00. No Radar, a média foi R$ 5.766,42 e o menor valor observado foi R$ 5.177,00, em 88 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
 ## Dia 5 · Vídeo 2 — Smart TV 43" Full HD F6000F 2025 Samsung Bivolt
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 1.859,00 · média R$ 1.844,82 · mínimo R$ 1.839,00
-**Base:** 17 dias acompanhados · 55 observações
+**Preço:** R$ 1.859,00 · média R$ 1.845,07 · mínimo R$ 1.839,00
+**Base:** 17 dias acompanhados · 56 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/tv-ou-projetor-para-quarto/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_780396-MLA123903816173_122026-O.webp
 
@@ -338,13 +338,13 @@ Antes de comprar Smart TV 43" Full HD F6000F 2025 Samsung Bivolt, olha o que o h
 
 **Roteiro**
 
-Antes de comprar Smart TV 43" Full HD F6000F 2025 Samsung Bivolt, olha o que o histórico mostra. Hoje ele aparece por R$ 1.859,00. No Radar, a média foi R$ 1.844,82 e o menor valor observado foi R$ 1.839,00, em 17 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Smart TV 43" Full HD F6000F 2025 Samsung Bivolt, olha o que o histórico mostra. Hoje ele aparece por R$ 1.859,00. No Radar, a média foi R$ 1.845,07 e o menor valor observado foi R$ 1.839,00, em 17 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Smart TV 43" Full HD F6000F 2025 Samsung Bivolt
 Hoje: R$ 1.859,00
-Média observada: R$ 1.844,82
+Média observada: R$ 1.845,07
 Menor observado: R$ 1.839,00
 Base: 17 dias acompanhados
 
@@ -355,7 +355,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smart TV 43" Full HD F6000F 2025 Samsung Bivolt. Imagem: https://http2.mlstatic.com/D_NQ_NP_780396-MLA123903816173_122026-O.webp. Hook 0-3s: Antes de comprar Smart TV 43" Full HD F6000F 2025 Samsung Bivolt, olha o que o histórico mostra. Mostre preço atual R$ 1.859,00, média R$ 1.844,82 e menor observado R$ 1.839,00. Narração: Antes de comprar Smart TV 43" Full HD F6000F 2025 Samsung Bivolt, olha o que o histórico mostra. Hoje ele aparece por R$ 1.859,00. No Radar, a média foi R$ 1.844,82 e o menor valor observado foi R$ 1.839,00, em 17 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Smart TV 43" Full HD F6000F 2025 Samsung Bivolt. Imagem: https://http2.mlstatic.com/D_NQ_NP_780396-MLA123903816173_122026-O.webp. Hook 0-3s: Antes de comprar Smart TV 43" Full HD F6000F 2025 Samsung Bivolt, olha o que o histórico mostra. Mostre preço atual R$ 1.859,00, média R$ 1.845,07 e menor observado R$ 1.839,00. Narração: Antes de comprar Smart TV 43" Full HD F6000F 2025 Samsung Bivolt, olha o que o histórico mostra. Hoje ele aparece por R$ 1.859,00. No Radar, a média foi R$ 1.845,07 e o menor valor observado foi R$ 1.839,00, em 17 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -363,7 +363,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 19,29 · média R$ 19,57 · mínimo R$ 18,81
-**Base:** 103 dias acompanhados · 962 observações
+**Base:** 104 dias acompanhados · 963 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/acessorios-ps4-ps5-switch-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_641341-MLB109378980820_042026-O-kit-4-botao-capa-analogico-protetora-compativel-controle-ps5.webp
 
@@ -373,7 +373,7 @@ Antes de comprar Kit 4 Botão Capa Analógico Protetora Compatível Controle Ps5
 
 **Roteiro**
 
-Antes de comprar Kit 4 Botão Capa Analógico Protetora Compatível Controle Ps5, olha o que o histórico mostra. Hoje ele aparece por R$ 19,29. No Radar, a média foi R$ 19,57 e o menor valor observado foi R$ 18,81, em 103 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Kit 4 Botão Capa Analógico Protetora Compatível Controle Ps5, olha o que o histórico mostra. Hoje ele aparece por R$ 19,29. No Radar, a média foi R$ 19,57 e o menor valor observado foi R$ 18,81, em 104 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
@@ -381,7 +381,7 @@ PREÇO NA MIRA — Kit 4 Botão Capa Analógico Protetora Compatível Controle P
 Hoje: R$ 19,29
 Média observada: R$ 19,57
 Menor observado: R$ 18,81
-Base: 103 dias acompanhados
+Base: 104 dias acompanhados
 
 O preço atual está próximo da média observada.
 
@@ -390,7 +390,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Kit 4 Botão Capa Analógico Protetora Compatível Controle Ps5. Imagem: https://http2.mlstatic.com/D_NQ_NP_641341-MLB109378980820_042026-O-kit-4-botao-capa-analogico-protetora-compativel-controle-ps5.webp. Hook 0-3s: Antes de comprar Kit 4 Botão Capa Analógico Protetora Compatível Controle Ps5, olha o que o histórico mostra. Mostre preço atual R$ 19,29, média R$ 19,57 e menor observado R$ 18,81. Narração: Antes de comprar Kit 4 Botão Capa Analógico Protetora Compatível Controle Ps5, olha o que o histórico mostra. Hoje ele aparece por R$ 19,29. No Radar, a média foi R$ 19,57 e o menor valor observado foi R$ 18,81, em 103 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Kit 4 Botão Capa Analógico Protetora Compatível Controle Ps5. Imagem: https://http2.mlstatic.com/D_NQ_NP_641341-MLB109378980820_042026-O-kit-4-botao-capa-analogico-protetora-compativel-controle-ps5.webp. Hook 0-3s: Antes de comprar Kit 4 Botão Capa Analógico Protetora Compatível Controle Ps5, olha o que o histórico mostra. Mostre preço atual R$ 19,29, média R$ 19,57 e menor observado R$ 18,81. Narração: Antes de comprar Kit 4 Botão Capa Analógico Protetora Compatível Controle Ps5, olha o que o histórico mostra. Hoje ele aparece por R$ 19,29. No Radar, a média foi R$ 19,57 e o menor valor observado foi R$ 18,81, em 104 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -398,7 +398,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 19,00 · média R$ 18,91 · mínimo R$ 17,48
-**Base:** 103 dias acompanhados · 962 observações
+**Base:** 104 dias acompanhados · 963 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/acessorios-ps4-ps5-switch-como-escolher/
 **Imagem:** https://http2.mlstatic.com/D_NQ_NP_890540-MLB92255675680_092025-O-kit-8-grip-protetor-analogico-compativel-ps3-ps4-ps5-xbox.webp
 
@@ -408,7 +408,7 @@ Antes de comprar Kit 8 Grip Protetor Analógico Compatível Ps3 Ps4 Ps5 Xbox Div
 
 **Roteiro**
 
-Antes de comprar Kit 8 Grip Protetor Analógico Compatível Ps3 Ps4 Ps5 Xbox Diversos, olha o que o histórico mostra. Hoje ele aparece por R$ 19,00. No Radar, a média foi R$ 18,91 e o menor valor observado foi R$ 17,48, em 103 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Kit 8 Grip Protetor Analógico Compatível Ps3 Ps4 Ps5 Xbox Diversos, olha o que o histórico mostra. Hoje ele aparece por R$ 19,00. No Radar, a média foi R$ 18,91 e o menor valor observado foi R$ 17,48, em 104 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
@@ -416,7 +416,7 @@ PREÇO NA MIRA — Kit 8 Grip Protetor Analógico Compatível Ps3 Ps4 Ps5 Xbox D
 Hoje: R$ 19,00
 Média observada: R$ 18,91
 Menor observado: R$ 17,48
-Base: 103 dias acompanhados
+Base: 104 dias acompanhados
 
 O preço atual está próximo da média observada.
 
@@ -425,7 +425,7 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Kit 8 Grip Protetor Analógico Compatível Ps3 Ps4 Ps5 Xbox Diversos. Imagem: https://http2.mlstatic.com/D_NQ_NP_890540-MLB92255675680_092025-O-kit-8-grip-protetor-analogico-compativel-ps3-ps4-ps5-xbox.webp. Hook 0-3s: Antes de comprar Kit 8 Grip Protetor Analógico Compatível Ps3 Ps4 Ps5 Xbox Diversos, olha o que o histórico mostra. Mostre preço atual R$ 19,00, média R$ 18,91 e menor observado R$ 17,48. Narração: Antes de comprar Kit 8 Grip Protetor Analógico Compatível Ps3 Ps4 Ps5 Xbox Diversos, olha o que o histórico mostra. Hoje ele aparece por R$ 19,00. No Radar, a média foi R$ 18,91 e o menor valor observado foi R$ 17,48, em 103 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Kit 8 Grip Protetor Analógico Compatível Ps3 Ps4 Ps5 Xbox Diversos. Imagem: https://http2.mlstatic.com/D_NQ_NP_890540-MLB92255675680_092025-O-kit-8-grip-protetor-analogico-compativel-ps3-ps4-ps5-xbox.webp. Hook 0-3s: Antes de comprar Kit 8 Grip Protetor Analógico Compatível Ps3 Ps4 Ps5 Xbox Diversos, olha o que o histórico mostra. Mostre preço atual R$ 19,00, média R$ 18,91 e menor observado R$ 17,48. Narração: Antes de comprar Kit 8 Grip Protetor Analógico Compatível Ps3 Ps4 Ps5 Xbox Diversos, olha o que o histórico mostra. Hoje ele aparece por R$ 19,00. No Radar, a média foi R$ 18,91 e o menor valor observado foi R$ 17,48, em 104 dias acompanhados. O preço atual está próximo da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
 
@@ -433,7 +433,7 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 
 **Ângulo:** Preço na Mira: vale comprar agora?
 **Preço:** R$ 305,11 · média R$ 300,91 · mínimo R$ 272,61
-**Base:** 100 dias acompanhados · 807 observações
+**Base:** 100 dias acompanhados · 808 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/impressora-termica-caneta-3d-ou-filamento/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_737140-MLB112939930644_072026-AB.webp
 
@@ -467,8 +467,8 @@ Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motio
 ## Dia 7 · Vídeo 2 — Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…
 
 **Ângulo:** Preço na Mira: vale comprar agora?
-**Preço:** R$ 9.499,00 · média R$ 8.463,27 · mínimo R$ 7.199,00
-**Base:** 90 dias acompanhados · 816 observações
+**Preço:** R$ 9.499,00 · média R$ 8.464,54 · mínimo R$ 7.199,00
+**Base:** 91 dias acompanhados · 817 observações
 **Destino:** https://miradesconto.github.io/miradesconto/blog/notebook-para-trabalho-configuracoes/
 **Imagem:** https://http2.mlstatic.com/D_Q_NP_2X_727317-MLA101294168698_122025-T.webp
 
@@ -478,15 +478,15 @@ Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM,
 
 **Roteiro**
 
-Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Hoje ele aparece por R$ 9.499,00. No Radar, a média foi R$ 8.463,27 e o menor valor observado foi R$ 7.199,00, em 90 dias acompanhados. O preço atual está 12,2% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
+Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Hoje ele aparece por R$ 9.499,00. No Radar, a média foi R$ 8.464,54 e o menor valor observado foi R$ 7.199,00, em 91 dias acompanhados. O preço atual está 12,2% acima da média observada. Veja o guia no MiraDesconto antes de comprar.
 
 **Legenda**
 
 PREÇO NA MIRA — Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…
 Hoje: R$ 9.499,00
-Média observada: R$ 8.463,27
+Média observada: R$ 8.464,54
 Menor observado: R$ 7.199,00
-Base: 90 dias acompanhados
+Base: 91 dias acompanhados
 
 O preço atual está 12,2% acima da média observada.
 
@@ -495,6 +495,6 @@ Preço pode mudar. Link comercial pode gerar comissão sem custo adicional.
 
 **Prompt Pippit**
 
-Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_727317-MLA101294168698_122025-T.webp. Hook 0-3s: Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Mostre preço atual R$ 9.499,00, média R$ 8.463,27 e menor observado R$ 7.199,00. Narração: Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Hoje ele aparece por R$ 9.499,00. No Radar, a média foi R$ 8.463,27 e o menor valor observado foi R$ 7.199,00, em 90 dias acompanhados. O preço atual está 12,2% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
+Vídeo vertical 9:16, 20-25s, MiraDesconto. Use somente a imagem oficial e motion graphics; não simule unboxing, teste físico ou posse do produto. Cores #101D20 #86EFAC #F8FAFC #A8B8B3. Narração pt-BR natural e nítida. Produto: Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…. Imagem: https://http2.mlstatic.com/D_Q_NP_2X_727317-MLA101294168698_122025-T.webp. Hook 0-3s: Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Mostre preço atual R$ 9.499,00, média R$ 8.464,54 e menor observado R$ 7.199,00. Narração: Antes de comprar Notebook ASUS Vivobook S14 AI PC, Intel Core Ultra 5, 32GB RAM, 1TB…, olha o que o histórico mostra. Hoje ele aparece por R$ 9.499,00. No Radar, a média foi R$ 8.464,54 e o menor valor observado foi R$ 7.199,00, em 91 dias acompanhados. O preço atual está 12,2% acima da média observada. Veja o guia no MiraDesconto antes de comprar. CTA: Veja o guia no MiraDesconto. Não use desconto da loja como histórico; texto grande e cortes rápidos.
 
 ---
