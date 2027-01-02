@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-01T19:05:28+00:00",
+  "atualizado_em": "2027-01-02T03:44:09+00:00",
   "pesos": {
     "demanda": 25,
     "preco": 25,
@@ -8,7 +8,7 @@
     "conversao": 15
   },
   "destaques": [
-    "58221107025",
+    "43985198558",
     "56502417637",
     "58220720751",
     "20999202881",
@@ -23,8 +23,8 @@
   ],
   "ordem": {
     "monitor gamer 144hz": [
-      "58221107025",
       "43985198558",
+      "58221107025",
       "23099201597",
       "48950769608",
       "40084160591",
@@ -57,10 +57,10 @@
     "cadeira gamer": [
       "20999202881",
       "23292849464",
-      "57871390027",
-      "22092856234",
       "20098202552",
+      "22092856234",
       "43883853910",
+      "57871390027",
       "46850271874",
       "58209387442",
       "23392996315",
@@ -152,18 +152,18 @@
       "22093243578",
       "21197975332"
     ],
-    "organizador de cozinha": [
-      "45567953959",
-      "23694145234",
-      "46360468172",
-      "58216648204"
-    ],
     "garrafa termica": [
       "45963749827",
       "26980788215",
       "22192647025",
       "52858085838",
       "55666184367"
+    ],
+    "organizador de cozinha": [
+      "23694145234",
+      "45567953959",
+      "46360468172",
+      "58216648204"
     ],
     "bolsa feminina": [
       "22998913894",
@@ -210,8 +210,8 @@
     "comedouro pet": [
       "18298157728",
       "23393930670",
-      "19899866990",
       "22197716365",
+      "19899866990",
       "58210700708"
     ],
     "brinquedo pet": [
@@ -269,27 +269,27 @@
       "58216063039",
       "23699864355"
     ],
-    "boneco gamer": [
-      "50168767939",
-      "58204923624",
-      "58213688315",
-      "58252755237"
-    ],
     "leitor cartao usb": [
       "58211744474",
       "58212351660",
       "58252023833",
       "18999562267"
     ],
-    "controle dualsense": [
-      "23293806366",
-      "44816369718"
+    "boneco gamer": [
+      "58204923624",
+      "50168767939",
+      "58213688315",
+      "58252755237"
     ],
     "suporte headset": [
       "22992852843",
       "22395055369",
       "23594179432",
       "52307248393"
+    ],
+    "controle dualsense": [
+      "23293806366",
+      "44816369718"
     ],
     "controle xbox series": [
       "22893747649",
@@ -342,7 +342,7 @@
       "link_site": "https://s.shopee.com.br/9V4AzqCuQf"
     },
     "45567953959": {
-      "nota": 60,
+      "nota": 59,
       "avaliacao": 4.8,
       "link_site": "https://s.shopee.com.br/6Anh9Xn9gg"
     },
@@ -473,7 +473,7 @@
       "link_site": "https://s.shopee.com.br/8AYVMdoWnC"
     },
     "19899866990": {
-      "nota": 48,
+      "nota": 47,
       "avaliacao": 4.8,
       "link_site": "https://s.shopee.com.br/20xs1JGP1C"
     },
@@ -630,7 +630,7 @@
       "link_site": "https://s.shopee.com.br/7VIoZTgeLq"
     },
     "22798837017": {
-      "nota": 45,
+      "nota": 44,
       "avaliacao": 4.8,
       "link_site": "https://s.shopee.com.br/3LTFbp5AoL"
     },
@@ -722,7 +722,7 @@
       "link_site": "https://s.shopee.com.br/gSUQvFKF6"
     },
     "16478390649": {
-      "nota": 49,
+      "nota": 50,
       "avaliacao": 4.8,
       "link_site": "https://s.shopee.com.br/6q37mFwO2z"
     },
@@ -827,7 +827,7 @@
       "link_site": "https://s.shopee.com.br/8VBSYgEEvf"
     },
     "22194189573": {
-      "nota": 43,
+      "nota": 42,
       "avaliacao": 4.8,
       "link_site": "https://s.shopee.com.br/9pgjLky5VC"
     },
@@ -912,7 +912,7 @@
       "link_site": "https://s.shopee.com.br/70Mcu73DB4"
     },
     "50168767939": {
-      "nota": 51,
+      "nota": 50,
       "avaliacao": 4.9,
       "link_site": "https://s.shopee.com.br/6q37mDwiH8"
     },
@@ -969,24 +969,24 @@
       "link_site": "https://s.shopee.com.br/A009Y4seK1"
     },
     "20999202881": {
-      "nota": 69,
+      "nota": 68,
       "avaliacao": 4.9,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/1qeRp4O5Gw"
     },
     "20098202552": {
-      "nota": 59,
+      "nota": 60,
       "avaliacao": 4.8,
       "link_site": "https://s.shopee.com.br/6VQHNeAmq5"
     },
     "23293806366": {
-      "nota": 50,
+      "nota": 49,
       "avaliacao": 5.0,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/7VIoZUBNXc"
     },
     "44816369718": {
-      "nota": 40,
+      "nota": 39,
       "avaliacao": 5.0,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/1W1bQSYDl9"
@@ -1003,7 +1003,7 @@
       "link_site": "https://s.shopee.com.br/9fNJ9TBrRE"
     },
     "23093823316": {
-      "nota": 36,
+      "nota": 34,
       "avaliacao": 4.9,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/gSUQvkC5h"
@@ -1062,7 +1062,7 @@
       "link_site": "https://s.shopee.com.br/8poC9wf5YT"
     },
     "58209387442": {
-      "nota": 55,
+      "nota": 56,
       "avaliacao": 5.0,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/9KkSkrhzvO"
@@ -1153,7 +1153,7 @@
       "link_site": "https://s.shopee.com.br/7pvey7mtI8"
     },
     "22698917835": {
-      "nota": 48,
+      "nota": 47,
       "avaliacao": 4.9,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/6AnQz3xyks"
@@ -1206,7 +1206,7 @@
       "link_site": "https://s.shopee.com.br/3g660TTZ0L"
     },
     "23598461679": {
-      "nota": 53,
+      "nota": 52,
       "avaliacao": 4.8,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/5qAaaSLJca"
@@ -1364,7 +1364,7 @@
       "link_site": "https://s.shopee.com.br/qm2sk2gEK"
     },
     "46850271874": {
-      "nota": 56,
+      "nota": 57,
       "avaliacao": 4.8,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/20y0Gt2hsJ"
@@ -1392,7 +1392,7 @@
       "link_site": "https://s.shopee.com.br/20y520C0OK"
     },
     "43883853910": {
-      "nota": 58,
+      "nota": 59,
       "avaliacao": 4.7,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/3BA3x4se5x"
@@ -1421,7 +1421,7 @@
       "link_site": "https://s.shopee.com.br/4fywflXQqT"
     },
     "57871390027": {
-      "nota": 60,
+      "nota": 59,
       "avaliacao": 5.0,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/4LM7q1su6G"
@@ -1437,7 +1437,7 @@
       "link_site": "https://s.shopee.com.br/4B2jFzyQKd"
     },
     "58221107025": {
-      "nota": 71,
+      "nota": 70,
       "avaliacao": 5.0,
       "oficial": true,
       "link_site": "https://s.shopee.com.br/2qXLfY8F5R"
